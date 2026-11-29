@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-11-28T13:30:06.002Z",
+  "generated_at": "2026-11-29T13:15:08.453Z",
   "generated_by": "scripts/build-team-changes.js",
   "week_now": 13,
   "note": "Starters the last build saw, per team. Read and rewritten by scripts/build-team-changes.js; never edited by hand.",
@@ -791,18 +791,18 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0037007": {
-        "pos": "LB",
-        "name": "Patrick Jones II",
-        "since_week": null,
-        "replaced": null,
-        "left_week": null
-      },
       "00-0036934": {
         "pos": "LB",
         "name": "Jaelan Phillips",
         "since_week": null,
         "replaced": null,
+        "left_week": null
+      },
+      "00-0040136": {
+        "pos": "LB",
+        "name": "Princely Umanmielen",
+        "since_week": 13,
+        "replaced": "Patrick Jones II",
         "left_week": null
       },
       "00-0039380": {
@@ -832,6 +832,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0037007": {
+        "pos": "LB",
+        "name": "Patrick Jones II",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 13
       },
       "00-0040296": {
         "pos": "CB",
@@ -947,11 +954,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0037271": {
+      "00-0038390": {
         "pos": "LB",
-        "name": "D'Marco Jackson",
-        "since_week": null,
-        "replaced": null,
+        "name": "Noah Sewell",
+        "since_week": 13,
+        "replaced": "D'Marco Jackson",
         "left_week": null
       },
       "00-0036292": {
@@ -988,6 +995,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0037271": {
+        "pos": "LB",
+        "name": "D'Marco Jackson",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 13
       },
       "00-0040126": {
         "pos": "TE",
@@ -1429,16 +1443,16 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0035718": {
+      "00-0033120": {
         "pos": "EDGE",
-        "name": "Quinnen Williams",
+        "name": "Kenny Clark",
         "since_week": null,
         "replaced": null,
         "left_week": null
       },
-      "00-0033120": {
+      "00-0035718": {
         "pos": "EDGE",
-        "name": "Kenny Clark",
+        "name": "Quinnen Williams",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -1492,12 +1506,19 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0035705": {
+        "pos": "SS",
+        "name": "Jalen Thompson",
+        "since_week": 13,
+        "replaced": "Markquese Bell",
+        "left_week": null
+      },
       "00-0037561": {
         "pos": "SS",
         "name": "Markquese Bell",
         "since_week": 11,
         "replaced": "P.J. Locke",
-        "left_week": null
+        "left_week": 13
       },
       "00-0038041": {
         "pos": "TE",
@@ -1599,16 +1620,16 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0035763": {
+      "00-0041552": {
         "pos": "EDGE",
-        "name": "Malcolm Roach",
+        "name": "Tyler Onyedim",
         "since_week": null,
         "replaced": null,
         "left_week": null
       },
-      "00-0041552": {
+      "00-0035763": {
         "pos": "EDGE",
-        "name": "Tyler Onyedim",
+        "name": "Malcolm Roach",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -1869,11 +1890,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0039811": {
+      "00-0038685": {
         "pos": "RB",
-        "name": "MarShawn Lloyd",
-        "since_week": null,
-        "replaced": null,
+        "name": "Chris Brooks",
+        "since_week": 13,
+        "replaced": "MarShawn Lloyd",
         "left_week": null
       },
       "00-0040667": {
@@ -2008,6 +2029,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0039811": {
+        "pos": "RB",
+        "name": "MarShawn Lloyd",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 13
       },
       "00-0035700": {
         "pos": "RB",
@@ -2910,16 +2938,16 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0037840": {
+      "00-0039738": {
         "pos": "RB",
-        "name": "Kyren Williams",
+        "name": "Blake Corum",
         "since_week": null,
         "replaced": null,
         "left_week": null
       },
-      "00-0039738": {
+      "00-0037840": {
         "pos": "RB",
-        "name": "Blake Corum",
+        "name": "Kyren Williams",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -2987,16 +3015,23 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0039734": {
-        "pos": "DT",
-        "name": "Braden Fiske",
+      "00-0031388": {
+        "pos": "EDGE",
+        "name": "Aaron Donald",
         "since_week": null,
         "replaced": null,
         "left_week": null
       },
-      "00-0031388": {
+      "00-0039138": {
         "pos": "EDGE",
-        "name": "Aaron Donald",
+        "name": "Kobie Turner",
+        "since_week": 13,
+        "replaced": null,
+        "left_week": null
+      },
+      "00-0039734": {
+        "pos": "DT",
+        "name": "Braden Fiske",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -4333,16 +4368,16 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0039841": {
-        "pos": "SCB",
-        "name": "Cooper DeJean",
+      "00-0039888": {
+        "pos": "CB",
+        "name": "Quinyon Mitchell",
         "since_week": null,
         "replaced": null,
         "left_week": null
       },
-      "00-0039888": {
-        "pos": "CB",
-        "name": "Quinyon Mitchell",
+      "00-0039841": {
+        "pos": "SCB",
+        "name": "Cooper DeJean",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -4517,11 +4552,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036617": {
+      "00-0035699": {
         "pos": "CB",
-        "name": "Asante Samuel Jr.",
-        "since_week": null,
-        "replaced": null,
+        "name": "Jamel Dean",
+        "since_week": 13,
+        "replaced": "Asante Samuel Jr.",
         "left_week": null
       },
       "00-0038135": {
@@ -4537,6 +4572,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0036617": {
+        "pos": "CB",
+        "name": "Asante Samuel Jr.",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 13
       },
       "00-0036775": {
         "pos": "WR",
@@ -5076,11 +5118,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036411": {
+      "00-0036993": {
         "pos": "FS",
-        "name": "Antoine Winfield Jr.",
-        "since_week": null,
-        "replaced": null,
+        "name": "Ifeatu Melifonwu",
+        "since_week": 11,
+        "replaced": "Antoine Winfield Jr.",
         "left_week": null
       },
       "00-0039846": {
@@ -5090,18 +5132,18 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0036411": {
+        "pos": "FS",
+        "name": "Antoine Winfield Jr.",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 13
+      },
       "00-0032889": {
         "pos": "EDGE",
         "name": "A'Shawn Robinson",
         "since_week": 11,
         "replaced": "DeMonte Capehart",
-        "left_week": 12
-      },
-      "00-0036993": {
-        "pos": "FS",
-        "name": "Ifeatu Melifonwu",
-        "since_week": 11,
-        "replaced": "Antoine Winfield Jr.",
         "left_week": 12
       }
     },
