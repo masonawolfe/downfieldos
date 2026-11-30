@@ -6,9 +6,9 @@ All times are Coordinated Universal Time (UTC). Positions: quarterback (QB), run
 
 | | |
 |---|---|
-| Generated | 2026-11-29T13:43:00.324Z |
-| Weekly board generated | 2026-11-29T13:15:04.957Z |
-| Player board generated | 2026-11-29T13:42:58.972Z |
+| Generated | 2026-11-30T15:15:03.388Z |
+| Weekly board generated | 2026-11-30T15:15:02.861Z |
+| Player board generated | 2026-11-30T15:15:02.515Z |
 | Actuals source | `https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz` |
 | Actuals generated | 2026-11-26T17:13:31.883Z |
 | Weeks covered | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
