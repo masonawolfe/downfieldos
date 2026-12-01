@@ -6,20 +6,20 @@ All times are Coordinated Universal Time (UTC). Positions: quarterback (QB), run
 
 | | |
 |---|---|
-| Generated | 2026-11-30T17:00:26.673Z |
-| Weekly board generated | 2026-11-30T17:00:25.896Z |
-| Player board generated | 2026-11-30T17:00:25.392Z |
+| Generated | 2026-12-01T11:48:40.198Z |
+| Weekly board generated | 2026-12-01T11:48:38.939Z |
+| Player board generated | 2026-12-01T11:48:38.383Z |
 | Actuals source | `https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz` |
-| Actuals generated | 2026-11-26T17:13:31.883Z |
-| Weeks covered | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
-| Headline weeks (snapshot written before kickoff) | 3, 4, 5, 6, 7, 8, 9, 10, 11 |
+| Actuals generated | 2026-12-01T11:48:19.256Z |
+| Weeks covered | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
+| Headline weeks (snapshot written before kickoff) | 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
 | Weeks written after kickoff (shown apart) | 1, 2 |
-| Weeks partial (not graded) | 12 (1 of 16 games) |
+| Weeks partial (not graded) | none |
 | Projections graded | frozen pre-kickoff snapshots, `src/data/intelligence/weekly_projections/` (E-052) |
 | Actual points | `fantasy_points_graded`, scored under the board's own rules (`full_ppr`) |
-| Matched pairs | 3150 (headline 2512, written after kickoff 638) |
+| Matched pairs | 3443 (headline 2805, written after kickoff 638) |
 
-Emitted by `scripts/build-calibration.js` (E-032, 2026-09-17; E-052, 2026-10-10; scoring and headline change 2026-11-07). `projected` is the week's frozen pre-kickoff snapshot `weekly_value`, graded with the model named in that snapshot's header (weeks 1 to 7: E-004 v1 (pre-2026-10-10), the board generated 2026-09-18; week 8: E-034 v2 (2026-10-10), the board generated 2026-10-27; week 9: E-034 v2 (2026-10-10), the board generated 2026-11-03; week 10: E-034 v2 (2026-10-10), the board generated 2026-11-10; week 11: E-034 v2 (2026-10-10), the board generated 2026-11-17; week 12: E-034 v2 + availability (2026-11-22), the board generated 2026-11-24; the first pre-kickoff freeze from E-034 v2 (base + env, no matchup term, floored at 0) is week 8). `actual` is `fantasy_points_graded`: the nflverse box score scored under the rules the projection is built under, with no interception, fumble, two-point or return term. `error` is actual minus projected, so a positive error means the board under-projected. Only complete weeks are graded. The headline tables below use only weeks whose snapshot was written before kickoff.
+Emitted by `scripts/build-calibration.js` (E-032, 2026-09-17; E-052, 2026-10-10; scoring and headline change 2026-11-07). `projected` is the week's frozen pre-kickoff snapshot `weekly_value`, graded with the model named in that snapshot's header (weeks 1 to 7: E-004 v1 (pre-2026-10-10), the board generated 2026-09-18; week 8: E-034 v2 (2026-10-10), the board generated 2026-10-27; week 9: E-034 v2 (2026-10-10), the board generated 2026-11-03; week 10: E-034 v2 (2026-10-10), the board generated 2026-11-10; week 11: E-034 v2 (2026-10-10), the board generated 2026-11-17; week 12: E-034 v2 + availability (2026-11-22), the board generated 2026-11-24; week 13: E-034 v2 + availability (2026-11-22), the board generated 2026-12-01; the first pre-kickoff freeze from E-034 v2 (base + env, no matchup term, floored at 0) is week 8). `actual` is `fantasy_points_graded`: the nflverse box score scored under the rules the projection is built under, with no interception, fumble, two-point or return term. `error` is actual minus projected, so a positive error means the board under-projected. Only complete weeks are graded. The headline tables below use only weeks whose snapshot was written before kickoff.
 
 ## Snapshots graded
 
@@ -36,22 +36,23 @@ Emitted by `scripts/build-calibration.js` (E-032, 2026-09-17; E-052, 2026-10-10;
 | 9 | 2026-11-03T12:25:36.510Z | 2026-11-06T01:15:00.000Z | yes | yes | E-034 v2 (2026-10-10) |
 | 10 | 2026-11-10T18:34:27.716Z | 2026-11-13T01:15:00.000Z | yes | yes | E-034 v2 (2026-10-10) |
 | 11 | 2026-11-17T13:54:27.453Z | 2026-11-20T01:15:00.000Z | yes | yes | E-034 v2 (2026-10-10) |
-| 12 | 2026-11-24T11:48:26.172Z | 2026-11-26T01:00:00.000Z | yes | not graded yet | E-034 v2 + availability (2026-11-22) |
+| 12 | 2026-11-24T11:48:26.172Z | 2026-11-26T01:00:00.000Z | yes | yes | E-034 v2 + availability (2026-11-22) |
+| 13 | 2026-12-01T11:48:39.159Z | 2026-12-04T01:15:00.000Z | yes | not graded yet | E-034 v2 + availability (2026-11-22) |
 
-## Headline: weeks 3 to 11
+## Headline: weeks 3 to 12
 
 | N | Mean error | Mean absolute error | Root mean square error |
 |---|---|---|---|
-| 2512 | 0.56 | 5.01 | 6.73 |
+| 2805 | 0.52 | 5.01 | 6.81 |
 
 ## By position (headline weeks)
 
 | Pos | N | Mean error | Mean absolute error | Root mean square error |
 |---|---|---|---|---|
-| QB | 281 | 0.23 | 6.44 | 8.04 |
-| RB | 634 | 0.68 | 5.17 | 7.04 |
-| WR | 1030 | 0.86 | 5.05 | 6.77 |
-| TE | 567 | 0.07 | 4.03 | 5.47 |
+| QB | 314 | 0.16 | 6.57 | 8.28 |
+| RB | 711 | 0.8 | 5.24 | 7.28 |
+| WR | 1151 | 0.79 | 5 | 6.74 |
+| TE | 629 | -0.1 | 4 | 5.42 |
 
 ## Written after kickoff: weeks 1 and 2 (not in the headline)
 
@@ -71,11 +72,11 @@ If an adjustment adds signal, the fired mean error should sit closer to 0 than t
 
 | Adjustment | Fired N | Fired mean error | Fired mean absolute error | Not-fired N | Not-fired mean error | Not-fired mean absolute error |
 |---|---|---|---|---|---|---|
-| matchup | 1450 | 0.81 | 5.12 | 1062 | 0.23 | 4.86 |
-| dome_home | 230 | -0.13 | 4.89 | 2282 | 0.64 | 5.02 |
-| short_week | 171 | 1.92 | 5.1 | 2341 | 0.47 | 5 |
-| bye_return | 195 | -0.83 | 4.85 | 2317 | 0.68 | 5.02 |
-| tz_travel | 198 | 1.39 | 5.12 | 2314 | 0.49 | 5 |
+| matchup | 1450 | 0.81 | 5.12 | 1355 | 0.21 | 4.9 |
+| dome_home | 271 | -0.13 | 4.91 | 2534 | 0.59 | 5.02 |
+| short_week | 227 | 1.74 | 5.47 | 2578 | 0.41 | 4.97 |
+| bye_return | 246 | -0.72 | 4.82 | 2559 | 0.64 | 5.03 |
+| tz_travel | 211 | 1.47 | 5.12 | 2594 | 0.45 | 5 |
 
 **The ±4 matchup cap:** if the fired mean error and mean absolute error are close to the not-fired ones, the cap is not buying signal. If the fired mean absolute error is materially smaller (about 2 points), it is.
 
@@ -83,11 +84,16 @@ If an adjustment adds signal, the fired mean error should sit closer to 0 than t
 
 | Player | Pos | Team | Wk | Opp | Projected | Actual | Error | Rationale |
 |---|---|---|---|---|---|---|---|---|
+| Chuba Hubbard | RB | CAR | 12 | TB | 8.49 | 44 | +35.51 | base pace, no context adjustments fired |
+| DeVonta Smith | WR | PHI | 12 | DAL | 10.87 | 43 | +32.13 | short week (Thu after Sun) -1.00 |
 | CeeDee Lamb | WR | DAL | 4 | HOU | 11.44 | 41.3 | +29.86 | HOU allows 25.7 WR fpts/g (median 31.1) -4.00 |
+| Joe Milton III | QB | PHI | 12 | DAL | 3.08 | 32.74 | +29.66 | short week (Thu after Sun) -1.00 |
 | Tyler Allgeier | RB | ARI | 8 | DAL | 7.24 | 36.1 | +28.86 | base pace, no context adjustments fired |
+| Rhamondre Stevenson | RB | NE | 12 | LAC | 13.21 | 42 | +28.79 | coming off bye +0.80 · -3h TZ delta -0.50 |
 | Tetairoa McMillan | WR | CAR | 4 | DET | 16.55 | 45.2 | +28.65 | DET allows 35.7 WR fpts/g (median 31.1) +4.00 |
 | Matthew Golden | WR | GB | 9 | NE | 4.65 | 32.4 | +27.75 | base pace, no context adjustments fired |
 | Joe Burrow | QB | CIN | 8 | TEN | 18.06 | 45.48 | +27.42 | base pace, no context adjustments fired |
+| Jahmyr Gibbs | RB | DET | 12 | CHI | 21.2 | 48.2 | +27 | short week (Thu after Sun) -1.00 · dome home +0.50 |
 | George Pickens | WR | DAL | 10 | SF | 17.05 | 43.5 | +26.45 | base pace, no context adjustments fired |
 | Chuba Hubbard | RB | CAR | 10 | NO | 8.49 | 34.2 | +25.71 | base pace, no context adjustments fired |
 | Tony Pollard | RB | TEN | 7 | CLE | 11.18 | 36.5 | +25.32 | CLE allows 22.1 RB fpts/g (median 22.2) -0.10 |
@@ -98,11 +104,6 @@ If an adjustment adds signal, the fired mean error should sit closer to 0 than t
 | Parker Washington | WR | JAX | 5 | PHI | 5.96 | 30.4 | +24.44 | PHI allows 26.6 WR fpts/g (median 31.1) -4.00 · 5h TZ delta -0.83 |
 | Tee Higgins | WR | CIN | 8 | TEN | 13.97 | 37.5 | +23.53 | base pace, no context adjustments fired |
 | Isaiah Likely | TE | NYG | 10 | WAS | 4.31 | 27.7 | +23.39 | short week (Thu after Sun) -1.00 |
-| Brian Robinson | RB | ATL | 4 | NO | 2.38 | 25.7 | +23.32 | NO allows 20.9 RB fpts/g (median 22.2) -1.30 |
-| Bhayshul Tuten | RB | JAX | 8 | IND | 6.84 | 29.9 | +23.06 | coming off bye +0.80 |
-| Jahmyr Gibbs | RB | DET | 10 | NE | 22.2 | 44.2 | +22 | dome home +0.50 |
-| Bhayshul Tuten | RB | JAX | 6 | HOU | 2.71 | 24.7 | +21.99 | HOU allows 19.7 RB fpts/g (median 22.2) -2.50 · 5h TZ delta -0.83 |
-| Germie Bernard | WR | PIT | 6 | TB | 3.95 | 25.7 | +21.75 | TB allows 31.6 WR fpts/g (median 31.1) +0.50 |
 
 ## Note, 2026-11-07: grading moved to the board's own scoring
 
