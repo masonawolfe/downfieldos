@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:48:42.930Z",
+  "generated_at": "2026-12-01T22:31:06.550Z",
   "source_season": 2026,
   "sources": [
     "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
@@ -3866,6 +3866,25 @@
       "narrative": "HOU at WAS. Kickoff Sunday 13:00 ET."
     },
     {
+      "gameId": "2026_14_KC_CIN",
+      "week": 14,
+      "date": "2026-12-13",
+      "weekday": "Sunday",
+      "gametime": "13:00",
+      "home": "CIN",
+      "away": "KC",
+      "home_score": null,
+      "away_score": null,
+      "total": null,
+      "overtime": false,
+      "winner": null,
+      "margin": null,
+      "played": false,
+      "home_stats": null,
+      "away_stats": null,
+      "narrative": "KC at CIN. Kickoff Sunday 13:00 ET."
+    },
+    {
       "gameId": "2026_14_LAC_LV",
       "week": 14,
       "date": "2026-12-13",
@@ -3883,25 +3902,6 @@
       "home_stats": null,
       "away_stats": null,
       "narrative": "LAC at LV. Kickoff Sunday 16:05 ET."
-    },
-    {
-      "gameId": "2026_14_KC_CIN",
-      "week": 14,
-      "date": "2026-12-13",
-      "weekday": "Sunday",
-      "gametime": "16:25",
-      "home": "CIN",
-      "away": "KC",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
-      "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
-      "home_stats": null,
-      "away_stats": null,
-      "narrative": "KC at CIN. Kickoff Sunday 16:25 ET."
     },
     {
       "gameId": "2026_14_NYG_SEA",

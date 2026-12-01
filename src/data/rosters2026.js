@@ -4,8 +4,8 @@
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
 // Generated: 2026-11-28T14:25:26.645Z
-// Reconciled: 2026-12-01T11:48:35.946Z against availability_2026.json
-//             (generated 2026-11-30T15:13:09.912Z) — 0 swap(s),
+// Reconciled: 2026-12-01T22:31:01.121Z against availability_2026.json
+//             (generated 2026-12-01T22:29:01.014Z) — 8 swap(s),
 //             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
@@ -7911,8 +7911,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0036884",
-        "name": "Marco Wilson",
+        "gsis_id": "00-0035277",
+        "name": "Mike Jackson",
         "grade": "Above Avg",
         "rating": 87,
         "rating_source": "snap_share_v1",
@@ -7995,7 +7995,8 @@ export const ROSTERS_2026 = {
             "posAbb": "CB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Marco Wilson (Out), Jaycee Horn (IR)"
       },
       {
         "pos": "SCB",
@@ -11226,8 +11227,8 @@ export const ROSTERS_2026 = {
     "offense": [
       {
         "pos": "QB",
-        "gsis_id": "00-0033537",
-        "name": "Deshaun Watson",
+        "gsis_id": "00-0040668",
+        "name": "Shedeur Sanders",
         "grade": "Above Avg",
         "rating": 84,
         "rating_source": "snap_share_v1",
@@ -11256,7 +11257,8 @@ export const ROSTERS_2026 = {
             "posAbb": "QB",
             "posRank": 4
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Deshaun Watson (IR)"
       },
       {
         "pos": "RB1",
@@ -23670,8 +23672,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0039353",
-        "name": "Jarrian Jones",
+        "gsis_id": "00-0033928",
+        "name": "Jourdan Lewis",
         "grade": "Average",
         "rating": 77,
         "rating_source": "snap_share_v1",
@@ -23730,12 +23732,13 @@ export const ROSTERS_2026 = {
             "posAbb": "CB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Jarrian Jones (Out)"
       },
       {
         "pos": "SCB",
-        "gsis_id": "00-0039353",
-        "name": "Jarrian Jones",
+        "gsis_id": "00-0033928",
+        "name": "Jourdan Lewis",
         "grade": "Average",
         "rating": 77,
         "rating_source": "snap_share_v1",
@@ -23788,7 +23791,8 @@ export const ROSTERS_2026 = {
             "posAbb": "NB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Jarrian Jones (Out)"
       },
       {
         "pos": "FS",
@@ -30506,7 +30510,7 @@ export const ROSTERS_2026 = {
             "posRank": 99
           }
         ],
-        "starter_reason": "promoted after: Malik Washington (Out)"
+        "starter_reason": "promoted after: Malik Washington (IR)"
       },
       {
         "pos": "WR2",
@@ -35340,8 +35344,8 @@ export const ROSTERS_2026 = {
     "offense": [
       {
         "pos": "QB",
-        "gsis_id": "00-0040743",
-        "name": "Tyler Shough",
+        "gsis_id": "00-0039376",
+        "name": "Spencer Rattler",
         "grade": "Above Avg",
         "rating": 84,
         "rating_source": "snap_share_v1",
@@ -35370,7 +35374,8 @@ export const ROSTERS_2026 = {
             "posAbb": "QB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Tyler Shough (Out)"
       },
       {
         "pos": "RB1",
@@ -42642,8 +42647,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "EDGE2",
-        "gsis_id": "00-0040678",
-        "name": "Derrick Harmon",
+        "gsis_id": "00-0040188",
+        "name": "Yahya Black",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -42732,7 +42737,8 @@ export const ROSTERS_2026 = {
             "posAbb": "EDGE",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Derrick Harmon (IR)"
       },
       {
         "pos": "DT",
@@ -47413,8 +47419,8 @@ export const ROSTERS_2026 = {
     "defense": [
       {
         "pos": "EDGE1",
-        "gsis_id": "00-0041079",
-        "name": "DeMonte Capehart",
+        "gsis_id": "00-0039063",
+        "name": "Calijah Kancey",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -47491,12 +47497,13 @@ export const ROSTERS_2026 = {
             "posAbb": "ROLB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: DeMonte Capehart (Out)"
       },
       {
         "pos": "EDGE2",
-        "gsis_id": "00-0039063",
-        "name": "Calijah Kancey",
+        "gsis_id": "00-0032889",
+        "name": "A'Shawn Robinson",
         "grade": "Average",
         "rating": 77,
         "rating_source": "snap_share_v1",
@@ -51354,10 +51361,10 @@ export const ROSTERS_2026 = {
 
 export const ROSTERS_META = {
   "generated": "2026-11-28T14:25:26.645Z",
-  "availability_stamp": "2026-11-30T15:13:09.912Z",
+  "availability_stamp": "2026-12-01T22:29:01.014Z",
   "reconciled_by": "reconcile-rosters-availability.mjs",
-  "reconciled_at": "2026-12-01T11:48:35.946Z",
-  "swaps_this_run": 0,
+  "reconciled_at": "2026-12-01T22:31:01.121Z",
+  "swaps_this_run": 8,
   "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",

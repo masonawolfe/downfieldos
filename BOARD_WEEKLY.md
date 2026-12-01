@@ -4,10 +4,10 @@
 
 | | |
 |---|---|
-| This build | 2026-12-01T11:48:42.594Z |
+| This build | 2026-12-01T22:31:06.052Z |
 | Mode | AUTOMATIC (data-board.yml) |
-| Prior build | 2026-11-30T17:00:28.739Z |
-| Ranked rows this build | 499 |
+| Prior build | 2026-12-01T11:48:42.594Z |
+| Ranked rows this build | 497 |
 | Ranked rows prior build | 499 |
 
 ---
@@ -21,4 +21,7 @@ _None._
 _None._
 
 ## Dropped (in the prior build, not in this one; up to 20)
-_None._
+| Prior # | Player | Pos | Team | Prior VORP |
+|---:|---|:---:|:---:|---:|
+| 209 | Malik Washington | WR | MIA | -88 |
+| 493 | Drew Lock | QB | SEA | -306 |
