@@ -4,8 +4,12 @@
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
 // Generated: 2026-12-02T00:02:44.817Z
+// Reconciled: 2026-12-03T03:43:17.573Z against availability_2026.json
+//             (generated 2026-12-03T03:41:26.378Z) — 66 swap(s),
+//             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
+//                   or:            node scripts/reconcile-rosters-availability.mjs
 // E-044 (2026-09-20): each starter row carries a `candidates` array
 // (pos_rank 1-3 pool) so the board build can re-pick against today's
 // availability at ship time. ROSTERS_META.availability_stamp names the
@@ -16,12 +20,11 @@ export const ROSTERS_2026 = {
     "offense": [
       {
         "pos": "QB",
-        "gsis_id": "00-0039577",
-        "name": "Kedon Slovis",
+        "gsis_id": "00-0041561",
+        "name": "Carson Beck",
         "grade": "Below Avg",
         "rating": 69,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Carson Beck (Out)",
         "candidates": [
           {
             "gsis_id": "00-0041561",
@@ -121,12 +124,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0038397",
-        "name": "Evan Hull",
+        "gsis_id": "00-0037157",
+        "name": "Bam Knight",
         "grade": "Below Avg",
         "rating": 69,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Bam Knight (Out)",
         "candidates": [
           {
             "gsis_id": "00-0037263",
@@ -1876,12 +1878,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR2",
-        "gsis_id": "00-0035208",
-        "name": "Olamide Zaccheaus",
+        "gsis_id": "00-0037741",
+        "name": "Jahan Dotson",
         "grade": "Average",
         "rating": 74,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Jahan Dotson (Out)",
         "candidates": [
           {
             "gsis_id": "00-0037238",
@@ -1947,8 +1948,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0036463",
-        "name": "Chris Blair",
+        "gsis_id": "00-0035208",
+        "name": "Olamide Zaccheaus",
         "grade": "Average",
         "rating": 70,
         "rating_source": "snap_share_v1",
@@ -3273,12 +3274,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "SS",
-        "gsis_id": "00-0038587",
-        "name": "Jammie Robinson",
+        "gsis_id": "00-0038628",
+        "name": "DeMarcco Hellams",
         "grade": "Below Avg",
         "rating": 69,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: DeMarcco Hellams (Out)",
         "candidates": [
           {
             "gsis_id": "00-0038628",
@@ -5223,12 +5223,12 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0038679",
-        "name": "Tyrell Shavers",
+        "gsis_id": "00-0041443",
+        "name": "Skyler Bell",
         "grade": "Average",
         "rating": 73,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Josh Palmer (IR), Skyler Bell (Out)",
+        "starter_reason": "promoted after: Josh Palmer (IR)",
         "candidates": [
           {
             "gsis_id": "00-0036988",
@@ -6160,12 +6160,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0040709",
-        "name": "Maxwell Hairston",
+        "gsis_id": "00-0037288",
+        "name": "Christian Benford",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Christian Benford (Out)",
         "candidates": [
           {
             "gsis_id": "00-0041391",
@@ -7723,12 +7722,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "LB2",
-        "gsis_id": "00-0040136",
-        "name": "Princely Umanmielen",
+        "gsis_id": "00-0037007",
+        "name": "Patrick Jones II",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Patrick Jones II (Out)",
         "candidates": [
           {
             "gsis_id": "00-0036934",
@@ -7918,12 +7916,12 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0035277",
-        "name": "Mike Jackson",
+        "gsis_id": "00-0036884",
+        "name": "Marco Wilson",
         "grade": "Average",
         "rating": 74,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Akayleb Evans (IR), Marco Wilson (Out), Jaycee Horn (IR)",
+        "starter_reason": "promoted after: Akayleb Evans (IR)",
         "candidates": [
           {
             "gsis_id": "00-0039380",
@@ -9590,12 +9588,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "SCB",
-        "gsis_id": "00-0037129",
-        "name": "Josh Blackwell",
+        "gsis_id": "00-0038111",
+        "name": "Kyler Gordon",
         "grade": "Average",
         "rating": 70,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Kyler Gordon (Out)",
         "candidates": [
           {
             "gsis_id": "00-0038111",
@@ -10025,12 +10022,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR2",
-        "gsis_id": "00-0040785",
-        "name": "Dohnte Meyers",
+        "gsis_id": "00-0036410",
+        "name": "Tee Higgins",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Tee Higgins (Out)",
         "candidates": [
           {
             "gsis_id": "00-0036900",
@@ -10102,8 +10098,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0041069",
-        "name": "Colbie Young",
+        "gsis_id": "00-0040785",
+        "name": "Dohnte Meyers",
         "grade": "Below Avg",
         "rating": 67,
         "rating_source": "snap_share_v1",
@@ -10422,12 +10418,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RG",
-        "gsis_id": "00-0040180",
-        "name": "Jalen Rivers",
+        "gsis_id": "00-0035702",
+        "name": "Dalton Risner",
         "grade": "Below Avg",
         "rating": 67,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Dalton Risner (Out)",
         "candidates": [
           {
             "gsis_id": "00-0035702",
@@ -11372,12 +11367,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR1",
-        "gsis_id": "00-0041547",
-        "name": "KC Concepcion",
+        "gsis_id": "00-0041037",
+        "name": "Denzel Boston",
         "grade": "Above Avg",
         "rating": 79,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Denzel Boston (Out)",
         "candidates": [
           {
             "gsis_id": "00-0041037",
@@ -11449,8 +11443,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR2",
-        "gsis_id": "00-0036407",
-        "name": "Jerry Jeudy",
+        "gsis_id": "00-0041547",
+        "name": "KC Concepcion",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
@@ -11525,8 +11519,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0036630",
-        "name": "Tylan Wallace",
+        "gsis_id": "00-0036407",
+        "name": "Jerry Jeudy",
         "grade": "Average",
         "rating": 70,
         "rating_source": "snap_share_v1",
@@ -13208,12 +13202,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "TE",
-        "gsis_id": "00-0039530",
-        "name": "Brevyn Spann-Ford",
+        "gsis_id": "00-0038041",
+        "name": "Jake Ferguson",
         "grade": "Average",
         "rating": 77,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Jake Ferguson (Out)",
         "candidates": [
           {
             "gsis_id": "00-0038041",
@@ -14506,12 +14499,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0037085",
-        "name": "Tyler Badie",
+        "gsis_id": "00-0036158",
+        "name": "J.K. Dobbins",
         "grade": "Average",
         "rating": 70,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: J.K. Dobbins (SUSP)",
         "candidates": [
           {
             "gsis_id": "00-0041496",
@@ -17412,12 +17404,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "FS",
-        "gsis_id": "00-0037667",
-        "name": "Kerby Joseph",
+        "gsis_id": "00-0033294",
+        "name": "Chuck Clark",
         "grade": "Above Avg",
         "rating": 82,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Chuck Clark (Out)",
         "candidates": [
           {
             "gsis_id": "00-0033294",
@@ -17591,12 +17582,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB1",
-        "gsis_id": "00-0040142",
-        "name": "Kaleb Johnson",
+        "gsis_id": "00-0035700",
+        "name": "Josh Jacobs",
         "grade": "Below Avg",
         "rating": 67,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Josh Jacobs (Out)",
         "candidates": [
           {
             "gsis_id": "00-0035700",
@@ -17644,8 +17634,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0038685",
-        "name": "Chris Brooks",
+        "gsis_id": "00-0040142",
+        "name": "Kaleb Johnson",
         "grade": "Average",
         "rating": 73,
         "rating_source": "snap_share_v1",
@@ -17784,12 +17774,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR2",
-        "gsis_id": "00-0040009",
-        "name": "Savion Williams",
+        "gsis_id": "00-0038124",
+        "name": "Christian Watson",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Christian Watson (Out)",
         "candidates": [
           {
             "gsis_id": "00-0040667",
@@ -17873,8 +17862,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0037091",
-        "name": "Bo Melton",
+        "gsis_id": "00-0040009",
+        "name": "Savion Williams",
         "grade": "Average",
         "rating": 70,
         "rating_source": "snap_share_v1",
@@ -19539,12 +19528,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0038977",
-        "name": "Tank Dell",
+        "gsis_id": "00-0038608",
+        "name": "Kayshon Boutte",
         "grade": "Average",
         "rating": 73,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Kayshon Boutte (Out), Jaylin Noel (IR)",
         "candidates": [
           {
             "gsis_id": "00-0038618",
@@ -20174,12 +20162,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "EDGE2",
-        "gsis_id": "00-0031364",
-        "name": "Jadeveon Clowney",
+        "gsis_id": "00-0031565",
+        "name": "Danielle Hunter",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Danielle Hunter (Out)",
         "candidates": [
           {
             "gsis_id": "00-0038599",
@@ -22380,12 +22367,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB1",
-        "gsis_id": "00-0038611",
-        "name": "Chris Rodriguez Jr.",
+        "gsis_id": "00-0040719",
+        "name": "Bhayshul Tuten",
         "grade": "Average",
         "rating": 73,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Bhayshul Tuten (Out)",
         "candidates": [
           {
             "gsis_id": "00-0040719",
@@ -22421,8 +22407,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0040238",
-        "name": "LeQuint Allen Jr.",
+        "gsis_id": "00-0038611",
+        "name": "Chris Rodriguez Jr.",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -22625,12 +22611,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0041100",
-        "name": "Josh Cameron",
+        "gsis_id": "00-0038606",
+        "name": "Parker Washington",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Parker Washington (Out)",
         "candidates": [
           {
             "gsis_id": "00-0041106",
@@ -22708,12 +22693,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "TE",
-        "gsis_id": "00-0041503",
-        "name": "Nate Boerkircher",
+        "gsis_id": "00-0038935",
+        "name": "Brenton Strange",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Brenton Strange (Out)",
         "candidates": [
           {
             "gsis_id": "00-0038935",
@@ -23997,12 +23981,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB1",
-        "gsis_id": "00-0041013",
-        "name": "Emmett Johnson",
+        "gsis_id": "00-0038134",
+        "name": "Kenneth Walker III",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Kenneth Walker III (Out)",
         "candidates": [
           {
             "gsis_id": "00-0038134",
@@ -24050,8 +24033,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0040959",
-        "name": "Jaydn Ott",
+        "gsis_id": "00-0041013",
+        "name": "Emmett Johnson",
         "grade": "Below Avg",
         "rating": 67,
         "rating_source": "snap_share_v1",
@@ -24283,7 +24266,7 @@ export const ROSTERS_2026 = {
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Jalen Royals (Out)",
+        "starter_reason": "promoted after: Jalen Royals (IR)",
         "candidates": [
           {
             "gsis_id": "00-0039894",
@@ -25439,12 +25422,11 @@ export const ROSTERS_2026 = {
     "offense": [
       {
         "pos": "QB",
-        "gsis_id": "00-0040464",
-        "name": "DJ Uiagalelei",
+        "gsis_id": "00-0036355",
+        "name": "Justin Herbert",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Justin Herbert (Out)",
         "candidates": [
           {
             "gsis_id": "00-0036355",
@@ -25532,12 +25514,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0039391",
-        "name": "Kimani Vidal",
+        "gsis_id": "00-0038454",
+        "name": "Keaton Mitchell",
         "grade": "Average",
         "rating": 73,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Keaton Mitchell (Out)",
         "candidates": [
           {
             "gsis_id": "00-0040666",
@@ -26805,12 +26786,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0034356",
-        "name": "Donte Jackson",
+        "gsis_id": "00-0039366",
+        "name": "Tarheeb Still",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Tarheeb Still (Out)",
         "candidates": [
           {
             "gsis_id": "00-0039369",
@@ -26888,12 +26868,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "SCB",
-        "gsis_id": "00-0039369",
-        "name": "Cam Hart",
+        "gsis_id": "00-0039366",
+        "name": "Tarheeb Still",
         "grade": "Above Avg",
         "rating": 81,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Tarheeb Still (Out)",
         "candidates": [
           {
             "gsis_id": "00-0039366",
@@ -27448,12 +27427,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "TE",
-        "gsis_id": "00-0036244",
-        "name": "Colby Parkinson",
+        "gsis_id": "00-0033110",
+        "name": "Tyler Higbee",
         "grade": "Above Avg",
         "rating": 82,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Tyler Higbee (Out)",
         "candidates": [
           {
             "gsis_id": "00-0033110",
@@ -31617,12 +31595,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB1",
-        "gsis_id": "00-0041533",
-        "name": "Chris Johnson",
+        "gsis_id": "00-0039156",
+        "name": "JuJu Brents",
         "grade": "Above Avg",
         "rating": 84,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: JuJu Brents (Out)",
         "candidates": [
           {
             "gsis_id": "00-0039156",
@@ -31706,12 +31683,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0040178",
-        "name": "Jason Marshall Jr.",
+        "gsis_id": "00-0041533",
+        "name": "Chris Johnson",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Julius Brents (Out), Jaylin Simpson (Out)",
         "candidates": [
           {
             "gsis_id": "00-0039156",
@@ -32317,12 +32293,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0036259",
-        "name": "Jauan Jennings",
+        "gsis_id": "00-0038994",
+        "name": "Jordan Addison",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Jordan Addison (Out)",
         "candidates": [
           {
             "gsis_id": "00-0035891",
@@ -33434,12 +33409,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0035795",
-        "name": "James Pierre",
+        "gsis_id": "00-0036222",
+        "name": "Isaiah Rodgers",
         "grade": "Average",
         "rating": 74,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Isaiah Rodgers (Out)",
         "candidates": [
           {
             "gsis_id": "00-0035236",
@@ -35818,12 +35792,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "TE",
-        "gsis_id": "00-0035644",
-        "name": "Noah Fant",
+        "gsis_id": "00-0036040",
+        "name": "Juwan Johnson",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Juwan Johnson (Out)",
         "candidates": [
           {
             "gsis_id": "00-0036040",
@@ -37799,12 +37772,11 @@ export const ROSTERS_2026 = {
     "defense": [
       {
         "pos": "EDGE1",
-        "gsis_id": "00-0041095",
-        "name": "Bobby Jamison-Travis",
+        "gsis_id": "00-0031270",
+        "name": "Shelby Harris",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Shelby Harris (Out)",
         "candidates": [
           {
             "gsis_id": "00-0031270",
@@ -37876,8 +37848,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "EDGE2",
-        "gsis_id": "00-0040694",
-        "name": "Darius Alexander",
+        "gsis_id": "00-0041095",
+        "name": "Bobby Jamison-Travis",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -38286,12 +38258,12 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0036937",
-        "name": "Paulson Adebo",
+        "gsis_id": "00-0039821",
+        "name": "Andru Phillips",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Greg Newsome II (IR), Andru Phillips (Out)",
+        "starter_reason": "promoted after: Greg Newsome II (IR)",
         "candidates": [
           {
             "gsis_id": "00-0039000",
@@ -38381,12 +38353,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "SCB",
-        "gsis_id": "00-0034488",
-        "name": "Tavierre Thomas",
+        "gsis_id": "00-0039821",
+        "name": "Dru Phillips",
         "grade": "Average",
         "rating": 70,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Dru Phillips (Out)",
         "candidates": [
           {
             "gsis_id": "00-0039821",
@@ -40593,12 +40564,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "TE",
-        "gsis_id": "00-0033246",
-        "name": "Johnny Mundt",
+        "gsis_id": "00-0034351",
+        "name": "Dallas Goedert",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Dallas Goedert (Out)",
         "candidates": [
           {
             "gsis_id": "00-0034351",
@@ -41712,12 +41682,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "SS",
-        "gsis_id": "00-0036501",
-        "name": "Michael Carter II",
+        "gsis_id": "00-0034993",
+        "name": "Marcus Epps",
         "grade": "Average",
         "rating": 74,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Marcus Epps (Out)",
         "candidates": [
           {
             "gsis_id": "00-0034993",
@@ -42922,12 +42891,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "LB2",
-        "gsis_id": "00-0038577",
-        "name": "Nick Herbig",
+        "gsis_id": "00-0036333",
+        "name": "Alex Highsmith",
         "grade": "Average",
         "rating": 77,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Alex Highsmith (Out)",
         "candidates": [
           {
             "gsis_id": "00-0033886",
@@ -43351,8 +43319,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "SS",
-        "gsis_id": "00-0034277",
-        "name": "DeShon Elliott",
+        "gsis_id": "00-0041401",
+        "name": "Robert Spears-Jennings",
         "grade": "Average",
         "rating": 70,
         "rating_source": "snap_share_v1",
@@ -43399,7 +43367,8 @@ export const ROSTERS_2026 = {
             "posAbb": "SS",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: DeShon Elliott (Out)"
       }
     ]
   },
@@ -43979,12 +43948,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "LG",
-        "gsis_id": "00-0040639",
-        "name": "Grey Zabel",
+        "gsis_id": "00-0034342",
+        "name": "Quenton Nelson",
         "grade": "Above Avg",
         "rating": 84,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Quenton Nelson (Out)",
         "candidates": [
           {
             "gsis_id": "00-0034342",
@@ -44422,12 +44390,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "EDGE2",
-        "gsis_id": "00-0040647",
-        "name": "Rylie Mills",
+        "gsis_id": "00-0032387",
+        "name": "Jarran Reed",
         "grade": "Below Avg",
         "rating": 67,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Jarran Reed (Out)",
         "candidates": [
           {
             "gsis_id": "00-0031933",
@@ -45087,12 +45054,11 @@ export const ROSTERS_2026 = {
     "offense": [
       {
         "pos": "QB",
-        "gsis_id": "00-0036972",
-        "name": "Mac Jones",
+        "gsis_id": "00-0037834",
+        "name": "Brock Purdy",
         "grade": "Average",
         "rating": 74,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Brock Purdy (Out)",
         "candidates": [
           {
             "gsis_id": "00-0037834",
@@ -45314,12 +45280,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR2",
-        "gsis_id": "00-0031408",
-        "name": "Mike Evans",
+        "gsis_id": "00-0040172",
+        "name": "Jordan Watkins",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Jordan Watkins (Out)",
         "candidates": [
           {
             "gsis_id": "00-0035719",
@@ -45421,8 +45386,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0039365",
-        "name": "Jacob Cowing",
+        "gsis_id": "00-0031408",
+        "name": "Mike Evans",
         "grade": "Below Avg",
         "rating": 69,
         "rating_source": "snap_share_v1",
@@ -46751,8 +46716,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0036919",
-        "name": "Kenny Gainwell",
+        "gsis_id": "00-0038951",
+        "name": "Sean Tucker",
         "grade": "Average",
         "rating": 74,
         "rating_source": "snap_share_v1",
@@ -46787,7 +46752,8 @@ export const ROSTERS_2026 = {
             "posAbb": "RB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Kenny Gainwell (IR)"
       },
       {
         "pos": "WR1",
@@ -47471,12 +47437,11 @@ export const ROSTERS_2026 = {
     "defense": [
       {
         "pos": "EDGE1",
-        "gsis_id": "00-0039063",
-        "name": "Calijah Kancey",
+        "gsis_id": "00-0041079",
+        "name": "DeMonte Capehart",
         "grade": "Average",
         "rating": 77,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: DeMonte Capehart (Out)",
         "candidates": [
           {
             "gsis_id": "00-0041079",
@@ -47554,8 +47519,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "EDGE2",
-        "gsis_id": "00-0032889",
-        "name": "A'Shawn Robinson",
+        "gsis_id": "00-0039063",
+        "name": "Calijah Kancey",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -48068,12 +48033,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "FS",
-        "gsis_id": "00-0036993",
-        "name": "Ifeatu Melifonwu",
+        "gsis_id": "00-0036411",
+        "name": "Antoine Winfield Jr.",
         "grade": "Average",
         "rating": 74,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Antoine Winfield Jr. (Out)",
         "candidates": [
           {
             "gsis_id": "00-0036411",
@@ -49424,12 +49388,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB1",
-        "gsis_id": "00-0038121",
-        "name": "Alontae Taylor",
+        "gsis_id": "00-0037758",
+        "name": "Cor'Dale Flott",
         "grade": "Above Avg",
         "rating": 82,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Cor'Dale Flott (Out), Cordale Flott (Out)",
         "candidates": [
           {
             "gsis_id": "00-0037758",
@@ -49519,8 +49482,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0038043",
-        "name": "Joshua Williams",
+        "gsis_id": "00-0037758",
+        "name": "Cordale Flott",
         "grade": "Above Avg",
         "rating": 87,
         "rating_source": "snap_share_v1",
@@ -49947,8 +49910,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR1",
-        "gsis_id": "00-0041040",
-        "name": "Antonio Williams",
+        "gsis_id": "00-0031588",
+        "name": "Stefon Diggs",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
@@ -50037,12 +50000,13 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Antonio Williams (Out)"
       },
       {
         "pos": "WR2",
-        "gsis_id": "00-0031588",
-        "name": "Stefon Diggs",
+        "gsis_id": "00-0037742",
+        "name": "Treylon Burks",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
@@ -50135,8 +50099,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0037742",
-        "name": "Treylon Burks",
+        "gsis_id": "00-0036415",
+        "name": "Van Jefferson",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
@@ -50225,7 +50189,8 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Terry McLaurin (IR), Dyami Brown (IR)"
       },
       {
         "pos": "TE",
@@ -51092,12 +51057,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB1",
-        "gsis_id": "00-0033551",
-        "name": "Rasul Douglas",
+        "gsis_id": "00-0036375",
+        "name": "Amik Robertson",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Amik Robertson (Out)",
         "candidates": [
           {
             "gsis_id": "00-0036375",
@@ -51151,8 +51115,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0040731",
-        "name": "Trey Amos",
+        "gsis_id": "00-0033551",
+        "name": "Rasul Douglas",
         "grade": "Above Avg",
         "rating": 79,
         "rating_source": "snap_share_v1",
@@ -51209,12 +51173,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "SCB",
-        "gsis_id": "00-0039898",
-        "name": "Mike Sainristil",
+        "gsis_id": "00-0036375",
+        "name": "Amik Robertson",
         "grade": "Below Avg",
         "rating": 69,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Amik Robertson (Out)",
         "candidates": [
           {
             "gsis_id": "00-0036375",
@@ -51412,8 +51375,11 @@ export const ROSTERS_2026 = {
 
 export const ROSTERS_META = {
   "generated": "2026-12-02T00:02:44.817Z",
-  "availability_stamp": "2026-12-01T22:29:01.014Z",
-  "reconciled_by": "fetch-nflverse-roster-base.js",
+  "availability_stamp": "2026-12-03T03:41:26.378Z",
+  "reconciled_by": "reconcile-rosters-availability.mjs",
+  "reconciled_at": "2026-12-03T03:43:17.573Z",
+  "swaps_this_run": 66,
+  "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",
     "snap_counts_2026.csv",
