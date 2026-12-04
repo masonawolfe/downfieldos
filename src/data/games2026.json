@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:12:46.532Z",
+  "generated_at": "2026-12-04T05:09:06.164Z",
   "source_season": 2026,
   "sources": [
     "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
@@ -3436,16 +3436,16 @@
       "gametime": "20:15",
       "home": "LAR",
       "away": "KC",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
+      "home_score": 10,
+      "away_score": 17,
+      "total": 27,
       "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
+      "winner": "KC",
+      "margin": 7,
+      "played": true,
       "home_stats": null,
       "away_stats": null,
-      "narrative": "KC at LAR. Kickoff Thursday 20:15 ET."
+      "narrative": "KC 17, LAR 10. tight one-score win."
     },
     {
       "gameId": "2026_13_DET_ATL",

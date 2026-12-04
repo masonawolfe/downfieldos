@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-03T04:12:46.640Z",
+  "generated_at": "2026-12-04T05:09:06.278Z",
   "generated_by": "scripts/build-team-changes.js",
   "week_now": 13,
   "note": "Starters the last build saw, per team. Read and rewritten by scripts/build-team-changes.js; never edited by hand.",
@@ -721,11 +721,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0040644": {
+      "00-0039344": {
         "pos": "RB",
-        "name": "Trevor Etienne",
-        "since_week": null,
-        "replaced": null,
+        "name": "Jonathon Brooks",
+        "since_week": 13,
+        "replaced": "Trevor Etienne",
         "left_week": null
       },
       "00-0040124": {
@@ -846,6 +846,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0040644": {
+        "pos": "RB",
+        "name": "Trevor Etienne",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 13
       },
       "00-0040136": {
         "pos": "LB",
@@ -3553,13 +3560,6 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0035891": {
-        "pos": "WR",
-        "name": "Cody White",
-        "since_week": 13,
-        "replaced": null,
-        "left_week": null
-      },
       "00-0036322": {
         "pos": "WR",
         "name": "Justin Jefferson",
@@ -3572,6 +3572,13 @@
         "name": "Jordan Addison",
         "since_week": 12,
         "replaced": "Tai Felton",
+        "left_week": null
+      },
+      "00-0036259": {
+        "pos": "WR",
+        "name": "Jauan Jennings",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0035229": {
@@ -3672,10 +3679,10 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036259": {
+      "00-0035891": {
         "pos": "WR",
-        "name": "Jauan Jennings",
-        "since_week": null,
+        "name": "Cody White",
+        "since_week": 13,
         "replaced": null,
         "left_week": 13
       },
@@ -5435,11 +5442,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0039435": {
+      "00-0040503": {
         "pos": "LB",
-        "name": "Tatum Bethune",
-        "since_week": 13,
-        "replaced": "Dorian Mausi",
+        "name": "Dorian Mausi",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0037758": {
@@ -5470,6 +5477,13 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0039435": {
+        "pos": "LB",
+        "name": "Tatum Bethune",
+        "since_week": 13,
+        "replaced": "Dorian Mausi",
+        "left_week": 13
+      },
       "00-0037594": {
         "pos": "RB",
         "name": "Julius Chestnut",
@@ -5480,13 +5494,6 @@
       "00-0034837": {
         "pos": "WR",
         "name": "Calvin Ridley",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 13
-      },
-      "00-0040503": {
-        "pos": "LB",
-        "name": "Dorian Mausi",
         "since_week": null,
         "replaced": null,
         "left_week": 13
