@@ -2,17 +2,17 @@
   "meta": {
     "season": 2026,
     "source_season": 2026,
-    "generated_at": "2026-11-26T20:20:27.813Z",
+    "generated_at": "2026-12-06T14:49:39.769Z",
     "generated_by": "scripts/count-team-change-kinds.js",
     "source": "https://thetendencyreport.substack.com/feed",
     "read": {
       "status": 200,
-      "items": 11,
-      "at": "2026-11-26T20:20:27.813Z"
+      "items": 12,
+      "at": "2026-12-06T14:49:39.769Z"
     },
-    "issues_counted": 11,
-    "sentences_kept": 997,
-    "counted_through_week": 11,
+    "issues_counted": 12,
+    "sentences_kept": 1082,
+    "counted_through_week": 12,
     "counted_through_week_basis": "issues published in season 2026 only",
     "kept_counted_copy": [],
     "rules": {
@@ -36,16 +36,16 @@
   },
   "kinds": {
     "out_or_back": {
-      "sentences": 49,
-      "issues": 11
+      "sentences": 52,
+      "issues": 12
     },
     "role": {
-      "sentences": 31,
-      "issues": 10
+      "sentences": 36,
+      "issues": 11
     },
     "roster_move": {
-      "sentences": 22,
-      "issues": 9
+      "sentences": 23,
+      "issues": 10
     },
     "play_caller": {
       "sentences": 3,
@@ -237,6 +237,22 @@
         "out_or_back": 2,
         "role": 1,
         "roster_move": 2,
+        "play_caller": 0,
+        "betting": 0,
+        "next_draft": 0
+      }
+    },
+    {
+      "key": "https://thetendencyreport.substack.com/p/yards-are-not-the-ball",
+      "title": "Yards Are Not the Ball",
+      "published": "2026-12-01T10:30:00.000Z",
+      "season": 2026,
+      "week": 12,
+      "sentences_kept": 85,
+      "counts": {
+        "out_or_back": 3,
+        "role": 5,
+        "roster_move": 1,
         "play_caller": 0,
         "betting": 0,
         "next_draft": 0
