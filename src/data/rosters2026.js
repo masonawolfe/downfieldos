@@ -3,9 +3,13 @@
 // modifier), not a player evaluation. See rating_source on each row. UI
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
-// Generated: 2026-12-05T14:36:57.203Z
+// Generated: 2026-12-05T14:36:57.202Z
+// Reconciled: 2026-12-06T13:17:36.490Z against availability_2026.json
+//             (generated 2026-12-06T13:16:00.782Z) — 4 swap(s),
+//             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
+//                   or:            node scripts/reconcile-rosters-availability.mjs
 // E-044 (2026-09-20): each starter row carries a `candidates` array
 // (pos_rank 1-3 pool) so the board build can re-pick against today's
 // availability at ship time. ROSTERS_META.availability_stamp names the
@@ -13201,8 +13205,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "TE",
-        "gsis_id": "00-0038041",
-        "name": "Jake Ferguson",
+        "gsis_id": "00-0039530",
+        "name": "Brevyn Spann-Ford",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
@@ -13261,7 +13265,8 @@ export const ROSTERS_2026 = {
             "posAbb": "TE",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Jake Ferguson (Out)"
       },
       {
         "pos": "LT",
@@ -16821,7 +16826,7 @@ export const ROSTERS_2026 = {
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Aidan Hutchinson (IR), Malcolm Rodriguez (Out)",
+        "starter_reason": "promoted after: Aidan Hutchinson (IR), Malcolm Rodriguez (IR)",
         "candidates": [
           {
             "gsis_id": "00-0036964",
@@ -17092,7 +17097,7 @@ export const ROSTERS_2026 = {
         "grade": "Average",
         "rating": 73,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Malcolm Rodriguez (Out)",
+        "starter_reason": "promoted after: Malcolm Rodriguez (IR)",
         "candidates": [
           {
             "gsis_id": "00-0036964",
@@ -43561,8 +43566,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0041512",
-        "name": "Jadarian Price",
+        "gsis_id": "00-0038797",
+        "name": "Emanuel Wilson",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -43633,7 +43638,8 @@ export const ROSTERS_2026 = {
             "posAbb": "RB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Jadarian Price (Out)"
       },
       {
         "pos": "WR1",
@@ -44465,8 +44471,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "EDGE2",
-        "gsis_id": "00-0032387",
-        "name": "Jarran Reed",
+        "gsis_id": "00-0040647",
+        "name": "Rylie Mills",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -44555,7 +44561,8 @@ export const ROSTERS_2026 = {
             "posAbb": "ROLB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Jarran Reed (Out)"
       },
       {
         "pos": "DT",
@@ -48554,7 +48561,7 @@ export const ROSTERS_2026 = {
         "grade": "Average",
         "rating": 74,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Wan'Dale Robinson (IR), Chimere Dike (Out)",
+        "starter_reason": "promoted after: Wan'Dale Robinson (IR), Chimere Dike (IR)",
         "candidates": [
           {
             "gsis_id": "00-0041438",
@@ -50175,12 +50182,12 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0036415",
-        "name": "Van Jefferson",
+        "gsis_id": "00-0036626",
+        "name": "Dyami Brown",
         "grade": "Average",
         "rating": 70,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Terry McLaurin (IR), Dyami Brown (IR)",
+        "starter_reason": "promoted after: Terry McLaurin (IR)",
         "candidates": [
           {
             "gsis_id": "00-0041040",
@@ -51441,8 +51448,11 @@ export const ROSTERS_2026 = {
 
 export const ROSTERS_META = {
   "generated": "2026-12-05T14:36:57.202Z",
-  "availability_stamp": "2026-12-05T13:12:36.304Z",
-  "reconciled_by": "fetch-nflverse-roster-base.js",
+  "availability_stamp": "2026-12-06T13:16:00.782Z",
+  "reconciled_by": "reconcile-rosters-availability.mjs",
+  "reconciled_at": "2026-12-06T13:17:36.490Z",
+  "swaps_this_run": 4,
+  "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",
     "snap_counts_2026.csv",
