@@ -4,7 +4,7 @@
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
 // Generated: 2026-12-05T14:36:57.202Z
-// Reconciled: 2026-12-08T15:26:14.345Z against availability_2026.json
+// Reconciled: 2026-12-08T15:50:32.090Z against availability_2026.json
 //             (generated 2026-12-08T15:24:19.396Z) — 0 swap(s),
 //             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
@@ -51467,7 +51467,7 @@ export const ROSTERS_META = {
   "generated": "2026-12-05T14:36:57.202Z",
   "availability_stamp": "2026-12-08T15:24:19.396Z",
   "reconciled_by": "reconcile-rosters-availability.mjs",
-  "reconciled_at": "2026-12-08T15:26:14.345Z",
+  "reconciled_at": "2026-12-08T15:50:32.090Z",
   "swaps_this_run": 0,
   "no_backup_this_run": 0,
   "sources": [
