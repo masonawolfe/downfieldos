@@ -2,17 +2,17 @@
   "meta": {
     "season": 2026,
     "source_season": 2026,
-    "generated_at": "2026-12-06T14:49:39.769Z",
+    "generated_at": "2026-12-08T15:14:48.749Z",
     "generated_by": "scripts/count-team-change-kinds.js",
     "source": "https://thetendencyreport.substack.com/feed",
     "read": {
       "status": 200,
-      "items": 12,
-      "at": "2026-12-06T14:49:39.769Z"
+      "items": 13,
+      "at": "2026-12-08T15:14:48.749Z"
     },
-    "issues_counted": 12,
-    "sentences_kept": 1082,
-    "counted_through_week": 12,
+    "issues_counted": 13,
+    "sentences_kept": 1162,
+    "counted_through_week": 13,
     "counted_through_week_basis": "issues published in season 2026 only",
     "kept_counted_copy": [],
     "rules": {
@@ -36,20 +36,20 @@
   },
   "kinds": {
     "out_or_back": {
-      "sentences": 52,
-      "issues": 12
+      "sentences": 58,
+      "issues": 13
     },
     "role": {
       "sentences": 36,
       "issues": 11
     },
     "roster_move": {
-      "sentences": 23,
-      "issues": 10
+      "sentences": 24,
+      "issues": 11
     },
     "play_caller": {
-      "sentences": 3,
-      "issues": 2
+      "sentences": 4,
+      "issues": 3
     },
     "betting": {
       "sentences": 3,
@@ -254,6 +254,22 @@
         "role": 5,
         "roster_move": 1,
         "play_caller": 0,
+        "betting": 0,
+        "next_draft": 0
+      }
+    },
+    {
+      "key": "https://thetendencyreport.substack.com/p/the-quarterback-nobody-planned-on",
+      "title": "The Quarterback Nobody Planned On",
+      "published": "2026-12-08T15:08:11.000Z",
+      "season": 2026,
+      "week": 13,
+      "sentences_kept": 80,
+      "counts": {
+        "out_or_back": 6,
+        "role": 0,
+        "roster_move": 1,
+        "play_caller": 1,
         "betting": 0,
         "next_draft": 0
       }
