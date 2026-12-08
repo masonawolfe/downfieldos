@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:07:04.948Z",
+  "generated_at": "2026-12-08T11:48:33.380Z",
   "source_season": 2026,
   "sources": [
     "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
@@ -3683,16 +3683,16 @@
       "gametime": "20:15",
       "home": "SEA",
       "away": "DAL",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
+      "home_score": 36,
+      "away_score": 10,
+      "total": 46,
       "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
+      "winner": "SEA",
+      "margin": 26,
+      "played": true,
       "home_stats": null,
       "away_stats": null,
-      "narrative": "DAL at SEA. Kickoff Monday 20:15 ET."
+      "narrative": "SEA 36, DAL 10. blowout."
     },
     {
       "gameId": "2026_14_MIN_NE",
