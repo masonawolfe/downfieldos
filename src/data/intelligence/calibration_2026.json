@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generated_at": "2026-12-09T17:51:04.273Z",
+    "generated_at": "2026-12-09T18:18:38.344Z",
     "source_season": 2026,
     "sources": [
       "src/data/intelligence/weekly_actuals_2026.json",
@@ -10,11 +10,11 @@
       "src/data/playerBoard2026.js",
       "src/data/schedule2026.js"
     ],
-    "generated_utc": "2026-12-09T17:51:04.273Z",
+    "generated_utc": "2026-12-09T18:18:38.344Z",
     "actuals_source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz",
     "actuals_generated_utc": "2026-12-08T11:48:14.158Z",
     "weekly_board_generated_utc": "2026-12-09T17:51:03.406Z",
-    "player_board_generated_utc": "2026-12-09T17:51:02.878Z",
+    "player_board_generated_utc": "2026-12-09T18:18:37.027Z",
     "projections_source": "src/data/intelligence/weekly_projections/2026-wNN.json — frozen pre-kickoff snapshots (E-052). Never the live weeklyBoard2026.js.",
     "weeks_complete": [
       1,
@@ -1109,7 +1109,7 @@
     },
     "live_recompute": {
       "label": "NOT the record. The same figures recomputed from the rows in this file on this build; nflverse stat corrections move these, never the frozen note above.",
-      "generated_at": "2026-12-09T17:51:04.273Z",
+      "generated_at": "2026-12-09T18:18:38.344Z",
       "figures_differing_from_frozen": 0,
       "differing": [],
       "date": "2026-11-07",
