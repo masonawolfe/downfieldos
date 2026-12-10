@@ -4,10 +4,10 @@
 
 | | |
 |---|---|
-| This build | 2026-12-09T18:18:40.720Z |
+| This build | 2026-12-10T19:31:28.572Z |
 | Mode | AUTOMATIC (data-board.yml) |
-| Prior build | 2026-12-09T17:51:06.654Z |
-| Ranked rows this build | 498 |
+| Prior build | 2026-12-09T18:18:40.720Z |
+| Ranked rows this build | 497 |
 | Ranked rows prior build | 498 |
 
 ---
@@ -21,4 +21,6 @@ _None._
 _None._
 
 ## Dropped (in the prior build, not in this one; up to 20)
-_None._
+| Prior # | Player | Pos | Team | Prior VORP |
+|---:|---|:---:|:---:|---:|
+| 168 | Jadarian Price | RB | SEA | -61 |

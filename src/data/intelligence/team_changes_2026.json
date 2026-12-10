@@ -2,9 +2,9 @@
   "meta": {
     "season": 2026,
     "source_season": 2026,
-    "generated_at": "2026-12-09T18:18:41.381Z",
+    "generated_at": "2026-12-10T19:31:29.233Z",
     "generated_by": "scripts/build-team-changes.js",
-    "label": "Updated December 9, 2026",
+    "label": "Updated December 10, 2026",
     "label_basis": "the build's own time (generated_at) as a calendar date in US Eastern time, the date a reader sees on the card",
     "graded_week": 13,
     "week_now": 14,
@@ -13,40 +13,14 @@
       "latest_transactions_week": 13,
       "latest_report_week": 13
     },
-    "total_items": 155,
+    "total_items": 157,
     "first_build": false,
     "state_reset": null,
     "injury_report_weeks_behind": {
-      "ARI": 12,
-      "ATL": 12,
       "BAL": 12,
-      "BUF": 12,
-      "CAR": 12,
-      "CHI": 12,
-      "CIN": 12,
-      "CLE": 12,
-      "DAL": 12,
-      "DEN": 12,
-      "DET": 12,
-      "GB": 12,
-      "HOU": 12,
       "IND": 12,
-      "JAX": 12,
-      "LAC": 12,
       "LV": 12,
-      "MIA": 12,
-      "MIN": 12,
-      "NE": 12,
-      "NO": 12,
-      "NYG": 12,
-      "NYJ": 12,
-      "PHI": 12,
-      "PIT": 12,
-      "SEA": 12,
-      "SF": 12,
-      "TB": 12,
-      "TEN": 12,
-      "WAS": 12
+      "NYJ": 12
     },
     "skipped_release_weeks": [
       {
@@ -70,7 +44,7 @@
         "rows": 79
       }
     ],
-    "releases_left_out": 4,
+    "releases_left_out": 3,
     "unknown_teams": {},
     "unknown_positions": [],
     "kind_rank": {
@@ -82,11 +56,11 @@
     "sources": [
       {
         "file": "src/data/intelligence/injuries_2026.json",
-        "generated": "2026-12-04T13:59:34.713Z"
+        "generated": "2026-12-09T18:50:50.730Z"
       },
       {
         "file": "src/data/intelligence/availability_2026.json",
-        "generated": "2026-12-09T17:49:18.456Z"
+        "generated": "2026-12-10T19:29:50.715Z"
       },
       {
         "file": "src/data/intelligence/weekly_transactions_2026.json",
@@ -94,7 +68,7 @@
       },
       {
         "file": "src/data/rosters2026.js",
-        "generated": "2026-12-09T18:18:35.926Z"
+        "generated": "2026-12-10T19:31:24.846Z"
       },
       {
         "file": "src/data/intelligence/weekly_actuals_2026.json",
@@ -102,7 +76,7 @@
       },
       {
         "file": "data/team_changes_starters.json",
-        "generated": "2026-12-09T17:51:07.137Z"
+        "generated": "2026-12-09T18:18:41.381Z"
       },
       {
         "file": "data/team_changes_weights.json",
@@ -132,181 +106,169 @@
   "teams": {
     "ARI": [
       {
-        "gsis_id": "00-0041561",
-        "name": "Carson Beck",
-        "position": "QB",
-        "week": 12,
+        "gsis_id": "00-0036331",
+        "name": "Devin Duvernay",
+        "position": "WR",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-04T06:23:13.186Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-10T19:29:50.715Z"
+          }
+        ],
+        "kind": "roster_move",
+        "detail": "released",
+        "sentence": "Released wide receiver Devin Duvernay before week 13.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0037157",
+        "name": "Bam Knight",
+        "position": "RB",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Quarterback Carson Beck was listed out on the week 12 injury report.",
+        "sentence": "Running back Bam Knight was listed out on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0039577",
-        "name": "Kedon Slovis",
+        "gsis_id": "00-0041561",
+        "name": "Carson Beck",
         "position": "QB",
-        "week": 14,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Kedon Slovis moved into the starting lineup at quarterback on the depth chart before week 14, in place of Carson Beck.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
-          }
-        ],
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0041564",
-        "name": "Riley Wilson",
-        "position": "EDGE",
-        "week": 14,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Riley Wilson moved into the starting lineup at edge rusher on the depth chart before week 14, in place of Josh Sweat.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
-          }
-        ],
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0038397",
-        "name": "Evan Hull",
-        "position": "RB",
         "week": 13,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Evan Hull moved into the starting lineup at running back on the depth chart before week 13, in place of Bam Knight.",
         "sources": [
           {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Quarterback Carson Beck was listed out on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0041368",
-        "name": "Harrison Wallace III",
-        "position": "WR",
+        "gsis_id": "00-0039807",
+        "name": "Max Melton",
+        "position": "CB",
         "week": 13,
-        "kind": "role",
         "sources": [
           {
-            "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-08T11:48:14.158Z"
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
-        "detail": "role_up",
-        "sentence": "Wide receiver Harrison Wallace III drew 10 targets in week 13, up from an average of 4.3 over the previous 3 games.",
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Cornerback Max Melton was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0036933",
+        "name": "Zaven Collins",
+        "position": "LB",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Linebacker Zaven Collins was listed questionable on the week 13 injury report.",
         "matters": true
       }
     ],
     "ATL": [
       {
-        "gsis_id": "00-0038628",
-        "name": "DeMarcco Hellams",
-        "position": "S",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Safety DeMarcco Hellams was listed out on the week 12 injury report.",
-        "matters": true
-      },
-      {
         "gsis_id": "00-0037741",
         "name": "Jahan Dotson",
         "position": "WR",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Wide receiver Jahan Dotson was listed out on the week 12 injury report.",
+        "sentence": "Wide receiver Jahan Dotson was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0037815",
+        "name": "Cameron Thomas",
+        "position": "DE",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Defensive end Cameron Thomas was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0038628",
+        "name": "DeMarcco Hellams",
+        "position": "S",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Safety DeMarcco Hellams was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0039048",
         "name": "Matthew Bergeron",
         "position": "G",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Guard Matthew Bergeron was listed out on the week 12 injury report.",
+        "detail": "questionable",
+        "sentence": "Guard Matthew Bergeron was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0027973",
-        "name": "Andy Dalton",
+        "gsis_id": "00-0039917",
+        "name": "Michael Penix Jr.",
         "position": "QB",
-        "week": 14,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Andy Dalton moved into the starting lineup at quarterback on the depth chart before week 14, in place of Michael Penix Jr..",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
-          }
-        ],
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0038542",
-        "name": "Bijan Robinson",
-        "position": "RB",
         "week": 13,
-        "kind": "role",
         "sources": [
           {
-            "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-08T11:48:14.158Z"
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
-        "detail": "role_up",
-        "sentence": "Running back Bijan Robinson drew 11 targets in week 13, up from an average of 4.7 over the previous 3 games.",
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Quarterback Michael Penix Jr. was listed questionable on the week 13 injury report.",
         "matters": true
       }
     ],
@@ -319,7 +281,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -335,7 +297,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -351,7 +313,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -367,11 +329,11 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
@@ -385,84 +347,72 @@
         "gsis_id": "00-0037288",
         "name": "Christian Benford",
         "position": "CB",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Cornerback Christian Benford was listed questionable on the week 12 injury report.",
+        "sentence": "Cornerback Christian Benford was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0038933",
         "name": "Dalton Kincaid",
         "position": "TE",
-        "week": 12,
+        "week": 13,
+        "kind": "role",
         "sources": [
           {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "file": "src/data/intelligence/weekly_actuals_2026.json",
+            "generated": "2026-12-08T11:48:14.158Z"
           }
         ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Tight end Dalton Kincaid was listed questionable on the week 12 injury report.",
+        "detail": "role_up",
+        "sentence": "Tight end Dalton Kincaid drew 7 targets in week 13, up from an average of 2.7 over the previous 3 games.",
         "matters": true
-      },
-      {
-        "gsis_id": "00-0038548",
-        "name": "O'Cyrus Torrence",
-        "position": "G",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Guard O'Cyrus Torrence was listed questionable on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0038557",
-        "name": "Dorian Williams",
-        "position": "LB",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Linebacker Dorian Williams was listed questionable on the week 12 injury report.",
-        "matters": false
       },
       {
         "gsis_id": "00-0040724",
         "name": "T.J. Sanders",
         "position": "DE",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Defensive end T.J. Sanders was listed questionable on the week 12 injury report.",
+        "sentence": "Defensive end T.J. Sanders was listed questionable on the week 13 injury report.",
         "matters": false
       }
     ],
     "CAR": [
+      {
+        "gsis_id": "00-0037007",
+        "name": "Patrick Jones II",
+        "position": "LB",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-10T19:29:50.715Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "back",
+        "sentence": "Linebacker Patrick Jones II was listed out for week 12 and was not listed out for week 13.",
+        "matters": true
+      },
       {
         "gsis_id": "00-0039344",
         "name": "Jonathon Brooks",
@@ -480,19 +430,35 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0037007",
-        "name": "Patrick Jones II",
-        "position": "LB",
-        "week": 12,
+        "gsis_id": "00-0041034",
+        "name": "Monroe Freeling",
+        "position": "T",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Linebacker Patrick Jones II was listed out on the week 12 injury report.",
+        "detail": "questionable",
+        "sentence": "Tackle Monroe Freeling was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0037196",
+        "name": "Rasheed Walker",
+        "position": "T",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Tackle Rasheed Walker was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
@@ -507,94 +473,62 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "reserve",
         "sentence": "Wide receiver Xavier Legette moved to injured reserve before week 13.",
         "matters": false
-      },
-      {
-        "gsis_id": "00-0035687",
-        "name": "Bobby Okereke",
-        "position": "LB",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Linebacker Bobby Okereke was listed out on the week 12 injury report.",
-        "matters": false
-      },
-      {
-        "gsis_id": "00-0036825",
-        "name": "Feleipe Franks",
-        "position": "TE",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Tight end Feleipe Franks was listed questionable on the week 12 injury report.",
-        "matters": false
       }
     ],
     "CHI": [
       {
-        "gsis_id": "00-0038111",
-        "name": "Kyler Gordon",
-        "position": "CB",
-        "week": 12,
+        "gsis_id": "00-0040126",
+        "name": "Colston Loveland",
+        "position": "TE",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Cornerback Kyler Gordon was listed out on the week 12 injury report.",
+        "sentence": "Tight end Colston Loveland was listed out on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0037271",
-        "name": "D'Marco Jackson",
-        "position": "LB",
-        "week": 12,
+        "gsis_id": "00-0038932",
+        "name": "Darnell Wright",
+        "position": "T",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Linebacker D'Marco Jackson was listed questionable on the week 12 injury report.",
+        "sentence": "Tackle Darnell Wright was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0039071",
-        "name": "Tyrique Stevenson",
+        "gsis_id": "00-0038111",
+        "name": "Kyler Gordon",
         "position": "CB",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Cornerback Tyrique Stevenson was listed questionable on the week 12 injury report.",
+        "sentence": "Cornerback Kyler Gordon was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
@@ -608,11 +542,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
+            "generated": "2026-12-10T19:31:24.846Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "generated": "2026-12-09T18:18:41.381Z"
           }
         ],
         "matters": true
@@ -628,11 +562,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
+            "generated": "2026-12-10T19:31:24.846Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "generated": "2026-12-09T18:18:41.381Z"
           }
         ],
         "matters": true
@@ -643,48 +577,52 @@
         "gsis_id": "00-0035702",
         "name": "Dalton Risner",
         "position": "G",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Guard Dalton Risner was listed out on the week 12 injury report.",
+        "detail": "back",
+        "sentence": "Guard Dalton Risner was listed out for week 12 and was not listed out for week 13.",
         "matters": true
       },
       {
-        "gsis_id": "00-0038619",
-        "name": "Andrei Iosivas",
-        "position": "WR",
-        "week": 12,
+        "gsis_id": "00-0036442",
+        "name": "Joe Burrow",
+        "position": "QB",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Wide receiver Andrei Iosivas was listed questionable on the week 12 injury report.",
+        "sentence": "Quarterback Joe Burrow was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0036410",
         "name": "Tee Higgins",
         "position": "WR",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Wide receiver Tee Higgins was listed questionable on the week 12 injury report.",
+        "sentence": "Wide receiver Tee Higgins was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
@@ -698,11 +636,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
+            "generated": "2026-12-10T19:31:24.846Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "generated": "2026-12-09T18:18:41.381Z"
           }
         ],
         "matters": true
@@ -737,7 +675,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
@@ -746,55 +684,19 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0038715",
-        "name": "Ronnie Hickman Jr.",
-        "position": "S",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          },
-          {
-            "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "back",
-        "sentence": "Safety Ronnie Hickman Jr. was listed out for week 10 and was not listed out for week 12.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0041049",
-        "name": "Austin Barber",
-        "position": "T",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Tackle Austin Barber was listed questionable on the week 12 injury report.",
-        "matters": true
-      },
-      {
         "gsis_id": "00-0041037",
         "name": "Denzel Boston",
         "position": "WR",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Wide receiver Denzel Boston was listed questionable on the week 12 injury report.",
+        "sentence": "Wide receiver Denzel Boston was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
@@ -808,14 +710,46 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
+            "generated": "2026-12-10T19:31:24.846Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "generated": "2026-12-09T18:18:41.381Z"
           }
         ],
         "matters": true
+      },
+      {
+        "gsis_id": "00-0041547",
+        "name": "KC Concepcion",
+        "position": "WR",
+        "week": 13,
+        "kind": "role",
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_actuals_2026.json",
+            "generated": "2026-12-08T11:48:14.158Z"
+          }
+        ],
+        "detail": "role_down",
+        "sentence": "Wide receiver KC Concepcion drew 3 targets in week 13, down from an average of 7.3 over the previous 3 games.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0033876",
+        "name": "Derek Barnett",
+        "position": "DE",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Defensive end Derek Barnett was listed out on the week 13 injury report.",
+        "matters": false
       }
     ],
     "DAL": [
@@ -823,84 +757,88 @@
         "gsis_id": "00-0038041",
         "name": "Jake Ferguson",
         "position": "TE",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Tight end Jake Ferguson was listed out on the week 12 injury report.",
+        "sentence": "Tight end Jake Ferguson was listed out on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0035227",
         "name": "P.J. Locke",
         "position": "S",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Safety P.J. Locke was listed out on the week 12 injury report.",
+        "detail": "back",
+        "sentence": "Safety P.J. Locke was listed out for week 12 and was not listed out for week 13.",
         "matters": true
       },
       {
         "gsis_id": "00-0040007",
         "name": "Tyler Booker",
         "position": "G",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Guard Tyler Booker was listed out on the week 12 injury report.",
+        "detail": "questionable",
+        "sentence": "Guard Tyler Booker was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0035705",
         "name": "Jalen Thompson",
-        "position": "S",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Safety Jalen Thompson was listed questionable on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0038551",
-        "name": "Kendre Miller",
-        "position": "RB",
-        "week": 14,
+        "position": "SS",
+        "week": 13,
         "kind": "role",
         "detail": "new_starter",
-        "sentence": "Kendre Miller moved into the starting lineup at running back on the depth chart before week 14, in place of Hunter Luepke.",
+        "sentence": "Jalen Thompson moved into the starting lineup at strong safety on the depth chart before week 13, in place of Markquese Bell.",
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
+            "generated": "2026-12-10T19:31:24.846Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "generated": "2026-12-09T18:18:41.381Z"
           }
         ],
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0037247",
+        "name": "George Pickens",
+        "position": "WR",
+        "week": 13,
+        "kind": "role",
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_actuals_2026.json",
+            "generated": "2026-12-08T11:48:14.158Z"
+          }
+        ],
+        "detail": "role_down",
+        "sentence": "Wide receiver George Pickens drew 5 targets in week 13, down from an average of 12.3 over the previous 3 games.",
         "matters": true
       }
     ],
@@ -917,7 +855,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "roster_move",
@@ -926,39 +864,19 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0037085",
-        "name": "Tyler Badie",
+        "gsis_id": "00-0040730",
+        "name": "RJ Harvey",
         "position": "RB",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Running back Tyler Badie was listed questionable on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0040730",
-        "name": "RJ Harvey",
-        "position": "RB",
-        "week": 14,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "RJ Harvey moved into the starting lineup at running back on the depth chart before week 14, in place of Tyler Badie.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
-          }
-        ],
+        "sentence": "Running back RJ Harvey was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
@@ -981,54 +899,102 @@
         "gsis_id": "00-0040240",
         "name": "Caleb Lohner",
         "position": "TE",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Tight end Caleb Lohner was listed out on the week 12 injury report.",
+        "sentence": "Tight end Caleb Lohner was listed out on the week 13 injury report.",
+        "matters": false
+      },
+      {
+        "gsis_id": "00-0035663",
+        "name": "Taylor Rapp",
+        "position": "S",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-10T19:29:50.715Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "back",
+        "sentence": "Safety Taylor Rapp was listed out for week 12 and was not listed out for week 13.",
         "matters": false
       }
     ],
     "DET": [
       {
-        "gsis_id": "00-0033294",
-        "name": "Chuck Clark",
-        "position": "S",
-        "week": 12,
+        "gsis_id": "00-0037289",
+        "name": "Malcolm Rodriguez",
+        "position": "LB",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Linebacker Malcolm Rodriguez was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0039141",
+        "name": "Brian Branch",
+        "position": "S",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Safety Chuck Clark was listed questionable on the week 12 injury report.",
+        "sentence": "Safety Brian Branch was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0041441",
         "name": "Derrick Moore",
-        "position": "EDGE",
-        "week": 14,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Derrick Moore moved into the starting lineup at edge rusher on the depth chart before week 14.",
+        "position": "DE",
+        "week": 13,
         "sources": [
           {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Defensive end Derrick Moore was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0040728",
+        "name": "Tate Ratledge",
+        "position": "G",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Guard Tate Ratledge was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
@@ -1042,51 +1008,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
+            "generated": "2026-12-10T19:31:24.846Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
-          }
-        ],
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0038660",
-        "name": "Trevor Nowaske",
-        "position": "LB",
-        "week": 14,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Trevor Nowaske moved into the starting lineup at linebacker on the depth chart before week 14, in place of Malcolm Rodriguez.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
-          }
-        ],
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0041439",
-        "name": "Blake Miller",
-        "position": "RT",
-        "week": 13,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Blake Miller moved into the starting lineup at right tackle on the depth chart before week 13, in place of Blake Miller.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "generated": "2026-12-09T18:18:41.381Z"
           }
         ],
         "matters": true
@@ -1094,83 +1020,83 @@
     ],
     "GB": [
       {
-        "gsis_id": "00-0037091",
-        "name": "Bo Melton",
+        "gsis_id": "00-0038124",
+        "name": "Christian Watson",
         "position": "WR",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Wide receiver Bo Melton was listed questionable on the week 12 injury report.",
+        "sentence": "Wide receiver Christian Watson was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0039867",
+        "name": "Javon Bullard",
+        "position": "S",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Safety Javon Bullard was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0035700",
         "name": "Josh Jacobs",
         "position": "RB",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Running back Josh Jacobs was listed questionable on the week 12 injury report.",
+        "sentence": "Running back Josh Jacobs was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0035133",
+        "name": "Keisean Nixon",
+        "position": "CB",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Cornerback Keisean Nixon was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0029592",
         "name": "Kevin Zeitler",
         "position": "G",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Guard Kevin Zeitler was listed questionable on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0036932",
-        "name": "Micah Parsons",
-        "position": "LB",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Linebacker Micah Parsons was listed questionable on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0037076",
-        "name": "Sean Rhyan",
-        "position": "C",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Center Sean Rhyan was listed questionable on the week 12 injury report.",
+        "sentence": "Guard Kevin Zeitler was listed questionable on the week 13 injury report.",
         "matters": true
       }
     ],
@@ -1179,89 +1105,81 @@
         "gsis_id": "00-0031565",
         "name": "Danielle Hunter",
         "position": "DE",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Defensive end Danielle Hunter was listed out on the week 12 injury report.",
+        "sentence": "Defensive end Danielle Hunter was listed out on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0038608",
         "name": "Kayshon Boutte",
         "position": "WR",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Wide receiver Kayshon Boutte was listed out on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0041532",
-        "name": "Keylan Rutledge",
-        "position": "G",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Guard Keylan Rutledge was listed out on the week 12 injury report.",
+        "sentence": "Wide receiver Kayshon Boutte was listed out on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0039849",
         "name": "Marvin Harrison Jr.",
         "position": "WR",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          },
-          {
-            "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "back",
-        "sentence": "Wide receiver Marvin Harrison Jr. was listed out for week 11 and was not listed out for week 12.",
+        "detail": "questionable",
+        "sentence": "Wide receiver Marvin Harrison Jr. was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0040583",
-        "name": "Woody Marks",
-        "position": "RB",
-        "week": 12,
+        "gsis_id": "00-0038977",
+        "name": "Tank Dell",
+        "position": "WR",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          },
-          {
-            "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "back",
-        "sentence": "Running back Woody Marks was listed out for week 11 and was not listed out for week 12.",
+        "detail": "questionable",
+        "sentence": "Wide receiver Tank Dell was listed questionable on the week 13 injury report.",
         "matters": true
+      },
+      {
+        "gsis_id": "00-0037633",
+        "name": "Jacob Hummel",
+        "position": "LB",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Linebacker Jacob Hummel was listed out on the week 13 injury report.",
+        "matters": false
       }
     ],
     "IND": [
@@ -1273,7 +1191,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -1289,7 +1207,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -1305,7 +1223,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -1321,7 +1239,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -1337,7 +1255,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -1351,84 +1269,80 @@
         "gsis_id": "00-0040719",
         "name": "Bhayshul Tuten",
         "position": "RB",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Running back Bhayshul Tuten was listed out on the week 12 injury report.",
+        "sentence": "Running back Bhayshul Tuten was listed out on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0040329",
-        "name": "BJ Green II",
-        "position": "DE",
-        "week": 12,
+        "gsis_id": "00-0038935",
+        "name": "Brenton Strange",
+        "position": "TE",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Defensive end BJ Green II was listed out on the week 12 injury report.",
+        "sentence": "Tight end Brenton Strange was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0039353",
+        "name": "Jarrian Jones",
+        "position": "CB",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Cornerback Jarrian Jones was listed out on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0038606",
         "name": "Parker Washington",
         "position": "WR",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Wide receiver Parker Washington was listed out on the week 12 injury report.",
+        "sentence": "Wide receiver Parker Washington was listed out on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0036985",
-        "name": "Robert Hainsey",
-        "position": "C",
-        "week": 12,
+        "gsis_id": "00-0036975",
+        "name": "Walker Little",
+        "position": "T",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Center Robert Hainsey was listed questionable on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0036158",
-        "name": "J.K. Dobbins",
-        "position": "RB",
-        "week": 14,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "J.K. Dobbins moved into the starting lineup at running back on the depth chart before week 14.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
-          }
-        ],
+        "detail": "out",
+        "sentence": "Tackle Walker Little was listed out on the week 13 injury report.",
         "matters": true
       }
     ],
@@ -1445,7 +1359,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
@@ -1461,7 +1375,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -1477,7 +1391,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -1493,11 +1407,11 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
@@ -1513,7 +1427,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -1524,83 +1438,87 @@
     ],
     "LAC": [
       {
-        "gsis_id": "00-0036355",
-        "name": "Justin Herbert",
-        "position": "QB",
-        "week": 12,
+        "gsis_id": "00-0039391",
+        "name": "Kimani Vidal",
+        "position": "RB",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Quarterback Justin Herbert was listed out on the week 12 injury report.",
+        "sentence": "Running back Kimani Vidal was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0041105",
+        "name": "Logan Taylor",
+        "position": "G",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Guard Logan Taylor was listed out on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0038454",
         "name": "Keaton Mitchell",
         "position": "RB",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Running back Keaton Mitchell was listed out on the week 12 injury report.",
+        "detail": "back",
+        "sentence": "Running back Keaton Mitchell was listed out for week 12 and was not listed out for week 13.",
         "matters": true
       },
       {
         "gsis_id": "00-0033885",
         "name": "David Njoku",
         "position": "TE",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Tight end David Njoku was listed questionable on the week 12 injury report.",
+        "sentence": "Tight end David Njoku was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0039366",
-        "name": "Tarheeb Still",
-        "position": "CB",
-        "week": 12,
+        "gsis_id": "00-0036355",
+        "name": "Justin Herbert",
+        "position": "QB",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Cornerback Tarheeb Still was listed questionable on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0039111",
-        "name": "Tuli Tuipulotu",
-        "position": "DE",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Defensive end Tuli Tuipulotu was listed questionable on the week 12 injury report.",
+        "sentence": "Quarterback Justin Herbert was listed questionable on the week 13 injury report.",
         "matters": true
       }
     ],
@@ -1629,7 +1547,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -1648,11 +1566,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
+            "generated": "2026-12-10T19:31:24.846Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "generated": "2026-12-09T18:18:41.381Z"
           }
         ],
         "matters": true
@@ -1669,7 +1587,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
@@ -1719,7 +1637,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -1735,7 +1653,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -1751,7 +1669,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -1767,7 +1685,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -1789,7 +1707,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
@@ -1798,76 +1716,68 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0039156",
-        "name": "Julius Brents",
-        "position": "CB",
-        "week": 12,
+        "gsis_id": "00-0036248",
+        "name": "Austin Jackson",
+        "position": "T",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Cornerback Julius Brents was listed out on the week 12 injury report.",
+        "sentence": "Tackle Austin Jackson was listed out on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0037666",
-        "name": "Jalen Tolbert",
-        "position": "WR",
+        "gsis_id": "00-0036171",
+        "name": "Aaron Brewer",
+        "position": "C",
         "week": 13,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Jalen Tolbert moved into the starting lineup at wide receiver on the depth chart before week 13, in place of Malik Washington.",
         "sources": [
           {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Center Aaron Brewer was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0034779",
-        "name": "Ronnie Harrison",
+        "gsis_id": "00-0039156",
+        "name": "Julius Brents",
+        "position": "CB",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Cornerback Julius Brents was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0036362",
+        "name": "Willie Gay Jr.",
         "position": "LB",
         "week": 13,
         "sources": [
           {
-            "file": "src/data/intelligence/weekly_transactions_2026.json",
-            "generated": "2026-12-04T06:23:13.186Z"
-          },
-          {
-            "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "reserve",
-        "sentence": "Linebacker Ronnie Harrison moved to injured reserve before week 13.",
-        "matters": false
-      },
-      {
-        "gsis_id": "00-0032065",
-        "name": "Bradley Pinion",
-        "position": "P",
-        "week": 12,
-        "sources": [
-          {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Punter Bradley Pinion was listed out on the week 12 injury report.",
-        "matters": false
+        "detail": "questionable",
+        "sentence": "Linebacker Willie Gay Jr. was listed questionable on the week 13 injury report.",
+        "matters": true
       }
     ],
     "MIN": [
@@ -1888,101 +1798,137 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0036616",
-        "name": "Christian Darrisaw",
-        "position": "T",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Tackle Christian Darrisaw was listed out on the week 12 injury report.",
-        "matters": true
-      },
-      {
         "gsis_id": "00-0036222",
         "name": "Isaiah Rodgers",
         "position": "CB",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Cornerback Isaiah Rodgers was listed out on the week 12 injury report.",
+        "sentence": "Cornerback Isaiah Rodgers was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0036616",
+        "name": "Christian Darrisaw",
+        "position": "T",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Tackle Christian Darrisaw was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0038994",
         "name": "Jordan Addison",
         "position": "WR",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Wide receiver Jordan Addison was listed out on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0029606",
-        "name": "Harrison Smith",
-        "position": "S",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Safety Harrison Smith was listed questionable on the week 12 injury report.",
+        "sentence": "Wide receiver Jordan Addison was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0031360",
+        "name": "Kyle Van Noy",
+        "position": "LB",
+        "week": 14,
+        "kind": "role",
+        "detail": "new_starter",
+        "sentence": "Kyle Van Noy moved into the starting lineup at linebacker on the depth chart before week 14, in place of Andrew Van Ginkel.",
+        "sources": [
+          {
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-10T19:31:24.846Z"
+          },
+          {
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-09T18:18:41.381Z"
+          }
+        ],
         "matters": true
       }
     ],
     "NE": [
       {
-        "gsis_id": "00-0036979",
-        "name": "Alijah Vera-Tucker",
-        "position": "G",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Guard Alijah Vera-Tucker was listed questionable on the week 12 injury report.",
-        "matters": true
-      },
-      {
         "gsis_id": "00-0036981",
         "name": "Christian Barmore",
         "position": "DT",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Defensive tackle Christian Barmore was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0036979",
+        "name": "Alijah Vera-Tucker",
+        "position": "G",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Defensive tackle Christian Barmore was listed questionable on the week 12 injury report.",
+        "sentence": "Guard Alijah Vera-Tucker was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0040147",
+        "name": "Jared Wilson",
+        "position": "C",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Center Jared Wilson was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0040699",
+        "name": "Will Campbell",
+        "position": "T",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Tackle Will Campbell was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
@@ -1996,135 +1942,107 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
+            "generated": "2026-12-10T19:31:24.846Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "generated": "2026-12-09T18:18:41.381Z"
           }
         ],
         "matters": true
-      },
-      {
-        "gsis_id": "00-0035676",
-        "name": "A.J. Brown",
-        "position": "WR",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Wide receiver A.J. Brown was listed out on the week 12 injury report.",
-        "matters": false
-      },
-      {
-        "gsis_id": "00-0034778",
-        "name": "Carlton Davis III",
-        "position": "CB",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Cornerback Carlton Davis III was listed out on the week 12 injury report.",
-        "matters": false
       }
     ],
     "NO": [
       {
-        "gsis_id": "00-0036040",
-        "name": "Juwan Johnson",
-        "position": "TE",
-        "week": 12,
+        "gsis_id": "00-0040743",
+        "name": "Tyler Shough",
+        "position": "QB",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Tight end Juwan Johnson was listed out on the week 12 injury report.",
+        "sentence": "Quarterback Tyler Shough was listed out on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0035242",
-        "name": "Erik McCoy",
-        "position": "C",
-        "week": 12,
+        "gsis_id": "00-0036040",
+        "name": "Juwan Johnson",
+        "position": "TE",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "back",
-        "sentence": "Center Erik McCoy was listed out for week 11 and was not listed out for week 12.",
+        "sentence": "Tight end Juwan Johnson was listed out for week 12 and was not listed out for week 13.",
         "matters": true
       },
       {
         "gsis_id": "00-0037250",
         "name": "Martin Emerson",
         "position": "CB",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Cornerback Martin Emerson was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0039373",
+        "name": "Audric Estime",
+        "position": "RB",
+        "week": 14,
+        "kind": "role",
+        "detail": "new_starter",
+        "sentence": "Audric Estime moved into the starting lineup at running back on the depth chart before week 14, in place of Alvin Kamara.",
+        "sources": [
+          {
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-10T19:31:24.846Z"
           },
           {
-            "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-09T18:18:41.381Z"
           }
         ],
-        "kind": "out_or_back",
-        "detail": "back",
-        "sentence": "Cornerback Martin Emerson was listed out for week 11 and was not listed out for week 12.",
         "matters": true
       },
       {
-        "gsis_id": "00-0035644",
-        "name": "Noah Fant",
-        "position": "TE",
-        "week": 12,
+        "gsis_id": "00-0039376",
+        "name": "Spencer Rattler",
+        "position": "QB",
+        "week": 13,
+        "kind": "role",
+        "detail": "new_starter",
+        "sentence": "Spencer Rattler moved into the starting lineup at quarterback on the depth chart before week 13, in place of Tyler Shough.",
         "sources": [
           {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Tight end Noah Fant was listed questionable on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0039339",
-        "name": "Taliese Fuaga",
-        "position": "T",
-        "week": 12,
-        "sources": [
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-10T19:31:24.846Z"
+          },
           {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-09T18:18:41.381Z"
           }
         ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Tackle Taliese Fuaga was listed questionable on the week 12 injury report.",
         "matters": true
       }
     ],
@@ -2146,68 +2064,72 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0031270",
-        "name": "Shelby Harris",
-        "position": "DT",
-        "week": 12,
+        "gsis_id": "00-0040715",
+        "name": "Cam Skattebo",
+        "position": "RB",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Defensive tackle Shelby Harris was listed out on the week 12 injury report.",
+        "sentence": "Running back Cam Skattebo was listed out on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0039821",
-        "name": "Andru Phillips",
-        "position": "CB",
-        "week": 12,
+        "gsis_id": "00-0031270",
+        "name": "Shelby Harris",
+        "position": "DT",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-10T19:29:50.715Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "back",
+        "sentence": "Defensive tackle Shelby Harris was listed out for week 12 and was not listed out for week 13.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0040677",
+        "name": "Abdul Carter",
+        "position": "LB",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Cornerback Andru Phillips was listed questionable on the week 12 injury report.",
+        "sentence": "Linebacker Abdul Carter was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0037838",
-        "name": "Isaiah Likely",
-        "position": "TE",
+        "gsis_id": "00-0039000",
+        "name": "Deonte Banks",
+        "position": "CB",
         "week": 13,
-        "kind": "role",
-        "sources": [
-          {
-            "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-08T11:48:14.158Z"
-          }
-        ],
-        "detail": "role_up",
-        "sentence": "Tight end Isaiah Likely drew 11 targets in week 13, up from an average of 5.3 over the previous 3 games.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0034248",
-        "name": "Elijah Campbell",
-        "position": "S",
-        "week": 12,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Safety Elijah Campbell was listed out on the week 12 injury report.",
-        "matters": false
+        "detail": "questionable",
+        "sentence": "Cornerback Deonte Banks was listed questionable on the week 13 injury report.",
+        "matters": true
       }
     ],
     "NYJ": [
@@ -2219,11 +2141,11 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
@@ -2239,7 +2161,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -2255,7 +2177,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -2271,7 +2193,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -2287,7 +2209,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
@@ -2309,7 +2231,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "roster_move",
@@ -2318,51 +2240,67 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0036912",
-        "name": "DeVonta Smith",
-        "position": "WR",
+        "gsis_id": "00-0034351",
+        "name": "Dallas Goedert",
+        "position": "TE",
         "week": 13,
-        "kind": "role",
-        "sources": [
-          {
-            "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-08T11:48:14.158Z"
-          }
-        ],
-        "detail": "role_down",
-        "sentence": "Wide receiver DeVonta Smith drew 8 targets in week 13, down from an average of 13.3 over the previous 3 games.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0038116",
-        "name": "Arnold Ebiketie",
-        "position": "LB",
-        "week": 12,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Linebacker Arnold Ebiketie was listed out on the week 12 injury report.",
-        "matters": false
+        "sentence": "Tight end Dallas Goedert was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0034993",
+        "name": "Marcus Epps",
+        "position": "S",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Safety Marcus Epps was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0036912",
+        "name": "DeVonta Smith",
+        "position": "WR",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Wide receiver DeVonta Smith was listed questionable on the week 13 injury report.",
+        "matters": true
       },
       {
         "gsis_id": "00-0032580",
         "name": "Jonathan Jones",
         "position": "CB",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Cornerback Jonathan Jones was listed out on the week 12 injury report.",
+        "sentence": "Cornerback Jonathan Jones was listed out on the week 13 injury report.",
         "matters": false
       }
     ],
@@ -2379,7 +2317,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
@@ -2391,32 +2329,52 @@
         "gsis_id": "00-0036333",
         "name": "Alex Highsmith",
         "position": "LB",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Linebacker Alex Highsmith was listed out on the week 12 injury report.",
+        "detail": "back",
+        "sentence": "Linebacker Alex Highsmith was listed out for week 12 and was not listed out for week 13.",
         "matters": true
       },
       {
-        "gsis_id": "00-0036862",
-        "name": "Ben Skowronek",
+        "gsis_id": "00-0036252",
+        "name": "Michael Pittman",
         "position": "WR",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Wide receiver Ben Skowronek was listed out on the week 12 injury report.",
+        "detail": "questionable",
+        "sentence": "Wide receiver Michael Pittman was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0036894",
+        "name": "Pat Freiermuth",
+        "position": "TE",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Tight end Pat Freiermuth was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
@@ -2430,31 +2388,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
+            "generated": "2026-12-10T19:31:24.846Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
-          }
-        ],
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0036252",
-        "name": "Michael Pittman Jr.",
-        "position": "WR",
-        "week": 13,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Michael Pittman Jr. moved into the starting lineup at wide receiver on the depth chart before week 13, in place of Brandon Smith.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "generated": "2026-12-09T18:18:41.381Z"
           }
         ],
         "matters": true
@@ -2473,7 +2411,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
@@ -2485,68 +2423,64 @@
         "gsis_id": "00-0037812",
         "name": "Abraham Lucas",
         "position": "T",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Tackle Abraham Lucas was listed out on the week 12 injury report.",
+        "sentence": "Tackle Abraham Lucas was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0039020",
+        "name": "Anthony Bradford",
+        "position": "G",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Guard Anthony Bradford was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0041512",
+        "name": "Jadarian Price",
+        "position": "RB",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Running back Jadarian Price was listed out on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0032387",
         "name": "Jarran Reed",
         "position": "DT",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Defensive tackle Jarran Reed was listed out on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0034342",
-        "name": "Quenton Nelson",
-        "position": "G",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Guard Quenton Nelson was listed out on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0031933",
-        "name": "Leonard Williams",
-        "position": "DT",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          },
-          {
-            "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "back",
-        "sentence": "Defensive tackle Leonard Williams was listed out for week 10 and was not listed out for week 12.",
+        "sentence": "Defensive tackle Jarran Reed was listed out on the week 13 injury report.",
         "matters": true
       }
     ],
@@ -2568,67 +2502,75 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0037834",
-        "name": "Brock Purdy",
-        "position": "QB",
-        "week": 12,
+        "gsis_id": "00-0035719",
+        "name": "Deebo Samuel Sr.",
+        "position": "WR",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Quarterback Brock Purdy was listed out on the week 12 injury report.",
+        "sentence": "Wide receiver Deebo Samuel Sr. was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0037834",
+        "name": "Brock Purdy",
+        "position": "QB",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-10T19:29:50.715Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "back",
+        "sentence": "Quarterback Brock Purdy was listed out for week 12 and was not listed out for week 13.",
         "matters": true
       },
       {
         "gsis_id": "00-0040172",
         "name": "Jordan Watkins",
         "position": "WR",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Wide receiver Jordan Watkins was listed out on the week 12 injury report.",
+        "detail": "back",
+        "sentence": "Wide receiver Jordan Watkins was listed out for week 12 and was not listed out for week 13.",
         "matters": true
       },
       {
-        "gsis_id": "00-0034982",
-        "name": "Dre Greenlaw",
-        "position": "LB",
-        "week": 12,
+        "gsis_id": "00-0039351",
+        "name": "Dominick Puni",
+        "position": "G",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Linebacker Dre Greenlaw was listed questionable on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0031408",
-        "name": "Mike Evans",
-        "position": "WR",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Wide receiver Mike Evans was listed questionable on the week 12 injury report.",
+        "sentence": "Guard Dominick Puni was listed questionable on the week 13 injury report.",
         "matters": true
       }
     ],
@@ -2645,7 +2587,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-09T17:49:18.456Z"
+            "generated": "2026-12-10T19:29:50.715Z"
           }
         ],
         "kind": "out_or_back",
@@ -2657,32 +2599,32 @@
         "gsis_id": "00-0036411",
         "name": "Antoine Winfield Jr.",
         "position": "S",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Safety Antoine Winfield Jr. was listed out on the week 12 injury report.",
+        "sentence": "Safety Antoine Winfield Jr. was listed out on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0039855",
         "name": "Jalen McMillan",
         "position": "WR",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Wide receiver Jalen McMillan was listed questionable on the week 12 injury report.",
+        "sentence": "Wide receiver Jalen McMillan was listed questionable on the week 13 injury report.",
         "matters": true
       },
       {
@@ -2696,29 +2638,29 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
+            "generated": "2026-12-10T19:31:24.846Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "generated": "2026-12-09T18:18:41.381Z"
           }
         ],
         "matters": true
       },
       {
-        "gsis_id": "00-0040747",
-        "name": "Benjamin Morrison",
+        "gsis_id": "00-0039051",
+        "name": "Josh Hayes",
         "position": "CB",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Cornerback Benjamin Morrison was listed out on the week 12 injury report.",
+        "sentence": "Cornerback Josh Hayes was listed out on the week 13 injury report.",
         "matters": false
       }
     ],
@@ -2740,67 +2682,71 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0037758",
-        "name": "Cordale Flott",
-        "position": "CB",
-        "week": 12,
+        "gsis_id": "00-0038536",
+        "name": "Chandler Zavala",
+        "position": "G",
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Cornerback Cordale Flott was listed out on the week 12 injury report.",
+        "sentence": "Guard Chandler Zavala was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0040705",
+        "name": "Chimere Dike",
+        "position": "WR",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Wide receiver Chimere Dike was listed out on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0036869",
         "name": "Dan Moore Jr.",
         "position": "T",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Tackle Dan Moore Jr. was listed questionable on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0040881",
-        "name": "Fernando Carmona",
-        "position": "G",
-        "week": 12,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Guard Fernando Carmona was listed questionable on the week 12 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0040522",
-        "name": "Xavier Restrepo",
-        "position": "WR",
         "week": 13,
-        "kind": "role",
         "sources": [
           {
-            "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-08T11:48:14.158Z"
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
-        "detail": "role_up",
-        "sentence": "Wide receiver Xavier Restrepo drew 7 targets in week 13, up from an average of 2 over the previous 3 games.",
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Tackle Dan Moore Jr. was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0037758",
+        "name": "Cordale Flott",
+        "position": "CB",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-10T19:29:50.715Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "back",
+        "sentence": "Cornerback Cordale Flott was listed out for week 12 and was not listed out for week 13.",
         "matters": true
       }
     ],
@@ -2809,37 +2755,81 @@
         "gsis_id": "00-0036375",
         "name": "Amik Robertson",
         "position": "CB",
-        "week": 12,
+        "week": 13,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-04T13:59:34.713Z"
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Cornerback Amik Robertson was listed out on the week 12 injury report.",
+        "sentence": "Cornerback Amik Robertson was listed out on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0041040",
+        "name": "Antonio Williams",
+        "position": "WR",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Wide receiver Antonio Williams was listed out on the week 13 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0036626",
         "name": "Dyami Brown",
         "position": "WR",
-        "week": 14,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Dyami Brown moved into the starting lineup at wide receiver on the depth chart before week 14, in place of Van Jefferson.",
+        "week": 13,
         "sources": [
           {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-09T18:18:35.926Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-09T17:51:07.137Z"
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
           }
         ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Wide receiver Dyami Brown was listed questionable on the week 13 injury report.",
         "matters": true
+      },
+      {
+        "gsis_id": "00-0033082",
+        "name": "Lucas Patrick",
+        "position": "G",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Guard Lucas Patrick was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0040318",
+        "name": "Ale Kaho",
+        "position": "LB",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-09T18:50:50.730Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Linebacker Ale Kaho was listed out on the week 13 injury report.",
+        "matters": false
       }
     ]
   }

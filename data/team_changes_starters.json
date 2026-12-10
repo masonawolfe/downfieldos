@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-09T18:18:41.381Z",
+  "generated_at": "2026-12-10T19:31:29.233Z",
   "generated_by": "scripts/build-team-changes.js",
   "week_now": 14,
   "note": "Starters the last build saw, per team. Read and rewritten by scripts/build-team-changes.js; never edited by hand.",
@@ -41,11 +41,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036331": {
+      "00-0033891": {
         "pos": "WR",
-        "name": "Devin Duvernay",
-        "since_week": null,
-        "replaced": null,
+        "name": "Zay Jones",
+        "since_week": 14,
+        "replaced": "Devin Duvernay",
         "left_week": null
       },
       "00-0037744": {
@@ -152,6 +152,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0036331": {
+        "pos": "WR",
+        "name": "Devin Duvernay",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
       },
       "00-0034381": {
         "pos": "EDGE",
@@ -1464,11 +1471,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0038551": {
+      "00-0038738": {
         "pos": "RB",
-        "name": "Kendre Miller",
-        "since_week": 14,
-        "replaced": "Hunter Luepke",
+        "name": "Hunter Luepke",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0036358": {
@@ -1604,11 +1611,11 @@
         "replaced": "Markquese Bell",
         "left_week": null
       },
-      "00-0038738": {
+      "00-0038551": {
         "pos": "RB",
-        "name": "Hunter Luepke",
-        "since_week": null,
-        "replaced": null,
+        "name": "Kendre Miller",
+        "since_week": 14,
+        "replaced": "Hunter Luepke",
         "left_week": 14
       },
       "00-0038041": {
@@ -3608,10 +3615,17 @@
         "left_week": null
       },
       "00-0041533": {
-        "pos": "SCB",
+        "pos": "CB",
         "name": "Chris Johnson",
         "since_week": null,
         "replaced": null,
+        "left_week": null
+      },
+      "00-0040178": {
+        "pos": "SCB",
+        "name": "Jason Marshall Jr.",
+        "since_week": 13,
+        "replaced": "Jaylin Simpson",
         "left_week": null
       },
       "00-0041528": {
@@ -3641,13 +3655,6 @@
         "since_week": 13,
         "replaced": "JuJu Brents",
         "left_week": 14
-      },
-      "00-0040178": {
-        "pos": "CB",
-        "name": "Jason Marshall Jr.",
-        "since_week": 13,
-        "replaced": "Jaylin Simpson",
-        "left_week": 13
       },
       "00-0039880": {
         "pos": "WR",
@@ -3784,11 +3791,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036222": {
+      "00-0035795": {
         "pos": "CB",
-        "name": "Isaiah Rodgers",
-        "since_week": null,
-        "replaced": null,
+        "name": "James Pierre",
+        "since_week": 11,
+        "replaced": "Isaiah Rodgers",
         "left_week": null
       },
       "00-0029606": {
@@ -3805,18 +3812,18 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0036222": {
+        "pos": "CB",
+        "name": "Isaiah Rodgers",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
+      },
       "00-0035272": {
         "pos": "LB",
         "name": "Andrew Van Ginkel",
         "since_week": null,
         "replaced": null,
-        "left_week": 14
-      },
-      "00-0035795": {
-        "pos": "CB",
-        "name": "James Pierre",
-        "since_week": 11,
-        "replaced": "Isaiah Rodgers",
         "left_week": 14
       },
       "00-0035891": {
@@ -4124,10 +4131,10 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0038616": {
+      "00-0040293": {
         "pos": "CB",
-        "name": "Christian Braswell",
-        "since_week": 14,
+        "name": "Michael Reid",
+        "since_week": null,
         "replaced": null,
         "left_week": null
       },
@@ -4152,16 +4159,16 @@
         "replaced": "Justin Reid",
         "left_week": null
       },
-      "00-0033906": {
-        "pos": "RB",
-        "name": "Alvin Kamara",
-        "since_week": null,
+      "00-0038616": {
+        "pos": "CB",
+        "name": "Christian Braswell",
+        "since_week": 14,
         "replaced": null,
         "left_week": 14
       },
-      "00-0040293": {
-        "pos": "CB",
-        "name": "Michael Reid",
+      "00-0033906": {
+        "pos": "RB",
+        "name": "Alvin Kamara",
         "since_week": null,
         "replaced": null,
         "left_week": 14
