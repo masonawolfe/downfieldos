@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| This build | 2026-12-10T19:31:28.572Z |
+| This build | 2026-12-10T20:04:15.080Z |
 | Mode | AUTOMATIC (data-board.yml) |
-| Prior build | 2026-12-09T18:18:40.720Z |
+| Prior build | 2026-12-10T19:31:28.573Z |
 | Ranked rows this build | 497 |
-| Ranked rows prior build | 498 |
+| Ranked rows prior build | 497 |
 
 ---
 ## Risers (moved up ≥3 ranks)
@@ -21,6 +21,4 @@ _None._
 _None._
 
 ## Dropped (in the prior build, not in this one; up to 20)
-| Prior # | Player | Pos | Team | Prior VORP |
-|---:|---|:---:|:---:|---:|
-| 168 | Jadarian Price | RB | SEA | -61 |
+_None._
