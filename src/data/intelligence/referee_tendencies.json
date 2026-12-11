@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-10T21:15:23.054Z",
+    "generated": "2026-12-11T23:45:23.756Z",
     "seasons": [
       2024,
       2025,
@@ -8,13 +8,13 @@
     ],
     "source": "nflverse PBP × officials release (crew chief only)",
     "referee_count": 0,
-    "games_covered": 737,
+    "games_covered": 738,
     "league_baseline": {
-      "games": 737,
+      "games": 738,
       "avg_penalties_per_game": 13.07,
       "avg_penalty_yards_per_game": 105.1,
       "dpi_per_game": 1.085,
-      "offensive_holding_per_game": 2.543,
+      "offensive_holding_per_game": 2.541,
       "first_down_penalty_rate": 0.274
     },
     "note": "CoS audit 2026-08-30 finding #6. Tendencies computed from REG-season plays only. Referees with < 20 games officiated should be treated as small-sample."
