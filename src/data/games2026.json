@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:04:15.458Z",
+  "generated_at": "2026-12-11T20:44:30.153Z",
   "source_season": 2026,
   "sources": [
     "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
@@ -3702,16 +3702,16 @@
       "gametime": "20:15",
       "home": "NE",
       "away": "MIN",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
+      "home_score": 9,
+      "away_score": 10,
+      "total": 19,
       "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
+      "winner": "MIN",
+      "margin": 1,
+      "played": true,
       "home_stats": null,
       "away_stats": null,
-      "narrative": "MIN at NE. Kickoff Thursday 20:15 ET."
+      "narrative": "MIN 10, NE 9. low-scoring nail-biter."
     },
     {
       "gameId": "2026_14_TB_BAL",
