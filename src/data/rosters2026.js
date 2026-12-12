@@ -4,8 +4,8 @@
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
 // Generated: 2026-12-09T19:14:04.689Z
-// Reconciled: 2026-12-11T21:18:32.212Z against availability_2026.json
-//             (generated 2026-12-11T20:42:54.481Z) — 0 swap(s),
+// Reconciled: 2026-12-12T19:31:05.922Z against availability_2026.json
+//             (generated 2026-12-12T19:29:26.475Z) — 4 swap(s),
 //             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
@@ -19474,8 +19474,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0038608",
-        "name": "Kayshon Boutte",
+        "gsis_id": "00-0038977",
+        "name": "Tank Dell",
         "grade": "Average",
         "rating": 77,
         "rating_source": "snap_share_v1",
@@ -19558,7 +19558,8 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Kayshon Boutte (Out), Jaylin Noel (IR)"
       },
       {
         "pos": "TE",
@@ -19942,8 +19943,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RT",
-        "gsis_id": "00-0032071",
-        "name": "Trent Brown",
+        "gsis_id": "00-0034836",
+        "name": "Braden Smith",
         "grade": "Above Avg",
         "rating": 79,
         "rating_source": "snap_share_v1",
@@ -19996,7 +19997,8 @@ export const ROSTERS_2026 = {
             "posAbb": "RT",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Trent Brown (Out)"
       }
     ],
     "defense": [
@@ -20816,8 +20818,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0041125",
-        "name": "Seth McGowan",
+        "gsis_id": "00-0040179",
+        "name": "DJ Giddens",
         "grade": "Below Avg",
         "rating": 67,
         "rating_source": "snap_share_v1",
@@ -20858,7 +20860,8 @@ export const ROSTERS_2026 = {
             "posAbb": "RB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Seth McGowan (Out)"
       },
       {
         "pos": "WR1",
@@ -40644,8 +40647,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "TE",
-        "gsis_id": "00-0034351",
-        "name": "Dallas Goedert",
+        "gsis_id": "00-0041483",
+        "name": "Eli Stowers",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
@@ -40686,7 +40689,8 @@ export const ROSTERS_2026 = {
             "posAbb": "TE",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Dallas Goedert (Out)"
       },
       {
         "pos": "LT",
@@ -51398,10 +51402,10 @@ export const ROSTERS_2026 = {
 
 export const ROSTERS_META = {
   "generated": "2026-12-09T19:14:04.689Z",
-  "availability_stamp": "2026-12-11T20:42:54.481Z",
+  "availability_stamp": "2026-12-12T19:29:26.475Z",
   "reconciled_by": "reconcile-rosters-availability.mjs",
-  "reconciled_at": "2026-12-11T21:18:32.212Z",
-  "swaps_this_run": 0,
+  "reconciled_at": "2026-12-12T19:31:05.922Z",
+  "swaps_this_run": 4,
   "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",

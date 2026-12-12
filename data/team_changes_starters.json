@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-11T21:18:36.810Z",
+  "generated_at": "2026-12-12T19:31:11.434Z",
   "generated_by": "scripts/build-team-changes.js",
   "week_now": 14,
   "note": "Starters the last build saw, per team. Read and rewritten by scripts/build-team-changes.js; never edited by hand.",
@@ -2270,11 +2270,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0038608": {
+      "00-0038977": {
         "pos": "WR",
-        "name": "Kayshon Boutte",
-        "since_week": null,
-        "replaced": null,
+        "name": "Tank Dell",
+        "since_week": 13,
+        "replaced": "Kayshon Boutte",
         "left_week": null
       },
       "00-0034383": {
@@ -2312,11 +2312,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0032071": {
+      "00-0034836": {
         "pos": "RT",
-        "name": "Trent Brown",
-        "since_week": null,
-        "replaced": null,
+        "name": "Braden Smith",
+        "since_week": 13,
+        "replaced": "Trent Brown",
         "left_week": null
       },
       "00-0038599": {
@@ -2382,6 +2382,20 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0038608": {
+        "pos": "WR",
+        "name": "Kayshon Boutte",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
+      },
+      "00-0032071": {
+        "pos": "RT",
+        "name": "Trent Brown",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
+      },
       "00-0035685": {
         "pos": "RB",
         "name": "David Montgomery",
@@ -2389,25 +2403,11 @@
         "replaced": null,
         "left_week": 14
       },
-      "00-0038977": {
-        "pos": "WR",
-        "name": "Tank Dell",
-        "since_week": 13,
-        "replaced": "Kayshon Boutte",
-        "left_week": 14
-      },
       "00-0031364": {
         "pos": "EDGE",
         "name": "Jadeveon Clowney",
         "since_week": 14,
         "replaced": "Danielle Hunter",
-        "left_week": 14
-      },
-      "00-0034836": {
-        "pos": "RT",
-        "name": "Braden Smith",
-        "since_week": 13,
-        "replaced": "Trent Brown",
         "left_week": 14
       }
     },
@@ -2426,11 +2426,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0041125": {
+      "00-0040179": {
         "pos": "RB",
-        "name": "Seth McGowan",
-        "since_week": null,
-        "replaced": null,
+        "name": "DJ Giddens",
+        "since_week": 11,
+        "replaced": "Seth McGowan",
         "left_week": null
       },
       "00-0032951": {
@@ -2566,18 +2566,18 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0041125": {
+        "pos": "RB",
+        "name": "Seth McGowan",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
+      },
       "00-0034825": {
         "pos": "EDGE",
         "name": "Arden Key",
         "since_week": null,
         "replaced": null,
-        "left_week": 14
-      },
-      "00-0040179": {
-        "pos": "RB",
-        "name": "DJ Giddens",
-        "since_week": 11,
-        "replaced": "Seth McGowan",
         "left_week": 14
       },
       "00-0037305": {
@@ -4662,11 +4662,11 @@
         "replaced": "Dontayvion Wicks",
         "left_week": null
       },
-      "00-0034351": {
+      "00-0041483": {
         "pos": "TE",
-        "name": "Dallas Goedert",
-        "since_week": null,
-        "replaced": null,
+        "name": "Eli Stowers",
+        "since_week": 14,
+        "replaced": "Dallas Goedert",
         "left_week": null
       },
       "00-0034429": {
@@ -4759,6 +4759,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0034351": {
+        "pos": "TE",
+        "name": "Dallas Goedert",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
       },
       "00-0033246": {
         "pos": "TE",
