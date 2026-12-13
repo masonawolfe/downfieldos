@@ -4,8 +4,12 @@
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
 // Generated: 2026-12-12T20:56:56.636Z
+// Reconciled: 2026-12-13T19:00:12.149Z against availability_2026.json
+//             (generated 2026-12-13T18:58:47.964Z) — 16 swap(s),
+//             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
+//                   or:            node scripts/reconcile-rosters-availability.mjs
 // E-044 (2026-09-20): each starter row carries a `candidates` array
 // (pos_rank 1-3 pool) so the board build can re-pick against today's
 // availability at ship time. ROSTERS_META.availability_stamp names the
@@ -3442,8 +3446,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR1",
-        "gsis_id": "00-0036550",
-        "name": "Rashod Bateman",
+        "gsis_id": "00-0039064",
+        "name": "Zay Flowers",
         "grade": "Above Avg",
         "rating": 82,
         "rating_source": "snap_share_v1",
@@ -3526,12 +3530,13 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Rashod Bateman (Out)"
       },
       {
         "pos": "WR2",
-        "gsis_id": "00-0039064",
-        "name": "Zay Flowers",
+        "gsis_id": "00-0040870",
+        "name": "Ja'Kobi Lane",
         "grade": "Above Avg",
         "rating": 81,
         "rating_source": "snap_share_v1",
@@ -3618,8 +3623,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0040870",
-        "name": "Ja'Kobi Lane",
+        "gsis_id": "00-0039792",
+        "name": "Devontez Walker",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
@@ -8155,8 +8160,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB1",
-        "gsis_id": "00-0036275",
-        "name": "D'Andre Swift",
+        "gsis_id": "00-0040236",
+        "name": "Kyle Monangai",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
@@ -8203,12 +8208,13 @@ export const ROSTERS_2026 = {
             "posAbb": "RB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: D'Andre Swift (Out)"
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0040236",
-        "name": "Kyle Monangai",
+        "gsis_id": "00-0036020",
+        "name": "Salvon Ahmed",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -15092,8 +15098,8 @@ export const ROSTERS_2026 = {
     "defense": [
       {
         "pos": "EDGE1",
-        "gsis_id": "00-0041552",
-        "name": "Tyler Onyedim",
+        "gsis_id": "00-0035763",
+        "name": "Malcolm Roach",
         "grade": "Below Avg",
         "rating": 67,
         "rating_source": "snap_share_v1",
@@ -15206,12 +15212,13 @@ export const ROSTERS_2026 = {
             "posAbb": "ROLB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Tyler Onyedim (Out)"
       },
       {
         "pos": "EDGE2",
-        "gsis_id": "00-0035763",
-        "name": "Malcolm Roach",
+        "gsis_id": "00-0035248",
+        "name": "Zach Allen",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
@@ -15890,8 +15897,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB1",
-        "gsis_id": "00-0039139",
-        "name": "Jahmyr Gibbs",
+        "gsis_id": "00-0039364",
+        "name": "Sione Vaki",
         "grade": "Above Avg",
         "rating": 81,
         "rating_source": "snap_share_v1",
@@ -15932,12 +15939,13 @@ export const ROSTERS_2026 = {
             "posAbb": "RB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Jahmyr Gibbs (Out)"
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0039364",
-        "name": "Sione Vaki",
+        "gsis_id": "00-0038896",
+        "name": "Jacob Saylors",
         "grade": "Below Avg",
         "rating": 69,
         "rating_source": "snap_share_v1",
@@ -22654,8 +22662,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0038606",
-        "name": "Parker Washington",
+        "gsis_id": "00-0041100",
+        "name": "Josh Cameron",
         "grade": "Above Avg",
         "rating": 81,
         "rating_source": "snap_share_v1",
@@ -22732,7 +22740,8 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Parker Washington (Out)"
       },
       {
         "pos": "TE",
@@ -30390,8 +30399,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB1",
-        "gsis_id": "00-0040198",
-        "name": "Ollie Gordon II",
+        "gsis_id": "00-0039874",
+        "name": "Jaylen Wright",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -30450,12 +30459,13 @@ export const ROSTERS_2026 = {
             "posAbb": "RB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Ollie Gordon II (Out)"
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0039874",
-        "name": "Jaylen Wright",
+        "gsis_id": "00-0041096",
+        "name": "Kaytron Allen",
         "grade": "Below Avg",
         "rating": 69,
         "rating_source": "snap_share_v1",
@@ -35797,8 +35807,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0041067",
-        "name": "Bryce Lance",
+        "gsis_id": "00-0041029",
+        "name": "Jordyn Tyson",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
@@ -35881,7 +35891,8 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Bryce Lance (Out)"
       },
       {
         "pos": "TE",
@@ -47612,8 +47623,8 @@ export const ROSTERS_2026 = {
     "defense": [
       {
         "pos": "EDGE1",
-        "gsis_id": "00-0041079",
-        "name": "DeMonte Capehart",
+        "gsis_id": "00-0039063",
+        "name": "Calijah Kancey",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -47690,12 +47701,13 @@ export const ROSTERS_2026 = {
             "posAbb": "ROLB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: DeMonte Capehart (Out)"
       },
       {
         "pos": "EDGE2",
-        "gsis_id": "00-0039063",
-        "name": "Calijah Kancey",
+        "gsis_id": "00-0032889",
+        "name": "A'Shawn Robinson",
         "grade": "Average",
         "rating": 77,
         "rating_source": "snap_share_v1",
@@ -49488,8 +49500,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "LB2",
-        "gsis_id": "00-0040503",
-        "name": "Dorian Mausi",
+        "gsis_id": "00-0035672",
+        "name": "Cody Barton",
         "grade": "Below Avg",
         "rating": 67,
         "rating_source": "snap_share_v1",
@@ -49548,7 +49560,8 @@ export const ROSTERS_2026 = {
             "posAbb": "ILB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Dorian Mausi (Out), James Williams Sr. (IR)"
       },
       {
         "pos": "CB1",
@@ -51526,8 +51539,11 @@ export const ROSTERS_2026 = {
 
 export const ROSTERS_META = {
   "generated": "2026-12-12T20:56:56.636Z",
-  "availability_stamp": "2026-12-12T19:29:26.475Z",
-  "reconciled_by": "fetch-nflverse-roster-base.js",
+  "availability_stamp": "2026-12-13T18:58:47.964Z",
+  "reconciled_by": "reconcile-rosters-availability.mjs",
+  "reconciled_at": "2026-12-13T19:00:12.149Z",
+  "swaps_this_run": 16,
+  "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",
     "snap_counts_2026.csv",
