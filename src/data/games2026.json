@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:43:31.003Z",
+  "generated_at": "2026-12-14T21:28:39.438Z",
   "source_season": 2026,
   "sources": [
     "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
@@ -4360,6 +4360,44 @@
       "narrative": "LAR at SEA. Kickoff Friday 20:15 ET."
     },
     {
+      "gameId": "2026_16_CIN_IND",
+      "week": 16,
+      "date": "2026-12-26",
+      "weekday": "Saturday",
+      "gametime": "16:30",
+      "home": "IND",
+      "away": "CIN",
+      "home_score": null,
+      "away_score": null,
+      "total": null,
+      "overtime": false,
+      "winner": null,
+      "margin": null,
+      "played": false,
+      "home_stats": null,
+      "away_stats": null,
+      "narrative": "CIN at IND. Kickoff Saturday 16:30 ET."
+    },
+    {
+      "gameId": "2026_16_WAS_MIN",
+      "week": 16,
+      "date": "2026-12-26",
+      "weekday": "Saturday",
+      "gametime": "20:00",
+      "home": "MIN",
+      "away": "WAS",
+      "home_score": null,
+      "away_score": null,
+      "total": null,
+      "overtime": false,
+      "winner": null,
+      "margin": null,
+      "played": false,
+      "home_stats": null,
+      "away_stats": null,
+      "narrative": "WAS at MIN. Kickoff Saturday 20:00 ET."
+    },
+    {
       "gameId": "2026_16_TB_ATL",
       "week": 16,
       "date": "2026-12-27",
@@ -4398,25 +4436,6 @@
       "narrative": "CLE at BAL. Kickoff Sunday 13:00 ET."
     },
     {
-      "gameId": "2026_16_CIN_IND",
-      "week": 16,
-      "date": "2026-12-27",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "home": "IND",
-      "away": "CIN",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
-      "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
-      "home_stats": null,
-      "away_stats": null,
-      "narrative": "CIN at IND. Kickoff Sunday 13:00 ET."
-    },
-    {
       "gameId": "2026_16_LAC_MIA",
       "week": 16,
       "date": "2026-12-27",
@@ -4434,25 +4453,6 @@
       "home_stats": null,
       "away_stats": null,
       "narrative": "LAC at MIA. Kickoff Sunday 13:00 ET."
-    },
-    {
-      "gameId": "2026_16_WAS_MIN",
-      "week": 16,
-      "date": "2026-12-27",
-      "weekday": "Sunday",
-      "gametime": "13:00",
-      "home": "MIN",
-      "away": "WAS",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
-      "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
-      "home_stats": null,
-      "away_stats": null,
-      "narrative": "WAS at MIN. Kickoff Sunday 13:00 ET."
     },
     {
       "gameId": "2026_16_ARI_NO",
