@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-13T19:26:37.713Z",
+  "generated_at": "2026-12-14T20:43:31.121Z",
   "generated_by": "scripts/build-team-changes.js",
   "week_now": 14,
   "note": "Starters the last build saw, per team. Read and rewritten by scripts/build-team-changes.js; never edited by hand.",
@@ -614,11 +614,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0041443": {
+      "00-0038679": {
         "pos": "WR",
-        "name": "Skyler Bell",
-        "since_week": null,
-        "replaced": null,
+        "name": "Tyrell Shavers",
+        "since_week": 13,
+        "replaced": "Skyler Bell",
         "left_week": null
       },
       "00-0038933": {
@@ -705,11 +705,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0037034": {
+      "00-0040192": {
         "pos": "SCB",
-        "name": "Dee Alford",
-        "since_week": null,
-        "replaced": null,
+        "name": "Jordan Hancock",
+        "since_week": 14,
+        "replaced": "Dee Alford",
         "left_week": null
       },
       "00-0039872": {
@@ -726,18 +726,25 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0041443": {
+        "pos": "WR",
+        "name": "Skyler Bell",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
+      },
+      "00-0037034": {
+        "pos": "SCB",
+        "name": "Dee Alford",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
+      },
       "00-0036914": {
         "pos": "LB",
         "name": "Greg Rousseau",
         "since_week": null,
         "replaced": null,
-        "left_week": 14
-      },
-      "00-0038679": {
-        "pos": "WR",
-        "name": "Tyrell Shavers",
-        "since_week": 13,
-        "replaced": "Skyler Bell",
         "left_week": 14
       },
       "00-0040709": {
@@ -1336,13 +1343,6 @@
         "replaced": "Quinshon Judkins",
         "left_week": null
       },
-      "00-0041037": {
-        "pos": "WR",
-        "name": "Denzel Boston",
-        "since_week": null,
-        "replaced": null,
-        "left_week": null
-      },
       "00-0041547": {
         "pos": "WR",
         "name": "KC Concepcion",
@@ -1355,6 +1355,13 @@
         "name": "Jerry Jeudy",
         "since_week": null,
         "replaced": null,
+        "left_week": null
+      },
+      "00-0036630": {
+        "pos": "WR",
+        "name": "Tylan Wallace",
+        "since_week": 14,
+        "replaced": "Denzel Boston",
         "left_week": null
       },
       "00-0040663": {
@@ -1461,6 +1468,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0041037": {
+        "pos": "WR",
+        "name": "Denzel Boston",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
       },
       "00-0040784": {
         "pos": "RB",
@@ -1881,18 +1895,18 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0039364": {
-        "pos": "RB",
-        "name": "Sione Vaki",
-        "since_week": null,
-        "replaced": null,
-        "left_week": null
-      },
       "00-0038896": {
         "pos": "RB",
         "name": "Jacob Saylors",
         "since_week": 14,
         "replaced": "Jahmyr Gibbs",
+        "left_week": null
+      },
+      "00-0037197": {
+        "pos": "RB",
+        "name": "Isiah Pacheco",
+        "since_week": 14,
+        "replaced": "Sione Vaki",
         "left_week": null
       },
       "00-0037240": {
@@ -2014,6 +2028,13 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0039364": {
+        "pos": "RB",
+        "name": "Sione Vaki",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
+      },
       "00-0039139": {
         "pos": "RB",
         "name": "Jahmyr Gibbs",
@@ -2114,11 +2135,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0038996": {
+      "00-0040598": {
         "pos": "TE",
-        "name": "Tucker Kraft",
-        "since_week": null,
-        "replaced": null,
+        "name": "Mark Redman",
+        "since_week": 14,
+        "replaced": "Tucker Kraft",
         "left_week": null
       },
       "00-0039904": {
@@ -2156,18 +2177,18 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0038398": {
-        "pos": "EDGE",
-        "name": "Karl Brooks",
-        "since_week": null,
-        "replaced": null,
-        "left_week": null
-      },
       "00-0037075": {
         "pos": "EDGE",
         "name": "Devonte Wyatt",
         "since_week": null,
         "replaced": null,
+        "left_week": null
+      },
+      "00-0040689": {
+        "pos": "EDGE",
+        "name": "Anthony Campbell",
+        "since_week": 14,
+        "replaced": "Karl Brooks",
         "left_week": null
       },
       "00-0038506": {
@@ -2225,6 +2246,20 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0038996": {
+        "pos": "TE",
+        "name": "Tucker Kraft",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
+      },
+      "00-0038398": {
+        "pos": "EDGE",
+        "name": "Karl Brooks",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
       },
       "00-0036551": {
         "pos": "RG",
@@ -3055,18 +3090,25 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0040727": {
-        "pos": "WR",
-        "name": "Tre Harris",
-        "since_week": null,
-        "replaced": null,
-        "left_week": null
-      },
       "00-0038544": {
         "pos": "WR",
         "name": "Quentin Johnston",
         "since_week": null,
         "replaced": null,
+        "left_week": null
+      },
+      "00-0039915": {
+        "pos": "WR",
+        "name": "Ladd McConkey",
+        "since_week": 14,
+        "replaced": "Tre Harris",
+        "left_week": null
+      },
+      "00-0040184": {
+        "pos": "WR",
+        "name": "KeAndre Lambert-Smith",
+        "since_week": 14,
+        "replaced": "Tre Harris",
         "left_week": null
       },
       "00-0033885": {
@@ -3166,6 +3208,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0040727": {
+        "pos": "WR",
+        "name": "Tre Harris",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
       },
       "00-0038046": {
         "pos": "TE",
@@ -3337,11 +3386,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0039772": {
+      "00-0037191": {
         "pos": "CB",
-        "name": "Josh Wallace",
-        "since_week": null,
-        "replaced": null,
+        "name": "Trent McDuffie",
+        "since_week": 14,
+        "replaced": "Josh Wallace",
         "left_week": null
       },
       "00-0037841": {
@@ -3364,6 +3413,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0039772": {
+        "pos": "CB",
+        "name": "Josh Wallace",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 14
       },
       "00-0039753": {
         "pos": "C",
@@ -5163,9 +5219,9 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0032387": {
+      "00-0040647": {
         "pos": "EDGE",
-        "name": "Jarran Reed",
+        "name": "Rylie Mills",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -5219,9 +5275,9 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0040647": {
+      "00-0032387": {
         "pos": "EDGE",
-        "name": "Rylie Mills",
+        "name": "Jarran Reed",
         "since_week": null,
         "replaced": null,
         "left_week": 14
@@ -5878,11 +5934,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036626": {
+      "00-0036415": {
         "pos": "WR",
-        "name": "Dyami Brown",
-        "since_week": 14,
-        "replaced": "Van Jefferson",
+        "name": "Van Jefferson",
+        "since_week": 13,
+        "replaced": "Antonio Williams",
         "left_week": null
       },
       "00-0037809": {
@@ -5983,6 +6039,13 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0036626": {
+        "pos": "WR",
+        "name": "Dyami Brown",
+        "since_week": 14,
+        "replaced": "Van Jefferson",
+        "left_week": 14
+      },
       "00-0032268": {
         "pos": "QB",
         "name": "Marcus Mariota",
@@ -6009,13 +6072,6 @@
         "name": "Mike Sainristil",
         "since_week": 12,
         "replaced": "Amik Robertson",
-        "left_week": 14
-      },
-      "00-0036415": {
-        "pos": "WR",
-        "name": "Van Jefferson",
-        "since_week": 13,
-        "replaced": "Antonio Williams",
         "left_week": 14
       },
       "00-0037256": {
