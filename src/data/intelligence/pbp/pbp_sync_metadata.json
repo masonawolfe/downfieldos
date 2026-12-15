@@ -1,13 +1,13 @@
 {
-  "last_sync": "2026-12-08T18:10:19.373907Z",
+  "last_sync": "2026-12-15T11:48:34.347153Z",
   "season": 2026,
-  "total_plays": 33605,
-  "actual_plays": 23645,
+  "total_plays": 36228,
+  "actual_plays": 25507,
   "teams_profiled": 32,
-  "player_records": 530,
+  "player_records": 532,
   "data_source": "nflverse play_by_play_2026",
   "columns_available": 372,
-  "games": 193,
+  "games": 208,
   "data_quality": {
     "has_coverage_data": false,
     "has_blitz_data": false,

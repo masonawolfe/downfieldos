@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:47:02.374Z",
+  "generated_at": "2026-12-15T11:48:42.087Z",
   "source_season": 2026,
   "sources": [
     "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
@@ -3968,16 +3968,16 @@
       "gametime": "20:15",
       "home": "JAX",
       "away": "PIT",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
+      "home_score": 27,
+      "away_score": 9,
+      "total": 36,
       "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
+      "winner": "JAX",
+      "margin": 18,
+      "played": true,
       "home_stats": null,
       "away_stats": null,
-      "narrative": "PIT at JAX. Kickoff Monday 20:15 ET."
+      "narrative": "JAX 27, PIT 9. double-digit win."
     },
     {
       "gameId": "2026_15_SF_LAC",
