@@ -2,7 +2,7 @@
   "meta": {
     "season": 2026,
     "source_season": 2026,
-    "generated_at": "2026-12-16T15:19:28.056Z",
+    "generated_at": "2026-12-16T15:36:05.164Z",
     "generated_by": "scripts/build-team-changes.js",
     "label": "Updated December 16, 2026",
     "label_basis": "the build's own time (generated_at) as a calendar date in US Eastern time, the date a reader sees on the card",
@@ -13,7 +13,7 @@
       "latest_transactions_week": 14,
       "latest_report_week": 14
     },
-    "total_items": 140,
+    "total_items": 141,
     "first_build": false,
     "state_reset": null,
     "injury_report_weeks_behind": {
@@ -80,7 +80,7 @@
       },
       {
         "file": "src/data/rosters2026.js",
-        "generated": "2026-12-16T15:19:19.345Z"
+        "generated": "2026-12-16T15:35:58.557Z"
       },
       {
         "file": "src/data/intelligence/weekly_actuals_2026.json",
@@ -88,7 +88,7 @@
       },
       {
         "file": "data/team_changes_starters.json",
-        "generated": "2026-12-16T00:40:40.022Z"
+        "generated": "2026-12-16T15:19:28.056Z"
       },
       {
         "file": "data/team_changes_weights.json",
@@ -192,11 +192,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-16T15:19:19.345Z"
+            "generated": "2026-12-16T15:35:58.557Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-16T00:40:40.022Z"
+            "generated": "2026-12-16T15:19:28.056Z"
           }
         ],
         "matters": true
@@ -313,11 +313,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-16T15:19:19.345Z"
+            "generated": "2026-12-16T15:35:58.557Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-16T00:40:40.022Z"
+            "generated": "2026-12-16T15:19:28.056Z"
           }
         ],
         "matters": true
@@ -505,11 +505,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-16T15:19:19.345Z"
+            "generated": "2026-12-16T15:35:58.557Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-16T00:40:40.022Z"
+            "generated": "2026-12-16T15:19:28.056Z"
           }
         ],
         "matters": true
@@ -801,11 +801,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-16T15:19:19.345Z"
+            "generated": "2026-12-16T15:35:58.557Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-16T00:40:40.022Z"
+            "generated": "2026-12-16T15:19:28.056Z"
           }
         ],
         "matters": true
@@ -1409,11 +1409,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-16T15:19:19.345Z"
+            "generated": "2026-12-16T15:35:58.557Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-16T00:40:40.022Z"
+            "generated": "2026-12-16T15:19:28.056Z"
           }
         ],
         "matters": true
@@ -1615,11 +1615,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-16T15:19:19.345Z"
+            "generated": "2026-12-16T15:35:58.557Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-16T00:40:40.022Z"
+            "generated": "2026-12-16T15:19:28.056Z"
           }
         ],
         "matters": true
@@ -1658,6 +1658,26 @@
       }
     ],
     "NE": [
+      {
+        "gsis_id": "00-0040171",
+        "name": "Joshua Farmer",
+        "position": "EDGE",
+        "week": 14,
+        "kind": "role",
+        "detail": "new_starter",
+        "sentence": "Joshua Farmer moved into the starting lineup at edge rusher on the depth chart before week 14, in place of Christian Barmore.",
+        "sources": [
+          {
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-16T15:35:58.557Z"
+          },
+          {
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-16T15:19:28.056Z"
+          }
+        ],
+        "matters": true
+      },
       {
         "gsis_id": "00-0033555",
         "name": "Mack Hollins",
@@ -1807,11 +1827,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-16T15:19:19.345Z"
+            "generated": "2026-12-16T15:35:58.557Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-16T00:40:40.022Z"
+            "generated": "2026-12-16T15:19:28.056Z"
           }
         ],
         "matters": true
@@ -2317,11 +2337,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-16T15:19:19.345Z"
+            "generated": "2026-12-16T15:35:58.557Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-16T00:40:40.022Z"
+            "generated": "2026-12-16T15:19:28.056Z"
           }
         ],
         "matters": true
