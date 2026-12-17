@@ -4,8 +4,12 @@
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
 // Generated: 2026-12-16T16:12:24.351Z
+// Reconciled: 2026-12-17T10:55:32.250Z against availability_2026.json
+//             (generated 2026-12-17T10:53:53.463Z) — 2 swap(s),
+//             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
+//                   or:            node scripts/reconcile-rosters-availability.mjs
 // E-044 (2026-09-20): each starter row carries a `candidates` array
 // (pos_rank 1-3 pool) so the board build can re-pick against today's
 // availability at ship time. ROSTERS_META.availability_stamp names the
@@ -22081,7 +22085,7 @@ export const ROSTERS_2026 = {
         "grade": "Above Avg",
         "rating": 79,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Sauce Gardner (Out)",
+        "starter_reason": "promoted after: Sauce Gardner (IR)",
         "candidates": [
           {
             "gsis_id": "00-0034573",
@@ -46470,8 +46474,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB1",
-        "gsis_id": "00-0036563",
-        "name": "Deommodore Lenoir",
+        "gsis_id": "00-0039345",
+        "name": "Renardo Green",
         "grade": "Above Avg",
         "rating": 87,
         "rating_source": "snap_share_v1",
@@ -46524,12 +46528,13 @@ export const ROSTERS_2026 = {
             "posAbb": "CB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Deommodore Lenoir (Out)"
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0039345",
-        "name": "Renardo Green",
+        "gsis_id": "00-0040152",
+        "name": "Upton Stout",
         "grade": "Above Avg",
         "rating": 86,
         "rating_source": "snap_share_v1",
@@ -51500,8 +51505,11 @@ export const ROSTERS_2026 = {
 
 export const ROSTERS_META = {
   "generated": "2026-12-16T16:12:24.351Z",
-  "availability_stamp": "2026-12-16T15:17:18.673Z",
-  "reconciled_by": "fetch-nflverse-roster-base.js",
+  "availability_stamp": "2026-12-17T10:53:53.463Z",
+  "reconciled_by": "reconcile-rosters-availability.mjs",
+  "reconciled_at": "2026-12-17T10:55:32.250Z",
+  "swaps_this_run": 2,
+  "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",
     "snap_counts_2026.csv",
