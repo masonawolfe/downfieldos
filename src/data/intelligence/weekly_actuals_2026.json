@@ -1,13 +1,13 @@
 {
   "meta": {
     "season": 2026,
-    "generated_at": "2026-12-15T11:48:20.156Z",
+    "generated_at": "2026-12-17T13:39:29.222Z",
     "source_season": 2026,
     "sources": [
       "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz",
       "src/data/playerBoard2026.js"
     ],
-    "generated_utc": "2026-12-15T11:48:20.156Z",
+    "generated_utc": "2026-12-17T13:39:29.222Z",
     "row_count": 4671,
     "weeks_present": [
       1,
