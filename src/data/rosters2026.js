@@ -4,8 +4,8 @@
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
 // Generated: 2026-12-16T16:12:24.351Z
-// Reconciled: 2026-12-17T11:12:49.590Z against availability_2026.json
-//             (generated 2026-12-17T10:53:53.463Z) — 0 swap(s),
+// Reconciled: 2026-12-18T10:30:01.799Z against availability_2026.json
+//             (generated 2026-12-18T10:28:08.192Z) — 11 swap(s),
 //             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
@@ -9649,8 +9649,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "FS",
-        "gsis_id": "00-0035357",
-        "name": "Cam Lewis",
+        "gsis_id": "00-0037096",
+        "name": "Elijah Hicks",
         "grade": "Average",
         "rating": 74,
         "rating_source": "snap_share_v1",
@@ -9709,7 +9709,8 @@ export const ROSTERS_2026 = {
             "posAbb": "FS",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Cam Lewis (Out)"
       },
       {
         "pos": "SS",
@@ -25675,8 +25676,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR1",
-        "gsis_id": "00-0040727",
-        "name": "Tre' Harris",
+        "gsis_id": "00-0038544",
+        "name": "Quentin Johnston",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -25783,12 +25784,13 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Tre' Harris (Out)"
       },
       {
         "pos": "WR2",
-        "gsis_id": "00-0038544",
-        "name": "Quentin Johnston",
+        "gsis_id": "00-0039915",
+        "name": "Ladd McConkey",
         "grade": "Above Avg",
         "rating": 81,
         "rating_source": "snap_share_v1",
@@ -25895,12 +25897,13 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Tre Harris (Out)"
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0040727",
-        "name": "Tre Harris",
+        "gsis_id": "00-0040184",
+        "name": "KeAndre Lambert-Smith",
         "grade": "Above Avg",
         "rating": 79,
         "rating_source": "snap_share_v1",
@@ -40533,8 +40536,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR2",
-        "gsis_id": "00-0040024",
-        "name": "Darius Cooper",
+        "gsis_id": "00-0036912",
+        "name": "DeVonta Smith",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
@@ -40617,12 +40620,13 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Darius Cooper (Out)"
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0036912",
-        "name": "DeVonta Smith",
+        "gsis_id": "00-0036980",
+        "name": "Elijah Moore",
         "grade": "Above Avg",
         "rating": 82,
         "rating_source": "snap_share_v1",
@@ -40705,12 +40709,13 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Dontayvion Wicks (IR)"
       },
       {
         "pos": "TE",
-        "gsis_id": "00-0034351",
-        "name": "Dallas Goedert",
+        "gsis_id": "00-0030061",
+        "name": "Zach Ertz",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
@@ -40751,7 +40756,8 @@ export const ROSTERS_2026 = {
             "posAbb": "TE",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Dallas Goedert (Out)"
       },
       {
         "pos": "LT",
@@ -44661,8 +44667,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "LB1",
-        "gsis_id": "00-0031411",
-        "name": "DeMarcus Lawrence",
+        "gsis_id": "00-0034350",
+        "name": "Uchenna Nwosu",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
@@ -44757,12 +44763,13 @@ export const ROSTERS_2026 = {
             "posAbb": "ILB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: DeMarcus Lawrence (Out)"
       },
       {
         "pos": "LB2",
-        "gsis_id": "00-0034350",
-        "name": "Uchenna Nwosu",
+        "gsis_id": "00-0036994",
+        "name": "Ernest Jones IV",
         "grade": "Average",
         "rating": 74,
         "rating_source": "snap_share_v1",
@@ -45406,112 +45413,6 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR2",
-        "gsis_id": "00-0031408",
-        "name": "Mike Evans",
-        "grade": "Average",
-        "rating": 75,
-        "rating_source": "snap_share_v1",
-        "candidates": [
-          {
-            "gsis_id": "00-0035719",
-            "name": "Deebo Samuel",
-            "posAbb": "WR",
-            "posRank": 2
-          },
-          {
-            "gsis_id": "00-0031408",
-            "name": "Mike Evans",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0040172",
-            "name": "Jordan Watkins",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0039365",
-            "name": "Jacob Cowing",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0030279",
-            "name": "Keenan Allen",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0032775",
-            "name": "Demarcus Robinson",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0031236",
-            "name": "Brandin Cooks",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0034854",
-            "name": "KhaDarel Hodge",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0041035",
-            "name": "De'Zhaun Stribling",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0034775",
-            "name": "Christian Kirk",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0034867",
-            "name": "Malik Turner",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0039916",
-            "name": "Ricky Pearsall",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0034860",
-            "name": "Dante Pettis",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0035719",
-            "name": "Deebo Samuel Sr.",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0041359",
-            "name": "Wesley Grimes",
-            "posAbb": "SWR",
-            "posRank": 99
-          },
-          {
-            "gsis_id": "00-0041361",
-            "name": "Will Pauling",
-            "posAbb": "SWR",
-            "posRank": 99
-          }
-        ]
-      },
-      {
-        "pos": "WR3",
         "gsis_id": "00-0040172",
         "name": "Jordan Watkins",
         "grade": "Average",
@@ -45614,7 +45515,115 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Mike Evans (Out)"
+      },
+      {
+        "pos": "WR3",
+        "gsis_id": "00-0030279",
+        "name": "Keenan Allen",
+        "grade": "Average",
+        "rating": 75,
+        "rating_source": "snap_share_v1",
+        "candidates": [
+          {
+            "gsis_id": "00-0035719",
+            "name": "Deebo Samuel",
+            "posAbb": "WR",
+            "posRank": 2
+          },
+          {
+            "gsis_id": "00-0031408",
+            "name": "Mike Evans",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0040172",
+            "name": "Jordan Watkins",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0039365",
+            "name": "Jacob Cowing",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0030279",
+            "name": "Keenan Allen",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0032775",
+            "name": "Demarcus Robinson",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0031236",
+            "name": "Brandin Cooks",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0034854",
+            "name": "KhaDarel Hodge",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0041035",
+            "name": "De'Zhaun Stribling",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0034775",
+            "name": "Christian Kirk",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0034867",
+            "name": "Malik Turner",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0039916",
+            "name": "Ricky Pearsall",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0034860",
+            "name": "Dante Pettis",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0035719",
+            "name": "Deebo Samuel Sr.",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0041359",
+            "name": "Wesley Grimes",
+            "posAbb": "SWR",
+            "posRank": 99
+          },
+          {
+            "gsis_id": "00-0041361",
+            "name": "Will Pauling",
+            "posAbb": "SWR",
+            "posRank": 99
+          }
+        ],
+        "starter_reason": "promoted after: Jacob Cowing (Out)"
       },
       {
         "pos": "TE",
@@ -51505,10 +51514,10 @@ export const ROSTERS_2026 = {
 
 export const ROSTERS_META = {
   "generated": "2026-12-16T16:12:24.351Z",
-  "availability_stamp": "2026-12-17T10:53:53.463Z",
+  "availability_stamp": "2026-12-18T10:28:08.192Z",
   "reconciled_by": "reconcile-rosters-availability.mjs",
-  "reconciled_at": "2026-12-17T11:12:49.590Z",
-  "swaps_this_run": 0,
+  "reconciled_at": "2026-12-18T10:30:01.799Z",
+  "swaps_this_run": 11,
   "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",

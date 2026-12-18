@@ -2,18 +2,18 @@
   "meta": {
     "season": 2026,
     "source_season": 2026,
-    "generated_at": "2026-12-17T11:12:55.180Z",
+    "generated_at": "2026-12-18T10:30:06.956Z",
     "generated_by": "scripts/build-team-changes.js",
-    "label": "Updated December 17, 2026",
+    "label": "Updated December 18, 2026",
     "label_basis": "the build's own time (generated_at) as a calendar date in US Eastern time, the date a reader sees on the card",
     "graded_week": 14,
     "week_now": 15,
     "week_now_basis": {
       "graded_plus_one": 15,
-      "latest_transactions_week": 14,
+      "latest_transactions_week": 15,
       "latest_report_week": 14
     },
-    "total_items": 153,
+    "total_items": 156,
     "first_build": false,
     "state_reset": null,
     "injury_report_weeks_behind": {
@@ -21,19 +21,8 @@
       "CIN": 13,
       "DAL": 13
     },
-    "skipped_release_weeks": [
-      {
-        "team": "ARI",
-        "week": 13,
-        "rows": 89
-      },
-      {
-        "team": "DAL",
-        "week": 13,
-        "rows": 79
-      }
-    ],
-    "releases_left_out": 5,
+    "skipped_release_weeks": [],
+    "releases_left_out": 4,
     "unknown_teams": {},
     "unknown_positions": [],
     "kind_rank": {
@@ -49,23 +38,23 @@
       },
       {
         "file": "src/data/intelligence/availability_2026.json",
-        "generated": "2026-12-17T10:53:53.463Z"
+        "generated": "2026-12-18T10:28:08.192Z"
       },
       {
         "file": "src/data/intelligence/weekly_transactions_2026.json",
-        "generated": "2026-12-10T21:25:42.493Z"
+        "generated": "2026-12-17T11:56:51.145Z"
       },
       {
         "file": "src/data/rosters2026.js",
-        "generated": "2026-12-17T11:12:49.590Z"
+        "generated": "2026-12-18T10:30:01.799Z"
       },
       {
         "file": "src/data/intelligence/weekly_actuals_2026.json",
-        "generated": "2026-12-15T11:48:20.156Z"
+        "generated": "2026-12-17T13:39:29.222Z"
       },
       {
         "file": "data/team_changes_starters.json",
-        "generated": "2026-12-17T10:55:37.819Z"
+        "generated": "2026-12-17T11:12:55.180Z"
       },
       {
         "file": "data/team_changes_weights.json",
@@ -169,17 +158,37 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
         "matters": true
       }
     ],
     "ATL": [
+      {
+        "gsis_id": "00-0039917",
+        "name": "Michael Penix Jr.",
+        "position": "QB",
+        "week": 14,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-18T10:28:08.192Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Quarterback Michael Penix Jr. moved to injured reserve before week 14.",
+        "matters": true
+      },
       {
         "gsis_id": "00-0037741",
         "name": "Jahan Dotson",
@@ -192,7 +201,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -243,30 +252,14 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
         "matters": true
-      },
-      {
-        "gsis_id": "00-0040432",
-        "name": "Beaux Collins",
-        "position": "WR",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Wide receiver Beaux Collins was listed out on the week 14 injury report.",
-        "matters": false
       }
     ],
     "BAL": [
@@ -314,7 +307,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -334,7 +327,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -360,6 +353,26 @@
       }
     ],
     "BUF": [
+      {
+        "gsis_id": "00-0037034",
+        "name": "Dee Alford",
+        "position": "DB",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-18T10:28:08.192Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Defensive back Dee Alford moved to injured reserve before week 15.",
+        "matters": true
+      },
       {
         "gsis_id": "00-0036914",
         "name": "Greg Rousseau",
@@ -387,11 +400,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
         "matters": true
@@ -423,7 +436,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-15T11:48:20.156Z"
+            "generated": "2026-12-17T13:39:29.222Z"
           }
         ],
         "detail": "role_up",
@@ -488,16 +501,36 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_transactions_2026.json",
-            "generated": "2026-12-10T21:25:42.493Z"
+            "generated": "2026-12-17T11:56:51.145Z"
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "roster_move",
         "detail": "released",
         "sentence": "Released defensive back Tyrique Stevenson before week 14.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0037129",
+        "name": "Josh Blackwell",
+        "position": "DB",
+        "week": 14,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-18T10:28:08.192Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Defensive back Josh Blackwell moved to injured reserve before week 14.",
         "matters": true
       },
       {
@@ -517,22 +550,6 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0037129",
-        "name": "Josh Blackwell",
-        "position": "CB",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Cornerback Josh Blackwell was listed out on the week 14 injury report.",
-        "matters": true
-      },
-      {
         "gsis_id": "00-0036275",
         "name": "D'Andre Swift",
         "position": "RB",
@@ -549,21 +566,21 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0035647",
-        "name": "Montez Sweat",
-        "position": "EDGE",
+        "gsis_id": "00-0037096",
+        "name": "Elijah Hicks",
+        "position": "FS",
         "week": 15,
         "kind": "role",
         "detail": "new_starter",
-        "sentence": "Montez Sweat moved into the starting lineup at edge rusher on the depth chart before week 15, in place of Austin Booker.",
+        "sentence": "Elijah Hicks moved into the starting lineup at free safety on the depth chart before week 15, in place of Cam Lewis.",
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
         "matters": true
@@ -582,7 +599,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -631,7 +648,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-15T11:48:20.156Z"
+            "generated": "2026-12-17T13:39:29.222Z"
           }
         ],
         "detail": "role_down",
@@ -680,11 +697,11 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_transactions_2026.json",
-            "generated": "2026-12-10T21:25:42.493Z"
+            "generated": "2026-12-17T11:56:51.145Z"
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -704,7 +721,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -724,7 +741,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -778,7 +795,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -844,7 +861,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_transactions_2026.json",
-            "generated": "2026-12-10T21:25:42.493Z"
+            "generated": "2026-12-17T11:56:51.145Z"
           }
         ],
         "kind": "roster_move",
@@ -863,11 +880,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
         "matters": true
@@ -883,11 +900,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
         "matters": true
@@ -895,35 +912,51 @@
       {
         "gsis_id": "00-0038106",
         "name": "Eyioma Uwazurike",
-        "position": "DE",
+        "position": "DL",
         "week": 14,
         "sources": [
           {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Defensive end Eyioma Uwazurike was listed questionable on the week 14 injury report.",
+        "detail": "activated",
+        "sentence": "Defensive lineman Eyioma Uwazurike returned to the active roster before week 14.",
         "matters": false
       }
     ],
     "DET": [
       {
-        "gsis_id": "00-0036880",
-        "name": "Penei Sewell",
-        "position": "T",
-        "week": 14,
+        "gsis_id": "00-0033294",
+        "name": "Chuck Clark",
+        "position": "DB",
+        "week": 15,
         "sources": [
           {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Tackle Penei Sewell was listed out on the week 14 injury report.",
+        "detail": "reserve",
+        "sentence": "Defensive back Chuck Clark moved to a reserve list before week 15.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0036880",
+        "name": "Penei Sewell",
+        "position": "OL",
+        "week": 14,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Offensive lineman Penei Sewell moved to a reserve list before week 14.",
         "matters": true
       },
       {
@@ -943,6 +976,22 @@
         "matters": true
       },
       {
+        "gsis_id": "00-0037197",
+        "name": "Isiah Pacheco",
+        "position": "RB",
+        "week": 14,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "activated",
+        "sentence": "Running back Isiah Pacheco returned to the active roster before week 14.",
+        "matters": true
+      },
+      {
         "gsis_id": "00-0041441",
         "name": "Derrick Moore",
         "position": "DE",
@@ -957,41 +1006,29 @@
         "detail": "questionable",
         "sentence": "Defensive end Derrick Moore was listed questionable on the week 14 injury report.",
         "matters": true
-      },
-      {
-        "gsis_id": "00-0037197",
-        "name": "Isiah Pacheco",
-        "position": "RB",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Running back Isiah Pacheco was listed questionable on the week 14 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0039139",
-        "name": "Jahmyr Gibbs",
-        "position": "RB",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Running back Jahmyr Gibbs was listed questionable on the week 14 injury report.",
-        "matters": true
       }
     ],
     "GB": [
+      {
+        "gsis_id": "00-0038996",
+        "name": "Tucker Kraft",
+        "position": "TE",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-18T10:28:08.192Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Tight end Tucker Kraft moved to injured reserve before week 15.",
+        "matters": true
+      },
       {
         "gsis_id": "00-0036551",
         "name": "Aaron Banks",
@@ -1051,33 +1088,53 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0038124",
-        "name": "Christian Watson",
-        "position": "WR",
-        "week": 14,
-        "kind": "role",
-        "sources": [
-          {
-            "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-15T11:48:20.156Z"
-          }
-        ],
-        "detail": "role_up",
-        "sentence": "Wide receiver Christian Watson drew 11 targets in week 14, up from an average of 5.3 over the previous 3 games.",
         "matters": true
       }
     ],
     "HOU": [
+      {
+        "gsis_id": "00-0036981",
+        "name": "Christian Barmore",
+        "position": "DL",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          }
+        ],
+        "kind": "roster_move",
+        "detail": "added",
+        "sentence": "Added defensive lineman Christian Barmore, last with the Patriots, before week 15.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0035685",
+        "name": "David Montgomery",
+        "position": "RB",
+        "week": 14,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-18T10:28:08.192Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Running back David Montgomery moved to injured reserve before week 14.",
+        "matters": true
+      },
       {
         "gsis_id": "00-0040745",
         "name": "Aireontae Ersery",
@@ -1125,45 +1182,29 @@
         "detail": "out",
         "sentence": "Tackle Trent Brown was listed out on the week 14 injury report.",
         "matters": true
-      },
-      {
-        "gsis_id": "00-0031565",
-        "name": "Danielle Hunter",
-        "position": "DE",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
-          },
-          {
-            "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "back",
-        "sentence": "Defensive end Danielle Hunter was listed out for week 13 and was not listed out for week 14.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0038977",
-        "name": "Tank Dell",
-        "position": "WR",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Wide receiver Tank Dell was listed questionable on the week 14 injury report.",
-        "matters": true
       }
     ],
     "IND": [
+      {
+        "gsis_id": "00-0037190",
+        "name": "Sauce Gardner",
+        "position": "DB",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-18T10:28:08.192Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Defensive back Sauce Gardner moved to injured reserve before week 15.",
+        "matters": true
+      },
       {
         "gsis_id": "00-0034825",
         "name": "Arden Key",
@@ -1192,7 +1233,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -1225,28 +1266,12 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-15T11:48:20.156Z"
+            "generated": "2026-12-17T13:39:29.222Z"
           }
         ],
         "detail": "role_up",
         "sentence": "Wide receiver Laquon Treadwell drew 7 targets in week 14, up from an average of 2.3 over the previous 3 games.",
         "matters": true
-      },
-      {
-        "gsis_id": "00-0038394",
-        "name": "Will Mallory",
-        "position": "TE",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Tight end Will Mallory was listed out on the week 14 injury report.",
-        "matters": false
       }
     ],
     "JAX": [
@@ -1258,7 +1283,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_transactions_2026.json",
-            "generated": "2026-12-10T21:25:42.493Z"
+            "generated": "2026-12-17T11:56:51.145Z"
           }
         ],
         "kind": "roster_move",
@@ -1294,7 +1319,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -1329,11 +1354,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
         "matters": true
@@ -1351,14 +1376,30 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
         "matters": true
+      },
+      {
+        "gsis_id": "00-0040093",
+        "name": "Melvin Smith Jr.",
+        "position": "DB",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Defensive back Melvin Smith Jr. moved to a reserve list before week 15.",
+        "matters": false
       },
       {
         "gsis_id": "00-0036374",
@@ -1453,11 +1494,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
         "matters": true
@@ -1473,17 +1514,33 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
         "matters": true
       }
     ],
     "LAR": [
+      {
+        "gsis_id": "00-0039077",
+        "name": "Warren McClendon Jr.",
+        "position": "OL",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Offensive lineman Warren McClendon Jr. moved to a reserve list before week 15.",
+        "matters": true
+      },
       {
         "gsis_id": "00-0039772",
         "name": "Josh Wallace",
@@ -1512,7 +1569,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -1547,29 +1604,13 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0033110",
-        "name": "Tyler Higbee",
-        "position": "TE",
-        "week": 14,
-        "kind": "role",
-        "sources": [
-          {
-            "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-15T11:48:20.156Z"
-          }
-        ],
-        "detail": "role_up",
-        "sentence": "Tight end Tyler Higbee drew 9 targets in week 14, up from an average of 3.3 over the previous 3 games.",
         "matters": true
       }
     ],
@@ -1586,7 +1627,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -1606,7 +1647,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -1639,7 +1680,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-15T11:48:20.156Z"
+            "generated": "2026-12-17T13:39:29.222Z"
           }
         ],
         "detail": "role_up",
@@ -1672,7 +1713,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_transactions_2026.json",
-            "generated": "2026-12-10T21:25:42.493Z"
+            "generated": "2026-12-17T11:56:51.145Z"
           }
         ],
         "kind": "out_or_back",
@@ -1737,7 +1778,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-15T11:48:20.156Z"
+            "generated": "2026-12-17T13:39:29.222Z"
           }
         ],
         "detail": "role_up",
@@ -1750,16 +1791,20 @@
         "gsis_id": "00-0035272",
         "name": "Andrew Van Ginkel",
         "position": "LB",
-        "week": 14,
+        "week": 15,
         "sources": [
           {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Linebacker Andrew Van Ginkel was listed out on the week 14 injury report.",
+        "detail": "reserve",
+        "sentence": "Linebacker Andrew Van Ginkel moved to injured reserve before week 15.",
         "matters": true
       },
       {
@@ -1789,14 +1834,34 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
         "matters": true
+      },
+      {
+        "gsis_id": "00-0040215",
+        "name": "Gavin Bartholomew",
+        "position": "TE",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-18T10:28:08.192Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Tight end Gavin Bartholomew moved to injured reserve before week 15.",
+        "matters": false
       },
       {
         "gsis_id": "00-0040506",
@@ -1813,25 +1878,25 @@
         "detail": "out",
         "sentence": "Wide receiver Myles Price was listed out on the week 14 injury report.",
         "matters": false
-      },
-      {
-        "gsis_id": "00-0035276",
-        "name": "Blake Cashman",
-        "position": "LB",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Linebacker Blake Cashman was listed questionable on the week 14 injury report.",
-        "matters": false
       }
     ],
     "NE": [
+      {
+        "gsis_id": "00-0036981",
+        "name": "Christian Barmore",
+        "position": "DL",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          }
+        ],
+        "kind": "roster_move",
+        "detail": "now_with",
+        "sentence": "Defensive lineman Christian Barmore is now with the Texans, as of week 15.",
+        "matters": true
+      },
       {
         "gsis_id": "00-0040171",
         "name": "Joshua Farmer",
@@ -1843,11 +1908,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
         "matters": true
@@ -1861,7 +1926,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-15T11:48:20.156Z"
+            "generated": "2026-12-17T13:39:29.222Z"
           }
         ],
         "detail": "role_up",
@@ -1877,7 +1942,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-15T11:48:20.156Z"
+            "generated": "2026-12-17T13:39:29.222Z"
           }
         ],
         "detail": "role_up",
@@ -1899,26 +1964,6 @@
         "detail": "out",
         "sentence": "Quarterback Drake Maye was listed out on the week 14 injury report.",
         "matters": false
-      },
-      {
-        "gsis_id": "00-0034778",
-        "name": "Carlton Davis III",
-        "position": "CB",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
-          },
-          {
-            "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "back",
-        "sentence": "Cornerback Carlton Davis III was listed out for week 13 and was not listed out for week 14.",
-        "matters": false
       }
     ],
     "NO": [
@@ -1930,7 +1975,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_transactions_2026.json",
-            "generated": "2026-12-10T21:25:42.493Z"
+            "generated": "2026-12-17T11:56:51.145Z"
           }
         ],
         "kind": "roster_move",
@@ -1945,13 +1990,17 @@
         "week": 14,
         "sources": [
           {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Running back CJ Donaldson was listed out on the week 14 injury report.",
+        "detail": "reserve",
+        "sentence": "Running back CJ Donaldson moved to injured reserve before week 14.",
         "matters": true
       },
       {
@@ -2016,7 +2065,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -2028,20 +2077,16 @@
         "gsis_id": "00-0039384",
         "name": "Tyrone Tracy Jr.",
         "position": "RB",
-        "week": 15,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Tyrone Tracy Jr. moved into the starting lineup at running back on the depth chart before week 15, in place of Devin Singletary.",
+        "week": 14,
         "sources": [
           {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
           }
         ],
+        "kind": "out_or_back",
+        "detail": "activated",
+        "sentence": "Running back Tyrone Tracy Jr. returned to the active roster before week 14.",
         "matters": true
       },
       {
@@ -2053,7 +2098,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-15T11:48:20.156Z"
+            "generated": "2026-12-17T13:39:29.222Z"
           }
         ],
         "detail": "role_up",
@@ -2077,19 +2122,19 @@
         "matters": false
       },
       {
-        "gsis_id": "00-0038610",
-        "name": "Bryce Baringer",
-        "position": "P",
-        "week": 14,
+        "gsis_id": "00-0041376",
+        "name": "Gregory Desrosiers",
+        "position": "RB",
+        "week": 15,
         "sources": [
           {
             "file": "src/data/intelligence/weekly_transactions_2026.json",
-            "generated": "2026-12-10T21:25:42.493Z"
+            "generated": "2026-12-17T11:56:51.145Z"
           }
         ],
         "kind": "roster_move",
         "detail": "now_with",
-        "sentence": "Punter Bryce Baringer is now with the Rams, as of week 14.",
+        "sentence": "Running back Gregory Desrosiers is now with the Chargers, as of week 15.",
         "matters": false
       }
     ],
@@ -2135,7 +2180,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-15T11:48:20.156Z"
+            "generated": "2026-12-17T13:39:29.222Z"
           }
         ],
         "detail": "role_up",
@@ -2145,17 +2190,17 @@
       {
         "gsis_id": "00-0039158",
         "name": "Blake Freeland",
-        "position": "T",
-        "week": 14,
+        "position": "OL",
+        "week": 15,
         "sources": [
           {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Tackle Blake Freeland was listed out on the week 14 injury report.",
+        "detail": "reserve",
+        "sentence": "Offensive lineman Blake Freeland moved to a reserve list before week 15.",
         "matters": false
       },
       {
@@ -2170,7 +2215,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -2188,12 +2233,32 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_transactions_2026.json",
-            "generated": "2026-12-10T21:25:42.493Z"
+            "generated": "2026-12-17T11:56:51.145Z"
           }
         ],
         "kind": "roster_move",
         "detail": "now_with",
         "sentence": "Defensive back Christian Braswell is now with the Saints, as of week 14.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0036224",
+        "name": "Jonathan Greenard",
+        "position": "LB",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-18T10:28:08.192Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Linebacker Jonathan Greenard moved to injured reserve before week 15.",
         "matters": true
       },
       {
@@ -2224,7 +2289,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -2239,33 +2304,13 @@
         "week": 14,
         "sources": [
           {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Running back Tank Bigsby was listed questionable on the week 14 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0038116",
-        "name": "Arnold Ebiketie",
-        "position": "LB",
-        "week": 15,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Arnold Ebiketie moved into the starting lineup at linebacker on the depth chart before week 15, in place of Jonathan Greenard.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
-          }
-        ],
+        "detail": "activated",
+        "sentence": "Running back Tank Bigsby returned to the active roster before week 14.",
         "matters": true
       }
     ],
@@ -2285,6 +2330,26 @@
         "detail": "questionable",
         "sentence": "Running back Rico Dowdle was listed questionable on the week 14 injury report.",
         "matters": true
+      },
+      {
+        "gsis_id": "00-0035594",
+        "name": "Travis Homer",
+        "position": "RB",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-18T10:28:08.192Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Running back Travis Homer moved to injured reserve before week 15.",
+        "matters": false
       },
       {
         "gsis_id": "00-0036504",
@@ -2337,6 +2402,42 @@
     ],
     "SEA": [
       {
+        "gsis_id": "00-0039020",
+        "name": "Anthony Bradford",
+        "position": "OL",
+        "week": 14,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Offensive lineman Anthony Bradford moved to a reserve list before week 14.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0041512",
+        "name": "Jadarian Price",
+        "position": "RB",
+        "week": 14,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-18T10:28:08.192Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Running back Jadarian Price moved to injured reserve before week 14.",
+        "matters": true
+      },
+      {
         "gsis_id": "00-0037812",
         "name": "Abraham Lucas",
         "position": "T",
@@ -2383,46 +2484,6 @@
         "detail": "questionable",
         "sentence": "Guard Quenton Nelson was listed questionable on the week 14 injury report.",
         "matters": true
-      },
-      {
-        "gsis_id": "00-0037323",
-        "name": "Rodney Thomas II",
-        "position": "SS",
-        "week": 15,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Rodney Thomas II moved into the starting lineup at strong safety on the depth chart before week 15, in place of Bud Clark.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
-          }
-        ],
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0038797",
-        "name": "Emanuel Wilson",
-        "position": "RB",
-        "week": 14,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Emanuel Wilson moved into the starting lineup at running back on the depth chart before week 14, in place of Jadarian Price.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
-          }
-        ],
-        "matters": true
       }
     ],
     "SF": [
@@ -2434,11 +2495,11 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_transactions_2026.json",
-            "generated": "2026-12-10T21:25:42.493Z"
+            "generated": "2026-12-17T11:56:51.145Z"
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
@@ -2513,6 +2574,22 @@
     ],
     "TB": [
       {
+        "gsis_id": "00-0041079",
+        "name": "DeMonte Capehart",
+        "position": "DL",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          }
+        ],
+        "kind": "roster_move",
+        "detail": "now_with",
+        "sentence": "Defensive lineman DeMonte Capehart is now with the Titans, as of week 15.",
+        "matters": true
+      },
+      {
         "gsis_id": "00-0036411",
         "name": "Antoine Winfield Jr.",
         "position": "S",
@@ -2555,11 +2632,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
         "matters": true
@@ -2573,31 +2650,31 @@
         "sources": [
           {
             "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-15T11:48:20.156Z"
+            "generated": "2026-12-17T13:39:29.222Z"
           }
         ],
         "detail": "role_up",
         "sentence": "Tight end Cade Otton drew 9 targets in week 14, up from an average of 5 over the previous 3 games.",
         "matters": true
-      },
-      {
-        "gsis_id": "00-0034989",
-        "name": "Justin Skule",
-        "position": "T",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Tackle Justin Skule was listed out on the week 14 injury report.",
-        "matters": false
       }
     ],
     "TEN": [
+      {
+        "gsis_id": "00-0041079",
+        "name": "DeMonte Capehart",
+        "position": "DL",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          }
+        ],
+        "kind": "roster_move",
+        "detail": "added",
+        "sentence": "Added defensive lineman DeMonte Capehart, last with the Buccaneers, before week 15.",
+        "matters": true
+      },
       {
         "gsis_id": "00-0036869",
         "name": "Dan Moore Jr.",
@@ -2657,29 +2734,13 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-17T11:12:49.590Z"
+            "generated": "2026-12-18T10:30:01.799Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-17T10:55:37.819Z"
+            "generated": "2026-12-17T11:12:55.180Z"
           }
         ],
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0040584",
-        "name": "Gunnar Helm",
-        "position": "TE",
-        "week": 14,
-        "kind": "role",
-        "sources": [
-          {
-            "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-15T11:48:20.156Z"
-          }
-        ],
-        "detail": "role_up",
-        "sentence": "Tight end Gunnar Helm drew 10 targets in week 14, up from an average of 2.7 over the previous 3 games.",
         "matters": true
       }
     ],
@@ -2712,13 +2773,33 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-17T10:53:53.463Z"
+            "generated": "2026-12-18T10:28:08.192Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "back",
         "sentence": "Cornerback Amik Robertson was listed out for week 13 and was not listed out for week 14.",
         "matters": true
+      },
+      {
+        "gsis_id": "00-0039355",
+        "name": "Luke McCaffrey",
+        "position": "WR",
+        "week": 14,
+        "sources": [
+          {
+            "file": "src/data/intelligence/weekly_transactions_2026.json",
+            "generated": "2026-12-17T11:56:51.145Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-18T10:28:08.192Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "reserve",
+        "sentence": "Wide receiver Luke McCaffrey moved to injured reserve before week 14.",
+        "matters": false
       },
       {
         "gsis_id": "00-0035279",
@@ -2734,22 +2815,6 @@
         "kind": "out_or_back",
         "detail": "out",
         "sentence": "Defensive end Charles Omenihu was listed out on the week 14 injury report.",
-        "matters": false
-      },
-      {
-        "gsis_id": "00-0039355",
-        "name": "Luke McCaffrey",
-        "position": "WR",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-16T15:55:09.514Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Wide receiver Luke McCaffrey was listed out on the week 14 injury report.",
         "matters": false
       },
       {

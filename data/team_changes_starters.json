@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-17T11:12:55.180Z",
+  "generated_at": "2026-12-18T10:30:06.956Z",
   "generated_by": "scripts/build-team-changes.js",
   "week_now": 15,
   "note": "Starters the last build saw, per team. Read and rewritten by scripts/build-team-changes.js; never edited by hand.",
@@ -1073,11 +1073,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0035357": {
+      "00-0037096": {
         "pos": "FS",
-        "name": "Cam Lewis",
-        "since_week": null,
-        "replaced": null,
+        "name": "Elijah Hicks",
+        "since_week": 15,
+        "replaced": "Cam Lewis",
         "left_week": null
       },
       "00-0041538": {
@@ -1086,6 +1086,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0035357": {
+        "pos": "FS",
+        "name": "Cam Lewis",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 15
       },
       "00-0036020": {
         "pos": "RB",
@@ -3132,18 +3139,25 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0040727": {
-        "pos": "WR",
-        "name": "Tre Harris",
-        "since_week": null,
-        "replaced": null,
-        "left_week": null
-      },
       "00-0038544": {
         "pos": "WR",
         "name": "Quentin Johnston",
         "since_week": null,
         "replaced": null,
+        "left_week": null
+      },
+      "00-0039915": {
+        "pos": "WR",
+        "name": "Ladd McConkey",
+        "since_week": 14,
+        "replaced": "Tre Harris",
+        "left_week": null
+      },
+      "00-0040184": {
+        "pos": "WR",
+        "name": "KeAndre Lambert-Smith",
+        "since_week": 14,
+        "replaced": "Tre Harris",
         "left_week": null
       },
       "00-0033885": {
@@ -3244,18 +3258,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0039915": {
+      "00-0040727": {
         "pos": "WR",
-        "name": "Ladd McConkey",
-        "since_week": 14,
-        "replaced": "Tre Harris",
-        "left_week": 15
-      },
-      "00-0040184": {
-        "pos": "WR",
-        "name": "KeAndre Lambert-Smith",
-        "since_week": 14,
-        "replaced": "Tre Harris",
+        "name": "Tre Harris",
+        "since_week": null,
+        "replaced": null,
         "left_week": 15
       },
       "00-0041105": {
@@ -4816,13 +4823,6 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0040024": {
-        "pos": "WR",
-        "name": "Darius Cooper",
-        "since_week": null,
-        "replaced": null,
-        "left_week": null
-      },
       "00-0036912": {
         "pos": "WR",
         "name": "DeVonta Smith",
@@ -4830,11 +4830,18 @@
         "replaced": "Dontayvion Wicks",
         "left_week": null
       },
-      "00-0034351": {
+      "00-0036980": {
+        "pos": "WR",
+        "name": "Elijah Moore",
+        "since_week": 15,
+        "replaced": "Darius Cooper",
+        "left_week": null
+      },
+      "00-0030061": {
         "pos": "TE",
-        "name": "Dallas Goedert",
-        "since_week": null,
-        "replaced": null,
+        "name": "Zach Ertz",
+        "since_week": 15,
+        "replaced": "Dallas Goedert",
         "left_week": null
       },
       "00-0034429": {
@@ -4927,6 +4934,20 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0040024": {
+        "pos": "WR",
+        "name": "Darius Cooper",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 15
+      },
+      "00-0034351": {
+        "pos": "TE",
+        "name": "Dallas Goedert",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 15
       },
       "00-0039746": {
         "pos": "RB",
@@ -5296,18 +5317,18 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0031411": {
-        "pos": "LB",
-        "name": "DeMarcus Lawrence",
-        "since_week": null,
-        "replaced": null,
-        "left_week": null
-      },
       "00-0034350": {
         "pos": "LB",
         "name": "Uchenna Nwosu",
         "since_week": null,
         "replaced": null,
+        "left_week": null
+      },
+      "00-0036994": {
+        "pos": "LB",
+        "name": "Ernest Jones IV",
+        "since_week": 15,
+        "replaced": "DeMarcus Lawrence",
         "left_week": null
       },
       "00-0037137": {
@@ -5344,6 +5365,13 @@
         "since_week": 15,
         "replaced": "Bud Clark",
         "left_week": null
+      },
+      "00-0031411": {
+        "pos": "LB",
+        "name": "DeMarcus Lawrence",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 15
       },
       "00-0041463": {
         "pos": "SS",
@@ -5417,18 +5445,18 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0031408": {
-        "pos": "WR",
-        "name": "Mike Evans",
-        "since_week": null,
-        "replaced": null,
-        "left_week": null
-      },
       "00-0040172": {
         "pos": "WR",
         "name": "Jordan Watkins",
         "since_week": null,
         "replaced": null,
+        "left_week": null
+      },
+      "00-0030279": {
+        "pos": "WR",
+        "name": "Keenan Allen",
+        "since_week": 15,
+        "replaced": "Mike Evans",
         "left_week": null
       },
       "00-0033288": {
@@ -5528,6 +5556,13 @@
         "since_week": 14,
         "replaced": "Malik Mustapha",
         "left_week": null
+      },
+      "00-0031408": {
+        "pos": "WR",
+        "name": "Mike Evans",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 15
       },
       "00-0036563": {
         "pos": "CB",
