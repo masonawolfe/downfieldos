@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-17T11:54:00.973Z",
+    "generated": "2026-12-18T13:03:23.029Z",
     "seasons": [
       2024,
       2025,
@@ -8,9 +8,9 @@
     ],
     "source": "nflverse PBP × officials release (crew chief only)",
     "referee_count": 0,
-    "games_covered": 752,
+    "games_covered": 753,
     "league_baseline": {
-      "games": 752,
+      "games": 753,
       "avg_penalties_per_game": 13.07,
       "avg_penalty_yards_per_game": 105,
       "dpi_per_game": 1.082,
