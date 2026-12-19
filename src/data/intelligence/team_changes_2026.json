@@ -2,7 +2,7 @@
   "meta": {
     "season": 2026,
     "source_season": 2026,
-    "generated_at": "2026-12-19T09:59:47.296Z",
+    "generated_at": "2026-12-19T10:15:52.460Z",
     "generated_by": "scripts/build-team-changes.js",
     "label": "Updated December 19, 2026",
     "label_basis": "the build's own time (generated_at) as a calendar date in US Eastern time, the date a reader sees on the card",
@@ -46,7 +46,7 @@
       },
       {
         "file": "src/data/rosters2026.js",
-        "generated": "2026-12-19T09:59:41.707Z"
+        "generated": "2026-12-19T10:15:48.905Z"
       },
       {
         "file": "src/data/intelligence/weekly_actuals_2026.json",
@@ -54,7 +54,7 @@
       },
       {
         "file": "data/team_changes_starters.json",
-        "generated": "2026-12-18T10:45:19.073Z"
+        "generated": "2026-12-19T09:59:47.296Z"
       },
       {
         "file": "data/team_changes_weights.json",
@@ -158,11 +158,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -252,11 +252,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -400,11 +400,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -702,6 +702,26 @@
         "matters": true
       },
       {
+        "gsis_id": "00-0040466",
+        "name": "Raheim Sanders",
+        "position": "RB",
+        "week": 14,
+        "kind": "role",
+        "detail": "new_starter",
+        "sentence": "Raheim Sanders moved into the starting lineup at running back on the depth chart before week 14, in place of Quinshon Judkins.",
+        "sources": [
+          {
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-19T10:15:48.905Z"
+          },
+          {
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-19T09:59:47.296Z"
+          }
+        ],
+        "matters": true
+      },
+      {
         "gsis_id": "00-0040579",
         "name": "Carson Schwesinger",
         "position": "LB",
@@ -759,22 +779,6 @@
         "kind": "out_or_back",
         "detail": "back",
         "sentence": "Wide receiver Malachi Corley was listed out for week 13 and was not listed out for week 14.",
-        "matters": false
-      },
-      {
-        "gsis_id": "00-0039895",
-        "name": "Mike Hall Jr.",
-        "position": "DT",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-18T11:05:09.282Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Defensive tackle Mike Hall Jr. was listed questionable on the week 14 injury report.",
         "matters": false
       }
     ],
@@ -892,11 +896,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -912,11 +916,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -932,11 +936,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -1120,11 +1124,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -1290,19 +1294,23 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0032951",
-        "name": "Laquon Treadwell",
-        "position": "WR",
+        "gsis_id": "00-0041111",
+        "name": "Caden Curry",
+        "position": "EDGE",
         "week": 14,
         "kind": "role",
+        "detail": "new_starter",
+        "sentence": "Caden Curry moved into the starting lineup at edge rusher on the depth chart before week 14, in place of Arden Key.",
         "sources": [
           {
-            "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-17T13:39:29.222Z"
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-19T10:15:48.905Z"
+          },
+          {
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
-        "detail": "role_up",
-        "sentence": "Wide receiver Laquon Treadwell drew 7 targets in week 14, up from an average of 2.3 over the previous 3 games.",
         "matters": true
       }
     ],
@@ -1386,11 +1394,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -1408,11 +1416,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -1526,11 +1534,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -1546,11 +1554,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -1636,11 +1644,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -1866,11 +1874,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -1940,11 +1948,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -2132,11 +2140,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
@@ -2656,29 +2664,33 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
       },
       {
-        "gsis_id": "00-0038129",
-        "name": "Cade Otton",
-        "position": "TE",
+        "gsis_id": "00-0040429",
+        "name": "Josh Williams",
+        "position": "RB",
         "week": 14,
         "kind": "role",
+        "detail": "new_starter",
+        "sentence": "Josh Williams moved into the starting lineup at running back on the depth chart before week 14, in place of Sean Tucker.",
         "sources": [
           {
-            "file": "src/data/intelligence/weekly_actuals_2026.json",
-            "generated": "2026-12-17T13:39:29.222Z"
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-19T10:15:48.905Z"
+          },
+          {
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
-        "detail": "role_up",
-        "sentence": "Tight end Cade Otton drew 9 targets in week 14, up from an average of 5 over the previous 3 games.",
         "matters": true
       }
     ],
@@ -2758,11 +2770,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T09:59:41.707Z"
+            "generated": "2026-12-19T10:15:48.905Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-18T10:45:19.073Z"
+            "generated": "2026-12-19T09:59:47.296Z"
           }
         ],
         "matters": true
