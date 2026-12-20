@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| This build | 2026-12-20T10:03:41.020Z |
+| This build | 2026-12-20T10:21:36.729Z |
 | Mode | AUTOMATIC (data-board.yml) |
-| Prior build | 2026-12-19T10:15:52.143Z |
+| Prior build | 2026-12-20T10:03:41.021Z |
 | Ranked rows this build | 496 |
-| Ranked rows prior build | 498 |
+| Ranked rows prior build | 496 |
 
 ---
 ## Risers (moved up ≥3 ranks)
@@ -18,15 +18,7 @@ _None._
 _None._
 
 ## New entrants (in this build, not in the prior one; up to 20)
-| # | Player | Pos | Team | VORP |
-|---:|---|:---:|:---:|---:|
-| 193 | Malik Willis | QB | MIA | -81 |
-| 239 | Brian Robinson | RB | ATL | -101 |
+_None._
 
 ## Dropped (in the prior build, not in this one; up to 20)
-| Prior # | Player | Pos | Team | Prior VORP |
-|---:|---|:---:|:---:|---:|
-| 241 | Devontez Walker | WR | BAL | -104 |
-| 250 | Dyami Brown | WR | WAS | -108 |
-| 309 | Will Mallory | TE | IND | -131 |
-| 437 | Feleipe Franks | TE | CAR | -176 |
+_None._
