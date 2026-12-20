@@ -3,9 +3,13 @@
 // modifier), not a player evaluation. See rating_source on each row. UI
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
-// Generated: 2026-12-19T10:55:43.706Z
+// Generated: 2026-12-19T10:55:43.705Z
+// Reconciled: 2026-12-20T10:03:35.979Z against availability_2026.json
+//             (generated 2026-12-20T10:01:37.235Z) — 6 swap(s),
+//             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
+//                   or:            node scripts/reconcile-rosters-availability.mjs
 // E-044 (2026-09-20): each starter row carries a `candidates` array
 // (pos_rank 1-3 pool) so the board build can re-pick against today's
 // availability at ship time. ROSTERS_META.availability_stamp names the
@@ -5961,8 +5965,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "LB2",
-        "gsis_id": "00-0036914",
-        "name": "Greg Rousseau",
+        "gsis_id": "00-0035933",
+        "name": "Michael Hoecht",
         "grade": "Average",
         "rating": 74,
         "rating_source": "snap_share_v1",
@@ -6057,7 +6061,8 @@ export const ROSTERS_2026 = {
             "posAbb": "ILB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Greg Rousseau (Out)"
       },
       {
         "pos": "CB1",
@@ -9583,8 +9588,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "SCB",
-        "gsis_id": "00-0038111",
-        "name": "Kyler Gordon",
+        "gsis_id": "00-0036292",
+        "name": "Jaylon Johnson",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
@@ -9679,7 +9684,8 @@ export const ROSTERS_2026 = {
             "posAbb": "NB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Kyler Gordon (Out), Clark Phillips III (Out)"
       },
       {
         "pos": "FS",
@@ -18448,7 +18454,7 @@ export const ROSTERS_2026 = {
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Karl Brooks (Out)",
+        "starter_reason": "promoted after: Karl Brooks (IR)",
         "candidates": [
           {
             "gsis_id": "00-0038398",
@@ -18649,7 +18655,7 @@ export const ROSTERS_2026 = {
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Karl Brooks (Out)",
+        "starter_reason": "promoted after: Karl Brooks (IR)",
         "candidates": [
           {
             "gsis_id": "00-0038398",
@@ -40412,8 +40418,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB1",
-        "gsis_id": "00-0034844",
-        "name": "Saquon Barkley",
+        "gsis_id": "00-0038555",
+        "name": "Tank Bigsby",
         "grade": "Average",
         "rating": 74,
         "rating_source": "snap_share_v1",
@@ -40466,12 +40472,13 @@ export const ROSTERS_2026 = {
             "posAbb": "RB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Saquon Barkley (Out)"
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0038555",
-        "name": "Tank Bigsby",
+        "gsis_id": "00-0039746",
+        "name": "Will Shipley",
         "grade": "Below Avg",
         "rating": 69,
         "rating_source": "snap_share_v1",
@@ -43627,8 +43634,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB1",
-        "gsis_id": "00-0039165",
-        "name": "Zach Charbonnet",
+        "gsis_id": "00-0038797",
+        "name": "Emanuel Wilson",
         "grade": "Average",
         "rating": 77,
         "rating_source": "snap_share_v1",
@@ -43705,12 +43712,13 @@ export const ROSTERS_2026 = {
             "posAbb": "RB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Zach Charbonnet (Out)"
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0038797",
-        "name": "Emanuel Wilson",
+        "gsis_id": "00-0037745",
+        "name": "Velus Jones Jr.",
         "grade": "Average",
         "rating": 73,
         "rating_source": "snap_share_v1",
@@ -51565,8 +51573,11 @@ export const ROSTERS_2026 = {
 
 export const ROSTERS_META = {
   "generated": "2026-12-19T10:55:43.705Z",
-  "availability_stamp": "2026-12-19T09:57:56.998Z",
-  "reconciled_by": "fetch-nflverse-roster-base.js",
+  "availability_stamp": "2026-12-20T10:01:37.235Z",
+  "reconciled_by": "reconcile-rosters-availability.mjs",
+  "reconciled_at": "2026-12-20T10:03:35.979Z",
+  "swaps_this_run": 6,
+  "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",
     "snap_counts_2026.csv",

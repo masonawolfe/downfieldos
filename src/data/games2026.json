@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:15:52.357Z",
+  "generated_at": "2026-12-20T10:03:41.349Z",
   "source_season": 2026,
   "sources": [
     "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
@@ -4006,16 +4006,16 @@
       "gametime": "17:00",
       "home": "PHI",
       "away": "SEA",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
+      "home_score": 17,
+      "away_score": 25,
+      "total": 42,
       "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
+      "winner": "SEA",
+      "margin": 8,
+      "played": true,
       "home_stats": null,
       "away_stats": null,
-      "narrative": "SEA at PHI. Kickoff Saturday 17:00 ET."
+      "narrative": "SEA 25, PHI 17. one-score win."
     },
     {
       "gameId": "2026_15_CHI_BUF",
@@ -4025,16 +4025,16 @@
       "gametime": "20:20",
       "home": "BUF",
       "away": "CHI",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
+      "home_score": 34,
+      "away_score": 28,
+      "total": 62,
       "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
+      "winner": "BUF",
+      "margin": 6,
+      "played": true,
       "home_stats": null,
       "away_stats": null,
-      "narrative": "CHI at BUF. Kickoff Saturday 20:20 ET."
+      "narrative": "BUF 34, CHI 28. tight one-score win."
     },
     {
       "gameId": "2026_15_CIN_CAR",

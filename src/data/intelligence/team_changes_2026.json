@@ -2,9 +2,9 @@
   "meta": {
     "season": 2026,
     "source_season": 2026,
-    "generated_at": "2026-12-19T10:15:52.460Z",
+    "generated_at": "2026-12-20T10:03:41.504Z",
     "generated_by": "scripts/build-team-changes.js",
-    "label": "Updated December 19, 2026",
+    "label": "Updated December 20, 2026",
     "label_basis": "the build's own time (generated_at) as a calendar date in US Eastern time, the date a reader sees on the card",
     "graded_week": 14,
     "week_now": 15,
@@ -38,7 +38,7 @@
       },
       {
         "file": "src/data/intelligence/availability_2026.json",
-        "generated": "2026-12-19T09:57:56.998Z"
+        "generated": "2026-12-20T10:01:37.235Z"
       },
       {
         "file": "src/data/intelligence/weekly_transactions_2026.json",
@@ -46,7 +46,7 @@
       },
       {
         "file": "src/data/rosters2026.js",
-        "generated": "2026-12-19T10:15:48.905Z"
+        "generated": "2026-12-20T10:03:35.979Z"
       },
       {
         "file": "src/data/intelligence/weekly_actuals_2026.json",
@@ -54,7 +54,7 @@
       },
       {
         "file": "data/team_changes_starters.json",
-        "generated": "2026-12-19T09:59:47.296Z"
+        "generated": "2026-12-19T10:15:52.460Z"
       },
       {
         "file": "data/team_changes_weights.json",
@@ -158,11 +158,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -181,7 +181,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -201,7 +201,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -242,21 +242,21 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0027973",
-        "name": "Andy Dalton",
-        "position": "QB",
-        "week": 14,
+        "gsis_id": "00-0041469",
+        "name": "Avieon Terrell",
+        "position": "SCB",
+        "week": 15,
         "kind": "role",
         "detail": "new_starter",
-        "sentence": "Andy Dalton moved into the starting lineup at quarterback on the depth chart before week 14, in place of Michael Penix Jr..",
+        "sentence": "Avieon Terrell moved into the starting lineup at slot cornerback on the depth chart before week 15, in place of Sydney Brown.",
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -307,7 +307,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -327,7 +327,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -365,7 +365,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -400,11 +400,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -521,7 +521,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "roster_move",
@@ -543,6 +543,22 @@
         "kind": "out_or_back",
         "detail": "out",
         "sentence": "Safety Cam Lewis is listed out on the week 15 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0038568",
+        "name": "Clark Phillips III",
+        "position": "CB",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-18T11:05:09.282Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Cornerback Clark Phillips III is listed out on the week 15 injury report.",
         "matters": true
       },
       {
@@ -576,26 +592,6 @@
         "detail": "questionable",
         "sentence": "Defensive end Austin Booker is listed questionable on the week 15 injury report.",
         "matters": true
-      },
-      {
-        "gsis_id": "00-0037129",
-        "name": "Josh Blackwell",
-        "position": "DB",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/weekly_transactions_2026.json",
-            "generated": "2026-12-17T11:56:51.145Z"
-          },
-          {
-            "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "reserve",
-        "sentence": "Defensive back Josh Blackwell moved to injured reserve before week 14.",
-        "matters": true
       }
     ],
     "CIN": [
@@ -611,7 +607,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -712,11 +708,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -733,7 +729,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -753,7 +749,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -773,7 +769,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -811,7 +807,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -896,11 +892,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -916,11 +912,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -936,11 +932,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -1057,7 +1053,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -1124,11 +1120,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -1163,7 +1159,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -1233,7 +1229,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -1269,7 +1265,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -1304,11 +1300,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -1359,7 +1355,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -1394,11 +1390,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -1416,11 +1412,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -1492,6 +1488,22 @@
         "matters": true
       },
       {
+        "gsis_id": "00-0034790",
+        "name": "Derwin James",
+        "position": "S",
+        "week": 15,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-18T11:05:09.282Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Safety Derwin James is listed questionable on the week 15 injury report.",
+        "matters": true
+      },
+      {
         "gsis_id": "00-0041058",
         "name": "Travis Burke",
         "position": "T",
@@ -1534,31 +1546,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
-          }
-        ],
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0040184",
-        "name": "KeAndre Lambert-Smith",
-        "position": "WR",
-        "week": 14,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "KeAndre Lambert-Smith moved into the starting lineup at wide receiver on the depth chart before week 14, in place of Tre Harris.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -1609,7 +1601,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -1634,21 +1626,21 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0030097",
-        "name": "David Quessenberry",
-        "position": "RT",
+        "gsis_id": "00-0037984",
+        "name": "Damarion Williams",
+        "position": "CB",
         "week": 15,
         "kind": "role",
         "detail": "new_starter",
-        "sentence": "David Quessenberry moved into the starting lineup at right tackle on the depth chart before week 15, in place of Warren McClendon Jr..",
+        "sentence": "Damarion Williams moved into the starting lineup at cornerback on the depth chart before week 15, in place of Trent McDuffie.",
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -1667,7 +1659,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -1687,7 +1679,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -1839,7 +1831,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -1874,11 +1866,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -1895,7 +1887,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -1948,11 +1940,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -2035,7 +2027,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -2105,7 +2097,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -2140,11 +2132,31 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
+          }
+        ],
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0039019",
+        "name": "John Michael Schmitz Jr.",
+        "position": "C",
+        "week": 15,
+        "kind": "role",
+        "detail": "new_starter",
+        "sentence": "John Michael Schmitz Jr. moved into the starting lineup at center on the depth chart before week 15, in place of Bryan Hudson.",
+        "sources": [
+          {
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-20T10:03:35.979Z"
+          },
+          {
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -2164,22 +2176,6 @@
         "detail": "role_up",
         "sentence": "Tight end Isaiah Likely drew 12 targets in week 14, up from an average of 5.3 over the previous 3 games.",
         "matters": true
-      },
-      {
-        "gsis_id": "00-0040243",
-        "name": "Korie Black",
-        "position": "CB",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-18T11:05:09.282Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Cornerback Korie Black was listed questionable on the week 14 injury report.",
-        "matters": false
       }
     ],
     "NYJ": [
@@ -2259,7 +2255,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -2297,7 +2293,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -2383,7 +2379,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -2654,6 +2650,26 @@
         "matters": true
       },
       {
+        "gsis_id": "00-0031957",
+        "name": "Rakeem Nunez-Roches",
+        "position": "EDGE",
+        "week": 15,
+        "kind": "role",
+        "detail": "new_starter",
+        "sentence": "Rakeem Nunez-Roches moved into the starting lineup at edge rusher on the depth chart before week 15, in place of A'Shawn Robinson.",
+        "sources": [
+          {
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-20T10:03:35.979Z"
+          },
+          {
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-19T10:15:52.460Z"
+          }
+        ],
+        "matters": true
+      },
+      {
         "gsis_id": "00-0039855",
         "name": "Jalen McMillan",
         "position": "WR",
@@ -2664,31 +2680,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
-          }
-        ],
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0040429",
-        "name": "Josh Williams",
-        "position": "RB",
-        "week": 14,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Josh Williams moved into the starting lineup at running back on the depth chart before week 14, in place of Sean Tucker.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -2770,11 +2766,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-19T10:15:48.905Z"
+            "generated": "2026-12-20T10:03:35.979Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-19T09:59:47.296Z"
+            "generated": "2026-12-19T10:15:52.460Z"
           }
         ],
         "matters": true
@@ -2809,7 +2805,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
@@ -2829,7 +2825,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-19T09:57:56.998Z"
+            "generated": "2026-12-20T10:01:37.235Z"
           }
         ],
         "kind": "out_or_back",
