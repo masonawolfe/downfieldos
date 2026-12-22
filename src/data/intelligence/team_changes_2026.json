@@ -2,9 +2,9 @@
   "meta": {
     "season": 2026,
     "source_season": 2026,
-    "generated_at": "2026-12-21T13:04:58.519Z",
+    "generated_at": "2026-12-22T11:24:47.949Z",
     "generated_by": "scripts/build-team-changes.js",
-    "label": "Updated December 21, 2026",
+    "label": "Updated December 22, 2026",
     "label_basis": "the build's own time (generated_at) as a calendar date in US Eastern time, the date a reader sees on the card",
     "graded_week": 14,
     "week_now": 15,
@@ -38,7 +38,7 @@
       },
       {
         "file": "src/data/intelligence/availability_2026.json",
-        "generated": "2026-12-21T11:41:59.532Z"
+        "generated": "2026-12-22T11:22:32.961Z"
       },
       {
         "file": "src/data/intelligence/weekly_transactions_2026.json",
@@ -46,7 +46,7 @@
       },
       {
         "file": "src/data/rosters2026.js",
-        "generated": "2026-12-21T13:04:54.309Z"
+        "generated": "2026-12-22T11:24:43.428Z"
       },
       {
         "file": "src/data/intelligence/weekly_actuals_2026.json",
@@ -54,7 +54,7 @@
       },
       {
         "file": "data/team_changes_starters.json",
-        "generated": "2026-12-21T12:14:47.372Z"
+        "generated": "2026-12-21T13:04:58.519Z"
       },
       {
         "file": "data/team_changes_weights.json",
@@ -116,6 +116,22 @@
         "matters": true
       },
       {
+        "gsis_id": "00-0038571",
+        "name": "Jon Gaines II",
+        "position": "G",
+        "week": 13,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-18T11:05:09.282Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Guard Jon Gaines II was listed questionable on the week 13 injury report.",
+        "matters": true
+      },
+      {
         "gsis_id": "00-0039807",
         "name": "Max Melton",
         "position": "CB",
@@ -146,26 +162,6 @@
         "detail": "questionable",
         "sentence": "Linebacker Zaven Collins was listed questionable on the week 13 injury report.",
         "matters": true
-      },
-      {
-        "gsis_id": "00-0041370",
-        "name": "Wydett Williams Jr.",
-        "position": "FS",
-        "week": 14,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Wydett Williams Jr. moved into the starting lineup at free safety on the depth chart before week 14, in place of Kitan Crawford.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
-          }
-        ],
-        "matters": true
       }
     ],
     "ATL": [
@@ -181,7 +177,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -201,7 +197,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -252,11 +248,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -307,7 +303,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -327,7 +323,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -365,7 +361,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -400,11 +396,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -420,11 +416,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -541,7 +537,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "roster_move",
@@ -627,7 +623,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -728,11 +724,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -749,7 +745,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -769,7 +765,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -789,7 +785,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -827,7 +823,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -912,11 +908,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -932,11 +928,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -952,11 +948,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -1073,7 +1069,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -1140,11 +1136,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -1179,7 +1175,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -1249,7 +1245,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -1285,7 +1281,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -1320,11 +1316,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -1375,7 +1371,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -1410,11 +1406,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -1432,11 +1428,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -1566,11 +1562,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -1621,7 +1617,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -1656,11 +1652,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -1679,7 +1675,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -1699,7 +1695,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -1734,11 +1730,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -1836,11 +1832,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -1859,7 +1855,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -1894,11 +1890,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -1915,7 +1911,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -1968,11 +1964,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -2055,7 +2051,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -2125,7 +2121,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -2160,11 +2156,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -2180,11 +2176,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -2283,7 +2279,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -2321,7 +2317,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -2396,6 +2392,26 @@
         "matters": true
       },
       {
+        "gsis_id": "00-0040203",
+        "name": "Will Howard",
+        "position": "QB",
+        "week": 15,
+        "kind": "role",
+        "detail": "new_starter",
+        "sentence": "Will Howard moved into the starting lineup at quarterback on the depth chart before week 15, in place of Mason Rudolph.",
+        "sources": [
+          {
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-22T11:24:43.428Z"
+          },
+          {
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-21T13:04:58.519Z"
+          }
+        ],
+        "matters": true
+      },
+      {
         "gsis_id": "00-0035594",
         "name": "Travis Homer",
         "position": "RB",
@@ -2407,7 +2423,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -2445,22 +2461,6 @@
         "kind": "out_or_back",
         "detail": "out",
         "sentence": "Cornerback Donte Kent was listed out on the week 14 injury report.",
-        "matters": false
-      },
-      {
-        "gsis_id": "00-0040160",
-        "name": "Jack Sawyer",
-        "position": "LB",
-        "week": 14,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-18T11:05:09.282Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Linebacker Jack Sawyer was listed out on the week 14 injury report.",
         "matters": false
       }
     ],
@@ -2688,11 +2688,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -2708,11 +2708,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -2794,11 +2794,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-21T13:04:54.309Z"
+            "generated": "2026-12-22T11:24:43.428Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-21T12:14:47.372Z"
+            "generated": "2026-12-21T13:04:58.519Z"
           }
         ],
         "matters": true
@@ -2833,7 +2833,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",
@@ -2853,7 +2853,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-21T11:41:59.532Z"
+            "generated": "2026-12-22T11:22:32.961Z"
           }
         ],
         "kind": "out_or_back",

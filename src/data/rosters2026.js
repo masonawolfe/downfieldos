@@ -4,8 +4,8 @@
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
 // Generated: 2026-12-19T10:55:43.705Z
-// Reconciled: 2026-12-21T13:04:54.309Z against availability_2026.json
-//             (generated 2026-12-21T11:41:59.532Z) — 0 swap(s),
+// Reconciled: 2026-12-22T11:24:43.428Z against availability_2026.json
+//             (generated 2026-12-22T11:22:32.961Z) — 2 swap(s),
 //             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
@@ -659,8 +659,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "C",
-        "gsis_id": "00-0035258",
-        "name": "Hjalte Froholdt",
+        "gsis_id": "00-0038571",
+        "name": "Jon Gaines II",
         "grade": "Above Avg",
         "rating": 87,
         "rating_source": "snap_share_v1",
@@ -713,7 +713,8 @@ export const ROSTERS_2026 = {
             "posAbb": "C",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Hjalte Froholdt (Out)"
       },
       {
         "pos": "RG",
@@ -41983,8 +41984,8 @@ export const ROSTERS_2026 = {
     "offense": [
       {
         "pos": "QB",
-        "gsis_id": "00-0034771",
-        "name": "Mason Rudolph",
+        "gsis_id": "00-0040203",
+        "name": "Will Howard",
         "grade": "Average",
         "rating": 74,
         "rating_source": "snap_share_v1",
@@ -42013,7 +42014,8 @@ export const ROSTERS_2026 = {
             "posAbb": "QB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Mason Rudolph (Out)"
       },
       {
         "pos": "RB1",
@@ -51588,10 +51590,10 @@ export const ROSTERS_2026 = {
 
 export const ROSTERS_META = {
   "generated": "2026-12-19T10:55:43.705Z",
-  "availability_stamp": "2026-12-21T11:41:59.532Z",
+  "availability_stamp": "2026-12-22T11:22:32.961Z",
   "reconciled_by": "reconcile-rosters-availability.mjs",
-  "reconciled_at": "2026-12-21T13:04:54.309Z",
-  "swaps_this_run": 0,
+  "reconciled_at": "2026-12-22T11:24:43.428Z",
+  "swaps_this_run": 2,
   "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",

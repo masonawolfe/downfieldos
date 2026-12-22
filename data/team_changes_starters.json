@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-21T13:04:58.519Z",
+  "generated_at": "2026-12-22T11:24:47.949Z",
   "generated_by": "scripts/build-team-changes.js",
   "week_now": 15,
   "note": "Starters the last build saw, per team. Read and rewritten by scripts/build-team-changes.js; never edited by hand.",
@@ -69,11 +69,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0035258": {
+      "00-0038571": {
         "pos": "C",
-        "name": "Hjalte Froholdt",
-        "since_week": null,
-        "replaced": null,
+        "name": "Jon Gaines II",
+        "since_week": 15,
+        "replaced": "Hjalte Froholdt",
         "left_week": null
       },
       "00-0039808": {
@@ -152,6 +152,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0035258": {
+        "pos": "C",
+        "name": "Hjalte Froholdt",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 15
       },
       "00-0039577": {
         "pos": "QB",
@@ -5112,11 +5119,11 @@
       }
     },
     "PIT": {
-      "00-0034771": {
+      "00-0040203": {
         "pos": "QB",
-        "name": "Mason Rudolph",
-        "since_week": 12,
-        "replaced": "Aaron Rodgers",
+        "name": "Will Howard",
+        "since_week": 15,
+        "replaced": "Mason Rudolph",
         "left_week": null
       },
       "00-0037228": {
@@ -5251,6 +5258,13 @@
         "since_week": 13,
         "replaced": "DeShon Elliott",
         "left_week": null
+      },
+      "00-0034771": {
+        "pos": "QB",
+        "name": "Mason Rudolph",
+        "since_week": 12,
+        "replaced": "Aaron Rodgers",
+        "left_week": 15
       },
       "00-0038409": {
         "pos": "RB",
