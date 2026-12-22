@@ -2,79 +2,79 @@
   "ARI": {
     "team": "ARI",
     "offense": {
-      "pass_rate": 0.6,
-      "run_rate": 0.4,
-      "total_plays": 818,
-      "pass_rate_down_1": 0.517,
-      "pass_rate_down_2": 0.584,
-      "pass_rate_down_3": 0.778,
-      "pass_rate_down_4": 0.632,
-      "no_huddle_rate": 0.086,
+      "pass_rate": 0.603,
+      "run_rate": 0.397,
+      "total_plays": 884,
+      "pass_rate_down_1": 0.52,
+      "pass_rate_down_2": 0.593,
+      "pass_rate_down_3": 0.773,
+      "pass_rate_down_4": 0.609,
+      "no_huddle_rate": 0.095,
       "run_direction": {
-        "middle": 0.377,
-        "left": 0.371,
+        "middle": 0.39,
+        "left": 0.358,
         "right": 0.252
       }
     },
     "defense": {
-      "total_plays_faced": 785,
-      "opp_pass_rate": 0.518,
-      "opp_pass_rate_down_1": 0.438,
-      "opp_pass_rate_down_2": 0.527,
-      "opp_pass_rate_down_3": 0.675,
-      "opp_pass_rate_down_4": 0.562
+      "total_plays_faced": 852,
+      "opp_pass_rate": 0.509,
+      "opp_pass_rate_down_1": 0.43,
+      "opp_pass_rate_down_2": 0.516,
+      "opp_pass_rate_down_3": 0.673,
+      "opp_pass_rate_down_4": 0.556
     }
   },
   "ATL": {
     "team": "ATL",
     "offense": {
-      "pass_rate": 0.559,
-      "run_rate": 0.441,
-      "total_plays": 765,
-      "pass_rate_down_1": 0.467,
-      "pass_rate_down_2": 0.543,
-      "pass_rate_down_3": 0.763,
-      "pass_rate_down_4": 0.652,
-      "no_huddle_rate": 0.071,
+      "pass_rate": 0.557,
+      "run_rate": 0.443,
+      "total_plays": 840,
+      "pass_rate_down_1": 0.466,
+      "pass_rate_down_2": 0.53,
+      "pass_rate_down_3": 0.759,
+      "pass_rate_down_4": 0.69,
+      "no_huddle_rate": 0.075,
       "run_direction": {
-        "left": 0.512,
-        "right": 0.26,
-        "middle": 0.228
+        "left": 0.511,
+        "right": 0.264,
+        "middle": 0.226
       }
     },
     "defense": {
-      "total_plays_faced": 822,
-      "opp_pass_rate": 0.569,
-      "opp_pass_rate_down_1": 0.49,
-      "opp_pass_rate_down_2": 0.568,
-      "opp_pass_rate_down_3": 0.725,
-      "opp_pass_rate_down_4": 0.737
+      "total_plays_faced": 871,
+      "opp_pass_rate": 0.567,
+      "opp_pass_rate_down_1": 0.483,
+      "opp_pass_rate_down_2": 0.562,
+      "opp_pass_rate_down_3": 0.736,
+      "opp_pass_rate_down_4": 0.75
     }
   },
   "BAL": {
     "team": "BAL",
     "offense": {
-      "pass_rate": 0.542,
-      "run_rate": 0.458,
-      "total_plays": 766,
-      "pass_rate_down_1": 0.413,
-      "pass_rate_down_2": 0.581,
-      "pass_rate_down_3": 0.781,
-      "pass_rate_down_4": 0.357,
-      "no_huddle_rate": 0.033,
+      "pass_rate": 0.55,
+      "run_rate": 0.45,
+      "total_plays": 827,
+      "pass_rate_down_1": 0.414,
+      "pass_rate_down_2": 0.599,
+      "pass_rate_down_3": 0.787,
+      "pass_rate_down_4": 0.4,
+      "no_huddle_rate": 0.035,
       "run_direction": {
-        "right": 0.442,
-        "left": 0.413,
+        "right": 0.437,
+        "left": 0.418,
         "middle": 0.145
       }
     },
     "defense": {
-      "total_plays_faced": 822,
-      "opp_pass_rate": 0.561,
-      "opp_pass_rate_down_1": 0.469,
-      "opp_pass_rate_down_2": 0.552,
-      "opp_pass_rate_down_3": 0.756,
-      "opp_pass_rate_down_4": 0.571
+      "total_plays_faced": 899,
+      "opp_pass_rate": 0.562,
+      "opp_pass_rate_down_1": 0.472,
+      "opp_pass_rate_down_2": 0.548,
+      "opp_pass_rate_down_3": 0.763,
+      "opp_pass_rate_down_4": 0.52
     }
   },
   "BUF": {
@@ -82,179 +82,179 @@
     "offense": {
       "pass_rate": 0.51,
       "run_rate": 0.49,
-      "total_plays": 815,
-      "pass_rate_down_1": 0.37,
-      "pass_rate_down_2": 0.59,
-      "pass_rate_down_3": 0.712,
-      "pass_rate_down_4": 0.412,
+      "total_plays": 876,
+      "pass_rate_down_1": 0.375,
+      "pass_rate_down_2": 0.58,
+      "pass_rate_down_3": 0.715,
+      "pass_rate_down_4": 0.444,
       "no_huddle_rate": 0.05,
       "run_direction": {
-        "right": 0.356,
-        "left": 0.346,
-        "middle": 0.298
+        "right": 0.365,
+        "left": 0.339,
+        "middle": 0.296
       }
     },
     "defense": {
-      "total_plays_faced": 794,
-      "opp_pass_rate": 0.622,
-      "opp_pass_rate_down_1": 0.527,
-      "opp_pass_rate_down_2": 0.636,
-      "opp_pass_rate_down_3": 0.795,
-      "opp_pass_rate_down_4": 0.667
+      "total_plays_faced": 858,
+      "opp_pass_rate": 0.624,
+      "opp_pass_rate_down_1": 0.539,
+      "opp_pass_rate_down_2": 0.629,
+      "opp_pass_rate_down_3": 0.791,
+      "opp_pass_rate_down_4": 0.682
     }
   },
   "CAR": {
     "team": "CAR",
     "offense": {
-      "pass_rate": 0.608,
-      "run_rate": 0.392,
-      "total_plays": 841,
-      "pass_rate_down_1": 0.53,
-      "pass_rate_down_2": 0.64,
-      "pass_rate_down_3": 0.723,
-      "pass_rate_down_4": 0.64,
+      "pass_rate": 0.601,
+      "run_rate": 0.399,
+      "total_plays": 905,
+      "pass_rate_down_1": 0.52,
+      "pass_rate_down_2": 0.636,
+      "pass_rate_down_3": 0.717,
+      "pass_rate_down_4": 0.63,
       "no_huddle_rate": 0.088,
       "run_direction": {
-        "left": 0.399,
-        "right": 0.338,
-        "middle": 0.262
+        "left": 0.398,
+        "right": 0.345,
+        "middle": 0.256
       }
     },
     "defense": {
-      "total_plays_faced": 838,
-      "opp_pass_rate": 0.6,
-      "opp_pass_rate_down_1": 0.504,
-      "opp_pass_rate_down_2": 0.619,
-      "opp_pass_rate_down_3": 0.771,
-      "opp_pass_rate_down_4": 0.619
+      "total_plays_faced": 899,
+      "opp_pass_rate": 0.605,
+      "opp_pass_rate_down_1": 0.506,
+      "opp_pass_rate_down_2": 0.624,
+      "opp_pass_rate_down_3": 0.777,
+      "opp_pass_rate_down_4": 0.652
     }
   },
   "CHI": {
     "team": "CHI",
     "offense": {
-      "pass_rate": 0.536,
-      "run_rate": 0.464,
-      "total_plays": 867,
-      "pass_rate_down_1": 0.451,
-      "pass_rate_down_2": 0.539,
-      "pass_rate_down_3": 0.706,
-      "pass_rate_down_4": 0.565,
-      "no_huddle_rate": 0.054,
+      "pass_rate": 0.544,
+      "run_rate": 0.456,
+      "total_plays": 931,
+      "pass_rate_down_1": 0.469,
+      "pass_rate_down_2": 0.538,
+      "pass_rate_down_3": 0.707,
+      "pass_rate_down_4": 0.583,
+      "no_huddle_rate": 0.055,
       "run_direction": {
-        "right": 0.531,
-        "left": 0.356,
-        "middle": 0.113
+        "right": 0.526,
+        "left": 0.348,
+        "middle": 0.126
       }
     },
     "defense": {
-      "total_plays_faced": 749,
-      "opp_pass_rate": 0.611,
-      "opp_pass_rate_down_1": 0.531,
-      "opp_pass_rate_down_2": 0.579,
-      "opp_pass_rate_down_3": 0.809,
-      "opp_pass_rate_down_4": 0.731
+      "total_plays_faced": 810,
+      "opp_pass_rate": 0.604,
+      "opp_pass_rate_down_1": 0.524,
+      "opp_pass_rate_down_2": 0.569,
+      "opp_pass_rate_down_3": 0.805,
+      "opp_pass_rate_down_4": 0.741
     }
   },
   "CIN": {
     "team": "CIN",
     "offense": {
-      "pass_rate": 0.64,
-      "run_rate": 0.36,
-      "total_plays": 788,
-      "pass_rate_down_1": 0.596,
-      "pass_rate_down_2": 0.625,
-      "pass_rate_down_3": 0.755,
-      "pass_rate_down_4": 0.818,
-      "no_huddle_rate": 0.036,
+      "pass_rate": 0.642,
+      "run_rate": 0.358,
+      "total_plays": 849,
+      "pass_rate_down_1": 0.591,
+      "pass_rate_down_2": 0.63,
+      "pass_rate_down_3": 0.764,
+      "pass_rate_down_4": 0.846,
+      "no_huddle_rate": 0.039,
       "run_direction": {
-        "left": 0.373,
-        "middle": 0.317,
-        "right": 0.31
+        "left": 0.38,
+        "middle": 0.314,
+        "right": 0.307
       }
     },
     "defense": {
-      "total_plays_faced": 793,
-      "opp_pass_rate": 0.59,
-      "opp_pass_rate_down_1": 0.503,
-      "opp_pass_rate_down_2": 0.588,
-      "opp_pass_rate_down_3": 0.761,
-      "opp_pass_rate_down_4": 0.688
+      "total_plays_faced": 857,
+      "opp_pass_rate": 0.585,
+      "opp_pass_rate_down_1": 0.495,
+      "opp_pass_rate_down_2": 0.589,
+      "opp_pass_rate_down_3": 0.751,
+      "opp_pass_rate_down_4": 0.667
     }
   },
   "CLE": {
     "team": "CLE",
     "offense": {
-      "pass_rate": 0.579,
-      "run_rate": 0.421,
-      "total_plays": 799,
-      "pass_rate_down_1": 0.522,
-      "pass_rate_down_2": 0.573,
-      "pass_rate_down_3": 0.703,
-      "pass_rate_down_4": 0.533,
-      "no_huddle_rate": 0.035,
+      "pass_rate": 0.574,
+      "run_rate": 0.426,
+      "total_plays": 854,
+      "pass_rate_down_1": 0.52,
+      "pass_rate_down_2": 0.559,
+      "pass_rate_down_3": 0.709,
+      "pass_rate_down_4": 0.5,
+      "no_huddle_rate": 0.037,
       "run_direction": {
         "left": 0.408,
-        "right": 0.345,
-        "middle": 0.246
+        "right": 0.339,
+        "middle": 0.253
       }
     },
     "defense": {
-      "total_plays_faced": 799,
-      "opp_pass_rate": 0.596,
-      "opp_pass_rate_down_1": 0.499,
-      "opp_pass_rate_down_2": 0.624,
-      "opp_pass_rate_down_3": 0.73,
-      "opp_pass_rate_down_4": 0.917
+      "total_plays_faced": 852,
+      "opp_pass_rate": 0.581,
+      "opp_pass_rate_down_1": 0.484,
+      "opp_pass_rate_down_2": 0.604,
+      "opp_pass_rate_down_3": 0.722,
+      "opp_pass_rate_down_4": 0.857
     }
   },
   "DAL": {
     "team": "DAL",
     "offense": {
-      "pass_rate": 0.589,
-      "run_rate": 0.411,
-      "total_plays": 849,
-      "pass_rate_down_1": 0.481,
-      "pass_rate_down_2": 0.615,
-      "pass_rate_down_3": 0.771,
-      "pass_rate_down_4": 0.667,
+      "pass_rate": 0.586,
+      "run_rate": 0.414,
+      "total_plays": 901,
+      "pass_rate_down_1": 0.483,
+      "pass_rate_down_2": 0.611,
+      "pass_rate_down_3": 0.758,
+      "pass_rate_down_4": 0.636,
       "no_huddle_rate": 0.079,
       "run_direction": {
-        "middle": 0.396,
-        "left": 0.355,
-        "right": 0.249
+        "middle": 0.408,
+        "left": 0.357,
+        "right": 0.235
       }
     },
     "defense": {
-      "total_plays_faced": 803,
-      "opp_pass_rate": 0.534,
-      "opp_pass_rate_down_1": 0.404,
-      "opp_pass_rate_down_2": 0.579,
-      "opp_pass_rate_down_3": 0.755,
-      "opp_pass_rate_down_4": 0.462
+      "total_plays_faced": 866,
+      "opp_pass_rate": 0.528,
+      "opp_pass_rate_down_1": 0.401,
+      "opp_pass_rate_down_2": 0.578,
+      "opp_pass_rate_down_3": 0.742,
+      "opp_pass_rate_down_4": 0.429
     }
   },
   "DEN": {
     "team": "DEN",
     "offense": {
-      "pass_rate": 0.579,
-      "run_rate": 0.421,
-      "total_plays": 781,
-      "pass_rate_down_1": 0.467,
-      "pass_rate_down_2": 0.611,
-      "pass_rate_down_3": 0.765,
-      "pass_rate_down_4": 0.455,
-      "no_huddle_rate": 0.061,
+      "pass_rate": 0.587,
+      "run_rate": 0.413,
+      "total_plays": 842,
+      "pass_rate_down_1": 0.475,
+      "pass_rate_down_2": 0.624,
+      "pass_rate_down_3": 0.764,
+      "pass_rate_down_4": 0.538,
+      "no_huddle_rate": 0.063,
       "run_direction": {
-        "right": 0.382,
-        "left": 0.32,
-        "middle": 0.298
+        "right": 0.363,
+        "left": 0.323,
+        "middle": 0.314
       }
     },
     "defense": {
-      "total_plays_faced": 837,
-      "opp_pass_rate": 0.587,
-      "opp_pass_rate_down_1": 0.517,
-      "opp_pass_rate_down_2": 0.584,
+      "total_plays_faced": 897,
+      "opp_pass_rate": 0.58,
+      "opp_pass_rate_down_1": 0.507,
+      "opp_pass_rate_down_2": 0.575,
       "opp_pass_rate_down_3": 0.726,
       "opp_pass_rate_down_4": 0.524
     }
@@ -262,103 +262,103 @@
   "DET": {
     "team": "DET",
     "offense": {
-      "pass_rate": 0.552,
-      "run_rate": 0.448,
-      "total_plays": 830,
-      "pass_rate_down_1": 0.495,
-      "pass_rate_down_2": 0.502,
-      "pass_rate_down_3": 0.765,
+      "pass_rate": 0.548,
+      "run_rate": 0.452,
+      "total_plays": 885,
+      "pass_rate_down_1": 0.484,
+      "pass_rate_down_2": 0.505,
+      "pass_rate_down_3": 0.76,
       "pass_rate_down_4": 0.714,
       "no_huddle_rate": 0.035,
       "run_direction": {
-        "left": 0.345,
-        "right": 0.329,
-        "middle": 0.326
+        "left": 0.343,
+        "right": 0.336,
+        "middle": 0.321
       }
     },
     "defense": {
-      "total_plays_faced": 840,
-      "opp_pass_rate": 0.648,
-      "opp_pass_rate_down_1": 0.562,
-      "opp_pass_rate_down_2": 0.64,
-      "opp_pass_rate_down_3": 0.795,
-      "opp_pass_rate_down_4": 0.917
+      "total_plays_faced": 908,
+      "opp_pass_rate": 0.654,
+      "opp_pass_rate_down_1": 0.565,
+      "opp_pass_rate_down_2": 0.659,
+      "opp_pass_rate_down_3": 0.799,
+      "opp_pass_rate_down_4": 0.88
     }
   },
   "GB": {
     "team": "GB",
     "offense": {
-      "pass_rate": 0.64,
-      "run_rate": 0.36,
-      "total_plays": 772,
-      "pass_rate_down_1": 0.511,
-      "pass_rate_down_2": 0.664,
-      "pass_rate_down_3": 0.848,
-      "pass_rate_down_4": 0.85,
-      "no_huddle_rate": 0.101,
+      "pass_rate": 0.628,
+      "run_rate": 0.372,
+      "total_plays": 841,
+      "pass_rate_down_1": 0.501,
+      "pass_rate_down_2": 0.656,
+      "pass_rate_down_3": 0.831,
+      "pass_rate_down_4": 0.773,
+      "no_huddle_rate": 0.099,
       "run_direction": {
-        "left": 0.411,
-        "right": 0.324,
-        "middle": 0.265
+        "left": 0.406,
+        "right": 0.326,
+        "middle": 0.268
       }
     },
     "defense": {
-      "total_plays_faced": 858,
-      "opp_pass_rate": 0.552,
-      "opp_pass_rate_down_1": 0.461,
-      "opp_pass_rate_down_2": 0.554,
-      "opp_pass_rate_down_3": 0.724,
-      "opp_pass_rate_down_4": 0.619
+      "total_plays_faced": 898,
+      "opp_pass_rate": 0.549,
+      "opp_pass_rate_down_1": 0.455,
+      "opp_pass_rate_down_2": 0.556,
+      "opp_pass_rate_down_3": 0.714,
+      "opp_pass_rate_down_4": 0.636
     }
   },
   "HOU": {
     "team": "HOU",
     "offense": {
-      "pass_rate": 0.611,
-      "run_rate": 0.389,
-      "total_plays": 828,
-      "pass_rate_down_1": 0.489,
-      "pass_rate_down_2": 0.648,
-      "pass_rate_down_3": 0.801,
-      "pass_rate_down_4": 0.538,
-      "no_huddle_rate": 0.036,
+      "pass_rate": 0.623,
+      "run_rate": 0.377,
+      "total_plays": 886,
+      "pass_rate_down_1": 0.509,
+      "pass_rate_down_2": 0.657,
+      "pass_rate_down_3": 0.799,
+      "pass_rate_down_4": 0.562,
+      "no_huddle_rate": 0.044,
       "run_direction": {
         "right": 0.416,
-        "left": 0.335,
-        "middle": 0.248
+        "left": 0.344,
+        "middle": 0.24
       }
     },
     "defense": {
-      "total_plays_faced": 795,
-      "opp_pass_rate": 0.575,
-      "opp_pass_rate_down_1": 0.46,
-      "opp_pass_rate_down_2": 0.591,
-      "opp_pass_rate_down_3": 0.771,
+      "total_plays_faced": 862,
+      "opp_pass_rate": 0.558,
+      "opp_pass_rate_down_1": 0.445,
+      "opp_pass_rate_down_2": 0.573,
+      "opp_pass_rate_down_3": 0.745,
       "opp_pass_rate_down_4": 0.611
     }
   },
   "IND": {
     "team": "IND",
     "offense": {
-      "pass_rate": 0.541,
-      "run_rate": 0.459,
-      "total_plays": 813,
-      "pass_rate_down_1": 0.405,
-      "pass_rate_down_2": 0.613,
-      "pass_rate_down_3": 0.704,
-      "pass_rate_down_4": 0.542,
-      "no_huddle_rate": 0.037,
+      "pass_rate": 0.544,
+      "run_rate": 0.456,
+      "total_plays": 871,
+      "pass_rate_down_1": 0.401,
+      "pass_rate_down_2": 0.62,
+      "pass_rate_down_3": 0.707,
+      "pass_rate_down_4": 0.577,
+      "no_huddle_rate": 0.036,
       "run_direction": {
-        "right": 0.394,
-        "left": 0.361,
-        "middle": 0.245
+        "right": 0.396,
+        "left": 0.353,
+        "middle": 0.251
       }
     },
     "defense": {
-      "total_plays_faced": 747,
-      "opp_pass_rate": 0.539,
-      "opp_pass_rate_down_1": 0.42,
-      "opp_pass_rate_down_2": 0.544,
+      "total_plays_faced": 816,
+      "opp_pass_rate": 0.544,
+      "opp_pass_rate_down_1": 0.427,
+      "opp_pass_rate_down_2": 0.549,
       "opp_pass_rate_down_3": 0.785,
       "opp_pass_rate_down_4": 0.571
     }
@@ -366,182 +366,182 @@
   "JAX": {
     "team": "JAX",
     "offense": {
-      "pass_rate": 0.544,
-      "run_rate": 0.456,
-      "total_plays": 783,
-      "pass_rate_down_1": 0.457,
-      "pass_rate_down_2": 0.577,
-      "pass_rate_down_3": 0.677,
+      "pass_rate": 0.529,
+      "run_rate": 0.471,
+      "total_plays": 850,
+      "pass_rate_down_1": 0.442,
+      "pass_rate_down_2": 0.56,
+      "pass_rate_down_3": 0.659,
       "pass_rate_down_4": 0.5,
       "no_huddle_rate": 0.04,
       "run_direction": {
-        "right": 0.37,
-        "left": 0.37,
-        "middle": 0.26
+        "right": 0.385,
+        "left": 0.359,
+        "middle": 0.256
       }
     },
     "defense": {
-      "total_plays_faced": 765,
-      "opp_pass_rate": 0.605,
-      "opp_pass_rate_down_1": 0.485,
-      "opp_pass_rate_down_2": 0.671,
-      "opp_pass_rate_down_3": 0.759,
-      "opp_pass_rate_down_4": 0.52
+      "total_plays_faced": 823,
+      "opp_pass_rate": 0.618,
+      "opp_pass_rate_down_1": 0.507,
+      "opp_pass_rate_down_2": 0.679,
+      "opp_pass_rate_down_3": 0.76,
+      "opp_pass_rate_down_4": 0.536
     }
   },
   "KC": {
     "team": "KC",
     "offense": {
-      "pass_rate": 0.579,
-      "run_rate": 0.421,
-      "total_plays": 794,
-      "pass_rate_down_1": 0.499,
-      "pass_rate_down_2": 0.598,
-      "pass_rate_down_3": 0.752,
-      "pass_rate_down_4": 0.333,
-      "no_huddle_rate": 0.016,
+      "pass_rate": 0.571,
+      "run_rate": 0.429,
+      "total_plays": 857,
+      "pass_rate_down_1": 0.492,
+      "pass_rate_down_2": 0.586,
+      "pass_rate_down_3": 0.738,
+      "pass_rate_down_4": 0.381,
+      "no_huddle_rate": 0.015,
       "run_direction": {
-        "middle": 0.388,
-        "left": 0.309,
-        "right": 0.303
+        "middle": 0.393,
+        "left": 0.305,
+        "right": 0.302
       }
     },
     "defense": {
-      "total_plays_faced": 803,
-      "opp_pass_rate": 0.56,
-      "opp_pass_rate_down_1": 0.439,
-      "opp_pass_rate_down_2": 0.572,
-      "opp_pass_rate_down_3": 0.744,
-      "opp_pass_rate_down_4": 0.75
+      "total_plays_faced": 876,
+      "opp_pass_rate": 0.559,
+      "opp_pass_rate_down_1": 0.434,
+      "opp_pass_rate_down_2": 0.58,
+      "opp_pass_rate_down_3": 0.731,
+      "opp_pass_rate_down_4": 0.778
     }
   },
   "LAC": {
     "team": "LAC",
     "offense": {
-      "pass_rate": 0.531,
-      "run_rate": 0.469,
-      "total_plays": 781,
-      "pass_rate_down_1": 0.354,
-      "pass_rate_down_2": 0.572,
-      "pass_rate_down_3": 0.746,
-      "pass_rate_down_4": 0.87,
-      "no_huddle_rate": 0.058,
+      "pass_rate": 0.549,
+      "run_rate": 0.451,
+      "total_plays": 847,
+      "pass_rate_down_1": 0.381,
+      "pass_rate_down_2": 0.583,
+      "pass_rate_down_3": 0.747,
+      "pass_rate_down_4": 0.893,
+      "no_huddle_rate": 0.068,
       "run_direction": {
-        "left": 0.354,
-        "right": 0.343,
-        "middle": 0.304
+        "left": 0.347,
+        "right": 0.341,
+        "middle": 0.312
       }
     },
     "defense": {
-      "total_plays_faced": 795,
-      "opp_pass_rate": 0.533,
-      "opp_pass_rate_down_1": 0.457,
-      "opp_pass_rate_down_2": 0.523,
-      "opp_pass_rate_down_3": 0.736,
+      "total_plays_faced": 863,
+      "opp_pass_rate": 0.532,
+      "opp_pass_rate_down_1": 0.446,
+      "opp_pass_rate_down_2": 0.53,
+      "opp_pass_rate_down_3": 0.743,
       "opp_pass_rate_down_4": 0.286
     }
   },
   "LAR": {
     "team": "LAR",
     "offense": {
-      "pass_rate": 0.563,
-      "run_rate": 0.437,
-      "total_plays": 844,
-      "pass_rate_down_1": 0.472,
-      "pass_rate_down_2": 0.602,
-      "pass_rate_down_3": 0.697,
-      "pass_rate_down_4": 0.625,
-      "no_huddle_rate": 0.096,
+      "pass_rate": 0.555,
+      "run_rate": 0.445,
+      "total_plays": 907,
+      "pass_rate_down_1": 0.463,
+      "pass_rate_down_2": 0.6,
+      "pass_rate_down_3": 0.687,
+      "pass_rate_down_4": 0.588,
+      "no_huddle_rate": 0.092,
       "run_direction": {
-        "middle": 0.484,
-        "left": 0.264,
+        "middle": 0.481,
+        "left": 0.266,
         "right": 0.253
       }
     },
     "defense": {
-      "total_plays_faced": 753,
-      "opp_pass_rate": 0.58,
-      "opp_pass_rate_down_1": 0.441,
-      "opp_pass_rate_down_2": 0.599,
-      "opp_pass_rate_down_3": 0.796,
-      "opp_pass_rate_down_4": 0.812
+      "total_plays_faced": 805,
+      "opp_pass_rate": 0.578,
+      "opp_pass_rate_down_1": 0.446,
+      "opp_pass_rate_down_2": 0.596,
+      "opp_pass_rate_down_3": 0.781,
+      "opp_pass_rate_down_4": 0.765
     }
   },
   "LV": {
     "team": "LV",
     "offense": {
-      "pass_rate": 0.607,
-      "run_rate": 0.393,
-      "total_plays": 805,
-      "pass_rate_down_1": 0.561,
-      "pass_rate_down_2": 0.551,
-      "pass_rate_down_3": 0.757,
+      "pass_rate": 0.599,
+      "run_rate": 0.401,
+      "total_plays": 865,
+      "pass_rate_down_1": 0.547,
+      "pass_rate_down_2": 0.544,
+      "pass_rate_down_3": 0.755,
       "pass_rate_down_4": 0.682,
-      "no_huddle_rate": 0.082,
+      "no_huddle_rate": 0.077,
       "run_direction": {
-        "middle": 0.392,
-        "right": 0.323,
-        "left": 0.285
+        "middle": 0.387,
+        "right": 0.329,
+        "left": 0.283
       }
     },
     "defense": {
-      "total_plays_faced": 792,
-      "opp_pass_rate": 0.537,
-      "opp_pass_rate_down_1": 0.429,
-      "opp_pass_rate_down_2": 0.554,
+      "total_plays_faced": 853,
+      "opp_pass_rate": 0.547,
+      "opp_pass_rate_down_1": 0.439,
+      "opp_pass_rate_down_2": 0.571,
       "opp_pass_rate_down_3": 0.753,
-      "opp_pass_rate_down_4": 0.583
+      "opp_pass_rate_down_4": 0.643
     }
   },
   "MIA": {
     "team": "MIA",
     "offense": {
-      "pass_rate": 0.564,
-      "run_rate": 0.436,
-      "total_plays": 752,
-      "pass_rate_down_1": 0.481,
-      "pass_rate_down_2": 0.561,
-      "pass_rate_down_3": 0.697,
-      "pass_rate_down_4": 0.667,
-      "no_huddle_rate": 0.043,
+      "pass_rate": 0.559,
+      "run_rate": 0.441,
+      "total_plays": 792,
+      "pass_rate_down_1": 0.472,
+      "pass_rate_down_2": 0.562,
+      "pass_rate_down_3": 0.688,
+      "pass_rate_down_4": 0.679,
+      "no_huddle_rate": 0.044,
       "run_direction": {
-        "middle": 0.4,
-        "left": 0.335,
-        "right": 0.265
+        "middle": 0.387,
+        "left": 0.35,
+        "right": 0.263
       }
     },
     "defense": {
-      "total_plays_faced": 757,
-      "opp_pass_rate": 0.51,
-      "opp_pass_rate_down_1": 0.426,
-      "opp_pass_rate_down_2": 0.496,
-      "opp_pass_rate_down_3": 0.703,
-      "opp_pass_rate_down_4": 0.529
+      "total_plays_faced": 826,
+      "opp_pass_rate": 0.508,
+      "opp_pass_rate_down_1": 0.424,
+      "opp_pass_rate_down_2": 0.502,
+      "opp_pass_rate_down_3": 0.698,
+      "opp_pass_rate_down_4": 0.474
     }
   },
   "MIN": {
     "team": "MIN",
     "offense": {
-      "pass_rate": 0.574,
-      "run_rate": 0.426,
-      "total_plays": 765,
-      "pass_rate_down_1": 0.437,
-      "pass_rate_down_2": 0.588,
-      "pass_rate_down_3": 0.824,
-      "pass_rate_down_4": 0.438,
-      "no_huddle_rate": 0.063,
+      "pass_rate": 0.587,
+      "run_rate": 0.413,
+      "total_plays": 833,
+      "pass_rate_down_1": 0.451,
+      "pass_rate_down_2": 0.613,
+      "pass_rate_down_3": 0.825,
+      "pass_rate_down_4": 0.412,
+      "no_huddle_rate": 0.077,
       "run_direction": {
-        "right": 0.398,
-        "left": 0.345,
-        "middle": 0.258
+        "right": 0.4,
+        "left": 0.347,
+        "middle": 0.253
       }
     },
     "defense": {
-      "total_plays_faced": 761,
-      "opp_pass_rate": 0.565,
-      "opp_pass_rate_down_1": 0.466,
-      "opp_pass_rate_down_2": 0.561,
-      "opp_pass_rate_down_3": 0.762,
+      "total_plays_faced": 816,
+      "opp_pass_rate": 0.56,
+      "opp_pass_rate_down_1": 0.455,
+      "opp_pass_rate_down_2": 0.56,
+      "opp_pass_rate_down_3": 0.758,
       "opp_pass_rate_down_4": 0.579
     }
   },
@@ -550,25 +550,25 @@
     "offense": {
       "pass_rate": 0.553,
       "run_rate": 0.447,
-      "total_plays": 770,
-      "pass_rate_down_1": 0.474,
-      "pass_rate_down_2": 0.544,
-      "pass_rate_down_3": 0.723,
-      "pass_rate_down_4": 0.733,
-      "no_huddle_rate": 0.012,
+      "total_plays": 843,
+      "pass_rate_down_1": 0.467,
+      "pass_rate_down_2": 0.555,
+      "pass_rate_down_3": 0.709,
+      "pass_rate_down_4": 0.778,
+      "no_huddle_rate": 0.015,
       "run_direction": {
-        "middle": 0.375,
-        "left": 0.346,
-        "right": 0.279
+        "middle": 0.397,
+        "left": 0.34,
+        "right": 0.263
       }
     },
     "defense": {
-      "total_plays_faced": 789,
-      "opp_pass_rate": 0.573,
-      "opp_pass_rate_down_1": 0.487,
-      "opp_pass_rate_down_2": 0.585,
-      "opp_pass_rate_down_3": 0.73,
-      "opp_pass_rate_down_4": 0.647
+      "total_plays_faced": 852,
+      "opp_pass_rate": 0.565,
+      "opp_pass_rate_down_1": 0.481,
+      "opp_pass_rate_down_2": 0.575,
+      "opp_pass_rate_down_3": 0.718,
+      "opp_pass_rate_down_4": 0.65
     }
   },
   "NO": {
@@ -576,259 +576,259 @@
     "offense": {
       "pass_rate": 0.612,
       "run_rate": 0.388,
-      "total_plays": 853,
-      "pass_rate_down_1": 0.52,
-      "pass_rate_down_2": 0.61,
-      "pass_rate_down_3": 0.777,
-      "pass_rate_down_4": 0.731,
+      "total_plays": 919,
+      "pass_rate_down_1": 0.508,
+      "pass_rate_down_2": 0.618,
+      "pass_rate_down_3": 0.784,
+      "pass_rate_down_4": 0.741,
       "no_huddle_rate": 0.147,
       "run_direction": {
-        "middle": 0.352,
-        "left": 0.34,
-        "right": 0.309
+        "left": 0.358,
+        "middle": 0.335,
+        "right": 0.307
       }
     },
     "defense": {
-      "total_plays_faced": 812,
-      "opp_pass_rate": 0.525,
-      "opp_pass_rate_down_1": 0.454,
-      "opp_pass_rate_down_2": 0.526,
-      "opp_pass_rate_down_3": 0.657,
-      "opp_pass_rate_down_4": 0.583
+      "total_plays_faced": 875,
+      "opp_pass_rate": 0.527,
+      "opp_pass_rate_down_1": 0.448,
+      "opp_pass_rate_down_2": 0.527,
+      "opp_pass_rate_down_3": 0.672,
+      "opp_pass_rate_down_4": 0.643
     }
   },
   "NYG": {
     "team": "NYG",
     "offense": {
-      "pass_rate": 0.576,
-      "run_rate": 0.424,
-      "total_plays": 811,
-      "pass_rate_down_1": 0.493,
-      "pass_rate_down_2": 0.581,
-      "pass_rate_down_3": 0.751,
-      "pass_rate_down_4": 0.412,
-      "no_huddle_rate": 0.062,
+      "pass_rate": 0.562,
+      "run_rate": 0.438,
+      "total_plays": 864,
+      "pass_rate_down_1": 0.478,
+      "pass_rate_down_2": 0.564,
+      "pass_rate_down_3": 0.742,
+      "pass_rate_down_4": 0.421,
+      "no_huddle_rate": 0.058,
       "run_direction": {
-        "left": 0.405,
-        "middle": 0.309,
-        "right": 0.286
+        "left": 0.398,
+        "middle": 0.308,
+        "right": 0.294
       }
     },
     "defense": {
-      "total_plays_faced": 781,
-      "opp_pass_rate": 0.56,
-      "opp_pass_rate_down_1": 0.421,
-      "opp_pass_rate_down_2": 0.624,
-      "opp_pass_rate_down_3": 0.733,
-      "opp_pass_rate_down_4": 0.615
+      "total_plays_faced": 836,
+      "opp_pass_rate": 0.555,
+      "opp_pass_rate_down_1": 0.427,
+      "opp_pass_rate_down_2": 0.607,
+      "opp_pass_rate_down_3": 0.738,
+      "opp_pass_rate_down_4": 0.571
     }
   },
   "NYJ": {
     "team": "NYJ",
     "offense": {
-      "pass_rate": 0.558,
-      "run_rate": 0.442,
-      "total_plays": 772,
-      "pass_rate_down_1": 0.531,
-      "pass_rate_down_2": 0.472,
-      "pass_rate_down_3": 0.738,
-      "pass_rate_down_4": 0.571,
-      "no_huddle_rate": 0.061,
+      "pass_rate": 0.546,
+      "run_rate": 0.454,
+      "total_plays": 839,
+      "pass_rate_down_1": 0.515,
+      "pass_rate_down_2": 0.465,
+      "pass_rate_down_3": 0.731,
+      "pass_rate_down_4": 0.562,
+      "no_huddle_rate": 0.066,
       "run_direction": {
-        "right": 0.366,
-        "left": 0.327,
-        "middle": 0.307
+        "right": 0.353,
+        "left": 0.329,
+        "middle": 0.318
       }
     },
     "defense": {
-      "total_plays_faced": 798,
-      "opp_pass_rate": 0.536,
-      "opp_pass_rate_down_1": 0.456,
-      "opp_pass_rate_down_2": 0.554,
+      "total_plays_faced": 864,
+      "opp_pass_rate": 0.544,
+      "opp_pass_rate_down_1": 0.463,
+      "opp_pass_rate_down_2": 0.566,
       "opp_pass_rate_down_3": 0.716,
-      "opp_pass_rate_down_4": 0.286
+      "opp_pass_rate_down_4": 0.32
     }
   },
   "PHI": {
     "team": "PHI",
     "offense": {
-      "pass_rate": 0.609,
-      "run_rate": 0.391,
-      "total_plays": 744,
-      "pass_rate_down_1": 0.414,
-      "pass_rate_down_2": 0.699,
-      "pass_rate_down_3": 0.798,
-      "pass_rate_down_4": 0.818,
-      "no_huddle_rate": 0.155,
+      "pass_rate": 0.605,
+      "run_rate": 0.395,
+      "total_plays": 802,
+      "pass_rate_down_1": 0.412,
+      "pass_rate_down_2": 0.696,
+      "pass_rate_down_3": 0.787,
+      "pass_rate_down_4": 0.808,
+      "no_huddle_rate": 0.146,
       "run_direction": {
-        "left": 0.389,
-        "right": 0.344,
-        "middle": 0.267
+        "left": 0.396,
+        "right": 0.339,
+        "middle": 0.265
       }
     },
     "defense": {
-      "total_plays_faced": 871,
-      "opp_pass_rate": 0.528,
-      "opp_pass_rate_down_1": 0.401,
-      "opp_pass_rate_down_2": 0.595,
-      "opp_pass_rate_down_3": 0.688,
+      "total_plays_faced": 928,
+      "opp_pass_rate": 0.529,
+      "opp_pass_rate_down_1": 0.397,
+      "opp_pass_rate_down_2": 0.601,
+      "opp_pass_rate_down_3": 0.69,
       "opp_pass_rate_down_4": 0.391
     }
   },
   "PIT": {
     "team": "PIT",
     "offense": {
-      "pass_rate": 0.609,
-      "run_rate": 0.391,
-      "total_plays": 775,
+      "pass_rate": 0.606,
+      "run_rate": 0.394,
+      "total_plays": 852,
       "pass_rate_down_1": 0.52,
-      "pass_rate_down_2": 0.619,
-      "pass_rate_down_3": 0.767,
-      "pass_rate_down_4": 0.533,
-      "no_huddle_rate": 0.08,
+      "pass_rate_down_2": 0.609,
+      "pass_rate_down_3": 0.774,
+      "pass_rate_down_4": 0.474,
+      "no_huddle_rate": 0.073,
       "run_direction": {
-        "left": 0.423,
-        "right": 0.293,
-        "middle": 0.283
+        "left": 0.431,
+        "middle": 0.289,
+        "right": 0.28
       }
     },
     "defense": {
-      "total_plays_faced": 786,
-      "opp_pass_rate": 0.616,
-      "opp_pass_rate_down_1": 0.529,
-      "opp_pass_rate_down_2": 0.612,
-      "opp_pass_rate_down_3": 0.798,
-      "opp_pass_rate_down_4": 0.688
+      "total_plays_faced": 847,
+      "opp_pass_rate": 0.619,
+      "opp_pass_rate_down_1": 0.522,
+      "opp_pass_rate_down_2": 0.627,
+      "opp_pass_rate_down_3": 0.801,
+      "opp_pass_rate_down_4": 0.706
     }
   },
   "SEA": {
     "team": "SEA",
     "offense": {
-      "pass_rate": 0.512,
-      "run_rate": 0.488,
-      "total_plays": 779,
-      "pass_rate_down_1": 0.382,
-      "pass_rate_down_2": 0.548,
-      "pass_rate_down_3": 0.723,
+      "pass_rate": 0.514,
+      "run_rate": 0.486,
+      "total_plays": 836,
+      "pass_rate_down_1": 0.379,
+      "pass_rate_down_2": 0.558,
+      "pass_rate_down_3": 0.724,
       "pass_rate_down_4": 0.615,
-      "no_huddle_rate": 0.035,
+      "no_huddle_rate": 0.033,
       "run_direction": {
-        "right": 0.376,
-        "left": 0.321,
-        "middle": 0.303
+        "right": 0.369,
+        "left": 0.335,
+        "middle": 0.296
       }
     },
     "defense": {
-      "total_plays_faced": 763,
-      "opp_pass_rate": 0.57,
-      "opp_pass_rate_down_1": 0.455,
-      "opp_pass_rate_down_2": 0.574,
-      "opp_pass_rate_down_3": 0.747,
-      "opp_pass_rate_down_4": 0.722
+      "total_plays_faced": 821,
+      "opp_pass_rate": 0.569,
+      "opp_pass_rate_down_1": 0.45,
+      "opp_pass_rate_down_2": 0.581,
+      "opp_pass_rate_down_3": 0.739,
+      "opp_pass_rate_down_4": 0.727
     }
   },
   "SF": {
     "team": "SF",
     "offense": {
-      "pass_rate": 0.533,
-      "run_rate": 0.467,
-      "total_plays": 764,
-      "pass_rate_down_1": 0.474,
-      "pass_rate_down_2": 0.512,
-      "pass_rate_down_3": 0.724,
+      "pass_rate": 0.531,
+      "run_rate": 0.469,
+      "total_plays": 832,
+      "pass_rate_down_1": 0.462,
+      "pass_rate_down_2": 0.52,
+      "pass_rate_down_3": 0.732,
       "pass_rate_down_4": 0.273,
-      "no_huddle_rate": 0.021,
+      "no_huddle_rate": 0.023,
       "run_direction": {
-        "middle": 0.35,
-        "left": 0.342,
-        "right": 0.308
+        "left": 0.346,
+        "middle": 0.341,
+        "right": 0.313
       }
     },
     "defense": {
-      "total_plays_faced": 795,
-      "opp_pass_rate": 0.625,
-      "opp_pass_rate_down_1": 0.535,
-      "opp_pass_rate_down_2": 0.63,
-      "opp_pass_rate_down_3": 0.795,
-      "opp_pass_rate_down_4": 0.696
+      "total_plays_faced": 861,
+      "opp_pass_rate": 0.635,
+      "opp_pass_rate_down_1": 0.547,
+      "opp_pass_rate_down_2": 0.637,
+      "opp_pass_rate_down_3": 0.793,
+      "opp_pass_rate_down_4": 0.75
     }
   },
   "TB": {
     "team": "TB",
     "offense": {
-      "pass_rate": 0.528,
-      "run_rate": 0.472,
-      "total_plays": 826,
-      "pass_rate_down_1": 0.417,
+      "pass_rate": 0.53,
+      "run_rate": 0.47,
+      "total_plays": 889,
+      "pass_rate_down_1": 0.413,
       "pass_rate_down_2": 0.546,
-      "pass_rate_down_3": 0.698,
-      "pass_rate_down_4": 0.652,
-      "no_huddle_rate": 0.084,
+      "pass_rate_down_3": 0.709,
+      "pass_rate_down_4": 0.68,
+      "no_huddle_rate": 0.08,
       "run_direction": {
-        "right": 0.408,
-        "left": 0.387,
-        "middle": 0.205
+        "left": 0.404,
+        "right": 0.39,
+        "middle": 0.206
       }
     },
     "defense": {
-      "total_plays_faced": 733,
-      "opp_pass_rate": 0.604,
-      "opp_pass_rate_down_1": 0.512,
-      "opp_pass_rate_down_2": 0.634,
-      "opp_pass_rate_down_3": 0.76,
-      "opp_pass_rate_down_4": 0.5
+      "total_plays_faced": 799,
+      "opp_pass_rate": 0.605,
+      "opp_pass_rate_down_1": 0.5,
+      "opp_pass_rate_down_2": 0.642,
+      "opp_pass_rate_down_3": 0.769,
+      "opp_pass_rate_down_4": 0.529
     }
   },
   "TEN": {
     "team": "TEN",
     "offense": {
-      "pass_rate": 0.576,
-      "run_rate": 0.424,
-      "total_plays": 774,
-      "pass_rate_down_1": 0.502,
-      "pass_rate_down_2": 0.545,
-      "pass_rate_down_3": 0.773,
+      "pass_rate": 0.578,
+      "run_rate": 0.422,
+      "total_plays": 843,
+      "pass_rate_down_1": 0.501,
+      "pass_rate_down_2": 0.55,
+      "pass_rate_down_3": 0.774,
       "pass_rate_down_4": 0.583,
-      "no_huddle_rate": 0.297,
+      "no_huddle_rate": 0.306,
       "run_direction": {
-        "right": 0.349,
-        "left": 0.339,
-        "middle": 0.312
+        "left": 0.35,
+        "right": 0.331,
+        "middle": 0.319
       }
     },
     "defense": {
-      "total_plays_faced": 828,
-      "opp_pass_rate": 0.554,
-      "opp_pass_rate_down_1": 0.467,
-      "opp_pass_rate_down_2": 0.56,
-      "opp_pass_rate_down_3": 0.747,
-      "opp_pass_rate_down_4": 0.667
+      "total_plays_faced": 886,
+      "opp_pass_rate": 0.556,
+      "opp_pass_rate_down_1": 0.46,
+      "opp_pass_rate_down_2": 0.57,
+      "opp_pass_rate_down_3": 0.745,
+      "opp_pass_rate_down_4": 0.706
     }
   },
   "WAS": {
     "team": "WAS",
     "offense": {
-      "pass_rate": 0.558,
-      "run_rate": 0.442,
-      "total_plays": 783,
-      "pass_rate_down_1": 0.398,
-      "pass_rate_down_2": 0.645,
-      "pass_rate_down_3": 0.725,
-      "pass_rate_down_4": 0.786,
-      "no_huddle_rate": 0.093,
+      "pass_rate": 0.556,
+      "run_rate": 0.444,
+      "total_plays": 832,
+      "pass_rate_down_1": 0.395,
+      "pass_rate_down_2": 0.634,
+      "pass_rate_down_3": 0.736,
+      "pass_rate_down_4": 0.8,
+      "no_huddle_rate": 0.091,
       "run_direction": {
-        "right": 0.414,
-        "middle": 0.297,
-        "left": 0.289
+        "right": 0.41,
+        "middle": 0.303,
+        "left": 0.287
       }
     },
     "defense": {
-      "total_plays_faced": 843,
-      "opp_pass_rate": 0.591,
-      "opp_pass_rate_down_1": 0.469,
-      "opp_pass_rate_down_2": 0.65,
-      "opp_pass_rate_down_3": 0.741,
-      "opp_pass_rate_down_4": 0.556
+      "total_plays_faced": 918,
+      "opp_pass_rate": 0.586,
+      "opp_pass_rate_down_1": 0.468,
+      "opp_pass_rate_down_2": 0.63,
+      "opp_pass_rate_down_3": 0.739,
+      "opp_pass_rate_down_4": 0.625
     }
   }
 }

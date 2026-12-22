@@ -2,67 +2,67 @@
   "ARI": {
     "team": "ARI",
     "red_zone": {
-      "plays": 145,
-      "pass_rate": 0.593,
-      "run_rate": 0.407
+      "plays": 152,
+      "pass_rate": 0.599,
+      "run_rate": 0.401
     },
     "goal_line": {
-      "plays": 36,
-      "pass_rate": 0.694,
-      "run_rate": 0.306
+      "plays": 42,
+      "pass_rate": 0.69,
+      "run_rate": 0.31
     },
     "third_down": {
-      "plays": 180,
-      "pass_rate": 0.778,
-      "conversion_rate": 0.378
+      "plays": 194,
+      "pass_rate": 0.773,
+      "conversion_rate": 0.371
     },
     "fourth_down": {
-      "total": 105,
-      "go_for_it": 19,
-      "punt": 57,
-      "field_goal": 26,
-      "go_rate": 0.181
+      "total": 114,
+      "go_for_it": 23,
+      "punt": 61,
+      "field_goal": 27,
+      "go_rate": 0.202
     },
     "two_minute_drill": {
-      "plays": 100,
-      "pass_rate": 0.81
+      "plays": 111,
+      "pass_rate": 0.802
     }
   },
   "ATL": {
     "team": "ATL",
     "red_zone": {
-      "plays": 116,
-      "pass_rate": 0.552,
-      "run_rate": 0.448
+      "plays": 130,
+      "pass_rate": 0.538,
+      "run_rate": 0.462
     },
     "goal_line": {
-      "plays": 30,
-      "pass_rate": 0.467,
-      "run_rate": 0.533
+      "plays": 35,
+      "pass_rate": 0.486,
+      "run_rate": 0.514
     },
     "third_down": {
-      "plays": 156,
-      "pass_rate": 0.763,
-      "conversion_rate": 0.321
+      "plays": 174,
+      "pass_rate": 0.759,
+      "conversion_rate": 0.333
     },
     "fourth_down": {
-      "total": 110,
-      "go_for_it": 23,
-      "punt": 53,
+      "total": 119,
+      "go_for_it": 29,
+      "punt": 56,
       "field_goal": 22,
-      "go_rate": 0.209
+      "go_rate": 0.244
     },
     "two_minute_drill": {
-      "plays": 85,
-      "pass_rate": 0.788
+      "plays": 98,
+      "pass_rate": 0.786
     }
   },
   "BAL": {
     "team": "BAL",
     "red_zone": {
-      "plays": 124,
-      "pass_rate": 0.427,
-      "run_rate": 0.573
+      "plays": 125,
+      "pass_rate": 0.424,
+      "run_rate": 0.576
     },
     "goal_line": {
       "plays": 41,
@@ -70,115 +70,115 @@
       "run_rate": 0.707
     },
     "third_down": {
-      "plays": 151,
-      "pass_rate": 0.781,
-      "conversion_rate": 0.371
+      "plays": 164,
+      "pass_rate": 0.787,
+      "conversion_rate": 0.341
     },
     "fourth_down": {
-      "total": 95,
-      "go_for_it": 14,
-      "punt": 55,
-      "field_goal": 22,
-      "go_rate": 0.147
+      "total": 108,
+      "go_for_it": 15,
+      "punt": 65,
+      "field_goal": 24,
+      "go_rate": 0.139
     },
     "two_minute_drill": {
-      "plays": 108,
-      "pass_rate": 0.713
+      "plays": 115,
+      "pass_rate": 0.704
     }
   },
   "BUF": {
     "team": "BUF",
     "red_zone": {
-      "plays": 161,
-      "pass_rate": 0.422,
-      "run_rate": 0.578
+      "plays": 172,
+      "pass_rate": 0.424,
+      "run_rate": 0.576
     },
     "goal_line": {
-      "plays": 48,
-      "pass_rate": 0.25,
-      "run_rate": 0.75
+      "plays": 52,
+      "pass_rate": 0.269,
+      "run_rate": 0.731
     },
     "third_down": {
-      "plays": 153,
-      "pass_rate": 0.712,
-      "conversion_rate": 0.471
+      "plays": 165,
+      "pass_rate": 0.715,
+      "conversion_rate": 0.473
     },
     "fourth_down": {
-      "total": 79,
-      "go_for_it": 17,
-      "punt": 31,
-      "field_goal": 25,
-      "go_rate": 0.215
+      "total": 85,
+      "go_for_it": 18,
+      "punt": 34,
+      "field_goal": 27,
+      "go_rate": 0.212
     },
     "two_minute_drill": {
-      "plays": 88,
-      "pass_rate": 0.693
+      "plays": 92,
+      "pass_rate": 0.685
     }
   },
   "CAR": {
     "team": "CAR",
     "red_zone": {
-      "plays": 155,
-      "pass_rate": 0.535,
-      "run_rate": 0.465
+      "plays": 166,
+      "pass_rate": 0.524,
+      "run_rate": 0.476
     },
     "goal_line": {
-      "plays": 48,
-      "pass_rate": 0.458,
-      "run_rate": 0.542
+      "plays": 53,
+      "pass_rate": 0.472,
+      "run_rate": 0.528
     },
     "third_down": {
-      "plays": 166,
-      "pass_rate": 0.723,
-      "conversion_rate": 0.38
+      "plays": 180,
+      "pass_rate": 0.717,
+      "conversion_rate": 0.4
     },
     "fourth_down": {
-      "total": 101,
-      "go_for_it": 25,
-      "punt": 47,
-      "field_goal": 21,
-      "go_rate": 0.248
+      "total": 106,
+      "go_for_it": 27,
+      "punt": 49,
+      "field_goal": 22,
+      "go_rate": 0.255
     },
     "two_minute_drill": {
-      "plays": 75,
-      "pass_rate": 0.773
+      "plays": 83,
+      "pass_rate": 0.771
     }
   },
   "CHI": {
     "team": "CHI",
     "red_zone": {
-      "plays": 160,
-      "pass_rate": 0.425,
-      "run_rate": 0.575
+      "plays": 167,
+      "pass_rate": 0.431,
+      "run_rate": 0.569
     },
     "goal_line": {
-      "plays": 50,
-      "pass_rate": 0.24,
-      "run_rate": 0.76
+      "plays": 51,
+      "pass_rate": 0.235,
+      "run_rate": 0.765
     },
     "third_down": {
-      "plays": 180,
-      "pass_rate": 0.706,
-      "conversion_rate": 0.439
+      "plays": 191,
+      "pass_rate": 0.707,
+      "conversion_rate": 0.445
     },
     "fourth_down": {
-      "total": 97,
-      "go_for_it": 23,
-      "punt": 41,
-      "field_goal": 27,
-      "go_rate": 0.237
+      "total": 102,
+      "go_for_it": 24,
+      "punt": 44,
+      "field_goal": 28,
+      "go_rate": 0.235
     },
     "two_minute_drill": {
-      "plays": 92,
-      "pass_rate": 0.761
+      "plays": 100,
+      "pass_rate": 0.77
     }
   },
   "CIN": {
     "team": "CIN",
     "red_zone": {
-      "plays": 128,
-      "pass_rate": 0.57,
-      "run_rate": 0.43
+      "plays": 134,
+      "pass_rate": 0.59,
+      "run_rate": 0.41
     },
     "goal_line": {
       "plays": 41,
@@ -186,113 +186,113 @@
       "run_rate": 0.488
     },
     "third_down": {
-      "plays": 151,
-      "pass_rate": 0.755,
-      "conversion_rate": 0.483
+      "plays": 165,
+      "pass_rate": 0.764,
+      "conversion_rate": 0.479
     },
     "fourth_down": {
-      "total": 83,
-      "go_for_it": 11,
-      "punt": 41,
-      "field_goal": 22,
-      "go_rate": 0.133
+      "total": 92,
+      "go_for_it": 13,
+      "punt": 44,
+      "field_goal": 24,
+      "go_rate": 0.141
     },
     "two_minute_drill": {
-      "plays": 92,
-      "pass_rate": 0.772
+      "plays": 100,
+      "pass_rate": 0.78
     }
   },
   "CLE": {
     "team": "CLE",
     "red_zone": {
-      "plays": 95,
-      "pass_rate": 0.463,
-      "run_rate": 0.537
+      "plays": 105,
+      "pass_rate": 0.457,
+      "run_rate": 0.543
     },
     "goal_line": {
-      "plays": 25,
-      "pass_rate": 0.48,
-      "run_rate": 0.52
+      "plays": 30,
+      "pass_rate": 0.433,
+      "run_rate": 0.567
     },
     "third_down": {
-      "plays": 175,
-      "pass_rate": 0.703,
-      "conversion_rate": 0.383
+      "plays": 182,
+      "pass_rate": 0.709,
+      "conversion_rate": 0.379
     },
     "fourth_down": {
-      "total": 111,
-      "go_for_it": 15,
-      "punt": 60,
-      "field_goal": 27,
-      "go_rate": 0.135
+      "total": 116,
+      "go_for_it": 16,
+      "punt": 62,
+      "field_goal": 29,
+      "go_rate": 0.138
     },
     "two_minute_drill": {
-      "plays": 110,
-      "pass_rate": 0.773
+      "plays": 115,
+      "pass_rate": 0.765
     }
   },
   "DAL": {
     "team": "DAL",
     "red_zone": {
-      "plays": 165,
-      "pass_rate": 0.515,
-      "run_rate": 0.485
+      "plays": 178,
+      "pass_rate": 0.489,
+      "run_rate": 0.511
     },
     "goal_line": {
-      "plays": 55,
-      "pass_rate": 0.382,
-      "run_rate": 0.618
+      "plays": 59,
+      "pass_rate": 0.356,
+      "run_rate": 0.644
     },
     "third_down": {
-      "plays": 166,
-      "pass_rate": 0.771,
-      "conversion_rate": 0.476
+      "plays": 178,
+      "pass_rate": 0.758,
+      "conversion_rate": 0.483
     },
     "fourth_down": {
-      "total": 84,
-      "go_for_it": 21,
-      "punt": 32,
-      "field_goal": 26,
+      "total": 88,
+      "go_for_it": 22,
+      "punt": 34,
+      "field_goal": 27,
       "go_rate": 0.25
     },
     "two_minute_drill": {
-      "plays": 105,
-      "pass_rate": 0.762
+      "plays": 112,
+      "pass_rate": 0.741
     }
   },
   "DEN": {
     "team": "DEN",
     "red_zone": {
-      "plays": 109,
-      "pass_rate": 0.541,
-      "run_rate": 0.459
+      "plays": 116,
+      "pass_rate": 0.543,
+      "run_rate": 0.457
     },
     "goal_line": {
-      "plays": 48,
-      "pass_rate": 0.438,
-      "run_rate": 0.562
+      "plays": 51,
+      "pass_rate": 0.451,
+      "run_rate": 0.549
     },
     "third_down": {
-      "plays": 162,
-      "pass_rate": 0.765,
-      "conversion_rate": 0.358
+      "plays": 174,
+      "pass_rate": 0.764,
+      "conversion_rate": 0.368
     },
     "fourth_down": {
-      "total": 107,
-      "go_for_it": 11,
-      "punt": 61,
-      "field_goal": 25,
-      "go_rate": 0.103
+      "total": 112,
+      "go_for_it": 13,
+      "punt": 63,
+      "field_goal": 26,
+      "go_rate": 0.116
     },
     "two_minute_drill": {
-      "plays": 76,
-      "pass_rate": 0.724
+      "plays": 81,
+      "pass_rate": 0.741
     }
   },
   "DET": {
     "team": "DET",
     "red_zone": {
-      "plays": 161,
+      "plays": 165,
       "pass_rate": 0.497,
       "run_rate": 0.503
     },
@@ -302,49 +302,49 @@
       "run_rate": 0.651
     },
     "third_down": {
-      "plays": 153,
-      "pass_rate": 0.765,
-      "conversion_rate": 0.399
+      "plays": 167,
+      "pass_rate": 0.76,
+      "conversion_rate": 0.401
     },
     "fourth_down": {
-      "total": 97,
+      "total": 105,
       "go_for_it": 21,
-      "punt": 44,
-      "field_goal": 20,
-      "go_rate": 0.216
+      "punt": 49,
+      "field_goal": 22,
+      "go_rate": 0.2
     },
     "two_minute_drill": {
-      "plays": 84,
-      "pass_rate": 0.607
+      "plays": 86,
+      "pass_rate": 0.593
     }
   },
   "GB": {
     "team": "GB",
     "red_zone": {
-      "plays": 131,
-      "pass_rate": 0.504,
-      "run_rate": 0.496
+      "plays": 145,
+      "pass_rate": 0.497,
+      "run_rate": 0.503
     },
     "goal_line": {
-      "plays": 30,
-      "pass_rate": 0.5,
-      "run_rate": 0.5
+      "plays": 34,
+      "pass_rate": 0.471,
+      "run_rate": 0.529
     },
     "third_down": {
-      "plays": 158,
-      "pass_rate": 0.848,
-      "conversion_rate": 0.373
+      "plays": 172,
+      "pass_rate": 0.831,
+      "conversion_rate": 0.39
     },
     "fourth_down": {
-      "total": 107,
-      "go_for_it": 20,
-      "punt": 48,
+      "total": 114,
+      "go_for_it": 22,
+      "punt": 52,
       "field_goal": 27,
-      "go_rate": 0.187
+      "go_rate": 0.193
     },
     "two_minute_drill": {
-      "plays": 73,
-      "pass_rate": 0.795
+      "plays": 77,
+      "pass_rate": 0.779
     }
   },
   "HOU": {
@@ -360,194 +360,194 @@
       "run_rate": 0.5
     },
     "third_down": {
-      "plays": 176,
-      "pass_rate": 0.801,
-      "conversion_rate": 0.432
+      "plays": 189,
+      "pass_rate": 0.799,
+      "conversion_rate": 0.407
     },
     "fourth_down": {
-      "total": 103,
-      "go_for_it": 13,
-      "punt": 51,
-      "field_goal": 32,
-      "go_rate": 0.126
+      "total": 114,
+      "go_for_it": 16,
+      "punt": 57,
+      "field_goal": 33,
+      "go_rate": 0.14
     },
     "two_minute_drill": {
-      "plays": 121,
-      "pass_rate": 0.769
+      "plays": 131,
+      "pass_rate": 0.786
     }
   },
   "IND": {
     "team": "IND",
     "red_zone": {
-      "plays": 108,
-      "pass_rate": 0.389,
-      "run_rate": 0.611
+      "plays": 118,
+      "pass_rate": 0.398,
+      "run_rate": 0.602
     },
     "goal_line": {
-      "plays": 36,
-      "pass_rate": 0.167,
-      "run_rate": 0.833
+      "plays": 39,
+      "pass_rate": 0.154,
+      "run_rate": 0.846
     },
     "third_down": {
-      "plays": 169,
-      "pass_rate": 0.704,
-      "conversion_rate": 0.361
+      "plays": 184,
+      "pass_rate": 0.707,
+      "conversion_rate": 0.359
     },
     "fourth_down": {
-      "total": 110,
-      "go_for_it": 24,
-      "punt": 46,
+      "total": 122,
+      "go_for_it": 26,
+      "punt": 53,
       "field_goal": 32,
-      "go_rate": 0.218
+      "go_rate": 0.213
     },
     "two_minute_drill": {
-      "plays": 97,
-      "pass_rate": 0.639
+      "plays": 109,
+      "pass_rate": 0.642
     }
   },
   "JAX": {
     "team": "JAX",
     "red_zone": {
-      "plays": 150,
-      "pass_rate": 0.513,
-      "run_rate": 0.487
+      "plays": 158,
+      "pass_rate": 0.5,
+      "run_rate": 0.5
     },
     "goal_line": {
-      "plays": 39,
-      "pass_rate": 0.462,
-      "run_rate": 0.538
+      "plays": 43,
+      "pass_rate": 0.465,
+      "run_rate": 0.535
     },
     "third_down": {
-      "plays": 164,
-      "pass_rate": 0.677,
-      "conversion_rate": 0.427
+      "plays": 182,
+      "pass_rate": 0.659,
+      "conversion_rate": 0.429
     },
     "fourth_down": {
-      "total": 91,
+      "total": 102,
       "go_for_it": 16,
-      "punt": 42,
-      "field_goal": 28,
-      "go_rate": 0.176
+      "punt": 49,
+      "field_goal": 31,
+      "go_rate": 0.157
     },
     "two_minute_drill": {
-      "plays": 60,
-      "pass_rate": 0.633
+      "plays": 64,
+      "pass_rate": 0.594
     }
   },
   "KC": {
     "team": "KC",
     "red_zone": {
-      "plays": 126,
-      "pass_rate": 0.563,
-      "run_rate": 0.437
+      "plays": 135,
+      "pass_rate": 0.548,
+      "run_rate": 0.452
     },
     "goal_line": {
-      "plays": 38,
-      "pass_rate": 0.447,
-      "run_rate": 0.553
+      "plays": 40,
+      "pass_rate": 0.425,
+      "run_rate": 0.575
     },
     "third_down": {
-      "plays": 161,
-      "pass_rate": 0.752,
-      "conversion_rate": 0.435
+      "plays": 172,
+      "pass_rate": 0.738,
+      "conversion_rate": 0.424
     },
     "fourth_down": {
-      "total": 93,
-      "go_for_it": 18,
-      "punt": 45,
-      "field_goal": 23,
-      "go_rate": 0.194
+      "total": 101,
+      "go_for_it": 21,
+      "punt": 48,
+      "field_goal": 25,
+      "go_rate": 0.208
     },
     "two_minute_drill": {
-      "plays": 110,
-      "pass_rate": 0.727
+      "plays": 114,
+      "pass_rate": 0.719
     }
   },
   "LAC": {
     "team": "LAC",
     "red_zone": {
-      "plays": 107,
-      "pass_rate": 0.486,
-      "run_rate": 0.514
+      "plays": 118,
+      "pass_rate": 0.5,
+      "run_rate": 0.5
     },
     "goal_line": {
-      "plays": 20,
-      "pass_rate": 0.3,
-      "run_rate": 0.7
+      "plays": 25,
+      "pass_rate": 0.36,
+      "run_rate": 0.64
     },
     "third_down": {
-      "plays": 177,
-      "pass_rate": 0.746,
-      "conversion_rate": 0.395
+      "plays": 190,
+      "pass_rate": 0.747,
+      "conversion_rate": 0.374
     },
     "fourth_down": {
-      "total": 102,
-      "go_for_it": 23,
-      "punt": 50,
-      "field_goal": 24,
-      "go_rate": 0.225
+      "total": 114,
+      "go_for_it": 28,
+      "punt": 55,
+      "field_goal": 25,
+      "go_rate": 0.246
     },
     "two_minute_drill": {
-      "plays": 83,
-      "pass_rate": 0.711
+      "plays": 93,
+      "pass_rate": 0.742
     }
   },
   "LAR": {
     "team": "LAR",
     "red_zone": {
-      "plays": 138,
-      "pass_rate": 0.507,
-      "run_rate": 0.493
+      "plays": 162,
+      "pass_rate": 0.512,
+      "run_rate": 0.488
     },
     "goal_line": {
-      "plays": 35,
-      "pass_rate": 0.429,
-      "run_rate": 0.571
+      "plays": 42,
+      "pass_rate": 0.405,
+      "run_rate": 0.595
     },
     "third_down": {
-      "plays": 155,
-      "pass_rate": 0.697,
-      "conversion_rate": 0.432
+      "plays": 163,
+      "pass_rate": 0.687,
+      "conversion_rate": 0.442
     },
     "fourth_down": {
-      "total": 94,
-      "go_for_it": 16,
+      "total": 97,
+      "go_for_it": 17,
       "punt": 42,
-      "field_goal": 23,
-      "go_rate": 0.17
+      "field_goal": 24,
+      "go_rate": 0.175
     },
     "two_minute_drill": {
-      "plays": 94,
-      "pass_rate": 0.628
+      "plays": 96,
+      "pass_rate": 0.615
     }
   },
   "LV": {
     "team": "LV",
     "red_zone": {
-      "plays": 129,
-      "pass_rate": 0.566,
-      "run_rate": 0.434
+      "plays": 140,
+      "pass_rate": 0.557,
+      "run_rate": 0.443
     },
     "goal_line": {
-      "plays": 34,
-      "pass_rate": 0.382,
-      "run_rate": 0.618
+      "plays": 41,
+      "pass_rate": 0.39,
+      "run_rate": 0.61
     },
     "third_down": {
-      "plays": 177,
-      "pass_rate": 0.757,
-      "conversion_rate": 0.441
+      "plays": 192,
+      "pass_rate": 0.755,
+      "conversion_rate": 0.443
     },
     "fourth_down": {
-      "total": 104,
+      "total": 113,
       "go_for_it": 22,
-      "punt": 46,
-      "field_goal": 29,
-      "go_rate": 0.212
+      "punt": 50,
+      "field_goal": 32,
+      "go_rate": 0.195
     },
     "two_minute_drill": {
-      "plays": 84,
-      "pass_rate": 0.762
+      "plays": 91,
+      "pass_rate": 0.758
     }
   },
   "MIA": {
@@ -563,173 +563,173 @@
       "run_rate": 0.6
     },
     "third_down": {
-      "plays": 165,
-      "pass_rate": 0.697,
-      "conversion_rate": 0.339
+      "plays": 176,
+      "pass_rate": 0.688,
+      "conversion_rate": 0.335
     },
     "fourth_down": {
-      "total": 110,
-      "go_for_it": 27,
-      "punt": 50,
+      "total": 118,
+      "go_for_it": 28,
+      "punt": 57,
       "field_goal": 26,
-      "go_rate": 0.245
+      "go_rate": 0.237
     },
     "two_minute_drill": {
-      "plays": 98,
-      "pass_rate": 0.714
+      "plays": 101,
+      "pass_rate": 0.723
     }
   },
   "MIN": {
     "team": "MIN",
     "red_zone": {
-      "plays": 98,
-      "pass_rate": 0.633,
-      "run_rate": 0.367
+      "plays": 102,
+      "pass_rate": 0.647,
+      "run_rate": 0.353
     },
     "goal_line": {
-      "plays": 22,
-      "pass_rate": 0.591,
-      "run_rate": 0.409
+      "plays": 23,
+      "pass_rate": 0.609,
+      "run_rate": 0.391
     },
     "third_down": {
-      "plays": 170,
-      "pass_rate": 0.824,
+      "plays": 183,
+      "pass_rate": 0.825,
       "conversion_rate": 0.388
     },
     "fourth_down": {
-      "total": 98,
-      "go_for_it": 16,
-      "punt": 52,
+      "total": 105,
+      "go_for_it": 17,
+      "punt": 57,
       "field_goal": 29,
-      "go_rate": 0.163
+      "go_rate": 0.162
     },
     "two_minute_drill": {
-      "plays": 67,
-      "pass_rate": 0.687
+      "plays": 82,
+      "pass_rate": 0.744
     }
   },
   "NE": {
     "team": "NE",
     "red_zone": {
-      "plays": 99,
-      "pass_rate": 0.606,
-      "run_rate": 0.394
+      "plays": 105,
+      "pass_rate": 0.61,
+      "run_rate": 0.39
     },
     "goal_line": {
-      "plays": 18,
-      "pass_rate": 0.389,
-      "run_rate": 0.611
+      "plays": 19,
+      "pass_rate": 0.421,
+      "run_rate": 0.579
     },
     "third_down": {
-      "plays": 155,
-      "pass_rate": 0.723,
-      "conversion_rate": 0.406
+      "plays": 172,
+      "pass_rate": 0.709,
+      "conversion_rate": 0.419
     },
     "fourth_down": {
-      "total": 91,
-      "go_for_it": 15,
-      "punt": 52,
-      "field_goal": 20,
-      "go_rate": 0.165
+      "total": 99,
+      "go_for_it": 18,
+      "punt": 55,
+      "field_goal": 22,
+      "go_rate": 0.182
     },
     "two_minute_drill": {
-      "plays": 83,
-      "pass_rate": 0.627
+      "plays": 102,
+      "pass_rate": 0.657
     }
   },
   "NO": {
     "team": "NO",
     "red_zone": {
-      "plays": 136,
-      "pass_rate": 0.522,
-      "run_rate": 0.478
+      "plays": 148,
+      "pass_rate": 0.514,
+      "run_rate": 0.486
     },
     "goal_line": {
-      "plays": 50,
-      "pass_rate": 0.4,
-      "run_rate": 0.6
+      "plays": 55,
+      "pass_rate": 0.382,
+      "run_rate": 0.618
     },
     "third_down": {
-      "plays": 184,
-      "pass_rate": 0.777,
-      "conversion_rate": 0.44
+      "plays": 199,
+      "pass_rate": 0.784,
+      "conversion_rate": 0.442
     },
     "fourth_down": {
-      "total": 103,
-      "go_for_it": 26,
-      "punt": 48,
-      "field_goal": 21,
-      "go_rate": 0.252
+      "total": 113,
+      "go_for_it": 27,
+      "punt": 51,
+      "field_goal": 25,
+      "go_rate": 0.239
     },
     "two_minute_drill": {
-      "plays": 122,
-      "pass_rate": 0.811
+      "plays": 129,
+      "pass_rate": 0.791
     }
   },
   "NYG": {
     "team": "NYG",
     "red_zone": {
-      "plays": 103,
-      "pass_rate": 0.495,
-      "run_rate": 0.505
+      "plays": 113,
+      "pass_rate": 0.469,
+      "run_rate": 0.531
     },
     "goal_line": {
-      "plays": 30,
-      "pass_rate": 0.367,
-      "run_rate": 0.633
+      "plays": 31,
+      "pass_rate": 0.355,
+      "run_rate": 0.645
     },
     "third_down": {
-      "plays": 169,
-      "pass_rate": 0.751,
-      "conversion_rate": 0.396
+      "plays": 182,
+      "pass_rate": 0.742,
+      "conversion_rate": 0.401
     },
     "fourth_down": {
-      "total": 107,
-      "go_for_it": 17,
-      "punt": 52,
-      "field_goal": 30,
-      "go_rate": 0.159
+      "total": 115,
+      "go_for_it": 19,
+      "punt": 56,
+      "field_goal": 31,
+      "go_rate": 0.165
     },
     "two_minute_drill": {
-      "plays": 72,
-      "pass_rate": 0.667
+      "plays": 80,
+      "pass_rate": 0.675
     }
   },
   "NYJ": {
     "team": "NYJ",
     "red_zone": {
-      "plays": 113,
-      "pass_rate": 0.504,
-      "run_rate": 0.496
+      "plays": 133,
+      "pass_rate": 0.489,
+      "run_rate": 0.511
     },
     "goal_line": {
-      "plays": 26,
-      "pass_rate": 0.5,
-      "run_rate": 0.5
+      "plays": 35,
+      "pass_rate": 0.486,
+      "run_rate": 0.514
     },
     "third_down": {
-      "plays": 164,
-      "pass_rate": 0.738,
+      "plays": 175,
+      "pass_rate": 0.731,
       "conversion_rate": 0.36
     },
     "fourth_down": {
-      "total": 112,
-      "go_for_it": 14,
-      "punt": 50,
-      "field_goal": 38,
-      "go_rate": 0.125
+      "total": 120,
+      "go_for_it": 16,
+      "punt": 53,
+      "field_goal": 40,
+      "go_rate": 0.133
     },
     "two_minute_drill": {
-      "plays": 92,
-      "pass_rate": 0.674
+      "plays": 94,
+      "pass_rate": 0.66
     }
   },
   "PHI": {
     "team": "PHI",
     "red_zone": {
-      "plays": 81,
-      "pass_rate": 0.358,
-      "run_rate": 0.642
+      "plays": 90,
+      "pass_rate": 0.367,
+      "run_rate": 0.633
     },
     "goal_line": {
       "plays": 27,
@@ -737,28 +737,28 @@
       "run_rate": 0.704
     },
     "third_down": {
-      "plays": 168,
-      "pass_rate": 0.798,
-      "conversion_rate": 0.345
+      "plays": 178,
+      "pass_rate": 0.787,
+      "conversion_rate": 0.348
     },
     "fourth_down": {
-      "total": 112,
-      "go_for_it": 22,
-      "punt": 64,
-      "field_goal": 15,
-      "go_rate": 0.196
+      "total": 118,
+      "go_for_it": 26,
+      "punt": 65,
+      "field_goal": 16,
+      "go_rate": 0.22
     },
     "two_minute_drill": {
-      "plays": 100,
-      "pass_rate": 0.8
+      "plays": 115,
+      "pass_rate": 0.791
     }
   },
   "PIT": {
     "team": "PIT",
     "red_zone": {
-      "plays": 103,
-      "pass_rate": 0.67,
-      "run_rate": 0.33
+      "plays": 111,
+      "pass_rate": 0.649,
+      "run_rate": 0.351
     },
     "goal_line": {
       "plays": 22,
@@ -766,144 +766,144 @@
       "run_rate": 0.318
     },
     "third_down": {
-      "plays": 172,
-      "pass_rate": 0.767,
-      "conversion_rate": 0.401
+      "plays": 190,
+      "pass_rate": 0.774,
+      "conversion_rate": 0.384
     },
     "fourth_down": {
-      "total": 103,
-      "go_for_it": 15,
-      "punt": 53,
-      "field_goal": 32,
-      "go_rate": 0.146
+      "total": 118,
+      "go_for_it": 19,
+      "punt": 61,
+      "field_goal": 34,
+      "go_rate": 0.161
     },
     "two_minute_drill": {
-      "plays": 96,
-      "pass_rate": 0.802
+      "plays": 112,
+      "pass_rate": 0.777
     }
   },
   "SEA": {
     "team": "SEA",
     "red_zone": {
-      "plays": 128,
-      "pass_rate": 0.43,
-      "run_rate": 0.57
+      "plays": 141,
+      "pass_rate": 0.447,
+      "run_rate": 0.553
     },
     "goal_line": {
-      "plays": 34,
-      "pass_rate": 0.265,
-      "run_rate": 0.735
+      "plays": 37,
+      "pass_rate": 0.324,
+      "run_rate": 0.676
     },
     "third_down": {
-      "plays": 159,
-      "pass_rate": 0.723,
-      "conversion_rate": 0.428
+      "plays": 170,
+      "pass_rate": 0.724,
+      "conversion_rate": 0.435
     },
     "fourth_down": {
-      "total": 91,
+      "total": 96,
       "go_for_it": 13,
-      "punt": 49,
-      "field_goal": 23,
-      "go_rate": 0.143
+      "punt": 50,
+      "field_goal": 27,
+      "go_rate": 0.135
     },
     "two_minute_drill": {
-      "plays": 97,
-      "pass_rate": 0.67
+      "plays": 101,
+      "pass_rate": 0.663
     }
   },
   "SF": {
     "team": "SF",
     "red_zone": {
-      "plays": 141,
-      "pass_rate": 0.489,
-      "run_rate": 0.511
+      "plays": 153,
+      "pass_rate": 0.484,
+      "run_rate": 0.516
     },
     "goal_line": {
-      "plays": 43,
-      "pass_rate": 0.419,
-      "run_rate": 0.581
+      "plays": 47,
+      "pass_rate": 0.426,
+      "run_rate": 0.574
     },
     "third_down": {
-      "plays": 145,
-      "pass_rate": 0.724,
-      "conversion_rate": 0.524
+      "plays": 157,
+      "pass_rate": 0.732,
+      "conversion_rate": 0.516
     },
     "fourth_down": {
-      "total": 71,
+      "total": 79,
       "go_for_it": 11,
-      "punt": 39,
-      "field_goal": 17,
-      "go_rate": 0.155
+      "punt": 42,
+      "field_goal": 20,
+      "go_rate": 0.139
     },
     "two_minute_drill": {
-      "plays": 78,
-      "pass_rate": 0.667
+      "plays": 85,
+      "pass_rate": 0.635
     }
   },
   "TB": {
     "team": "TB",
     "red_zone": {
-      "plays": 143,
-      "pass_rate": 0.455,
-      "run_rate": 0.545
+      "plays": 155,
+      "pass_rate": 0.471,
+      "run_rate": 0.529
     },
     "goal_line": {
-      "plays": 32,
-      "pass_rate": 0.344,
-      "run_rate": 0.656
+      "plays": 35,
+      "pass_rate": 0.314,
+      "run_rate": 0.686
     },
     "third_down": {
-      "plays": 182,
-      "pass_rate": 0.698,
-      "conversion_rate": 0.412
+      "plays": 196,
+      "pass_rate": 0.709,
+      "conversion_rate": 0.408
     },
     "fourth_down": {
-      "total": 107,
-      "go_for_it": 23,
-      "punt": 53,
-      "field_goal": 25,
-      "go_rate": 0.215
+      "total": 114,
+      "go_for_it": 25,
+      "punt": 56,
+      "field_goal": 27,
+      "go_rate": 0.219
     },
     "two_minute_drill": {
-      "plays": 137,
-      "pass_rate": 0.803
+      "plays": 148,
+      "pass_rate": 0.797
     }
   },
   "TEN": {
     "team": "TEN",
     "red_zone": {
-      "plays": 123,
-      "pass_rate": 0.455,
-      "run_rate": 0.545
+      "plays": 133,
+      "pass_rate": 0.466,
+      "run_rate": 0.534
     },
     "goal_line": {
-      "plays": 34,
-      "pass_rate": 0.382,
-      "run_rate": 0.618
+      "plays": 36,
+      "pass_rate": 0.417,
+      "run_rate": 0.583
     },
     "third_down": {
-      "plays": 163,
-      "pass_rate": 0.773,
-      "conversion_rate": 0.393
+      "plays": 177,
+      "pass_rate": 0.774,
+      "conversion_rate": 0.395
     },
     "fourth_down": {
-      "total": 99,
+      "total": 107,
       "go_for_it": 24,
-      "punt": 48,
-      "field_goal": 24,
-      "go_rate": 0.242
+      "punt": 54,
+      "field_goal": 26,
+      "go_rate": 0.224
     },
     "two_minute_drill": {
-      "plays": 104,
-      "pass_rate": 0.779
+      "plays": 107,
+      "pass_rate": 0.766
     }
   },
   "WAS": {
     "team": "WAS",
     "red_zone": {
-      "plays": 105,
-      "pass_rate": 0.448,
-      "run_rate": 0.552
+      "plays": 108,
+      "pass_rate": 0.454,
+      "run_rate": 0.546
     },
     "goal_line": {
       "plays": 30,
@@ -911,20 +911,20 @@
       "run_rate": 0.533
     },
     "third_down": {
-      "plays": 167,
-      "pass_rate": 0.725,
-      "conversion_rate": 0.347
+      "plays": 178,
+      "pass_rate": 0.736,
+      "conversion_rate": 0.354
     },
     "fourth_down": {
-      "total": 105,
-      "go_for_it": 14,
-      "punt": 58,
-      "field_goal": 29,
-      "go_rate": 0.133
+      "total": 111,
+      "go_for_it": 15,
+      "punt": 62,
+      "field_goal": 30,
+      "go_rate": 0.135
     },
     "two_minute_drill": {
-      "plays": 104,
-      "pass_rate": 0.635
+      "plays": 110,
+      "pass_rate": 0.645
     }
   }
 }
