@@ -4,15 +4,15 @@
 
 | | |
 |---|---|
-| Generated | 2026-12-22T12:09:58.770Z |
+| Generated | 2026-12-23T11:24:16.356Z |
 | Mode | AUTOMATIC (data-board.yml) |
-| Commit | `09867a1` |
+| Commit | `8af28d1` |
 | Rows in board | 1032 |
-| Draftable skill rows (ranked below) | 496 |
+| Draftable skill rows (ranked below) | 495 |
 | Verifier | 21/21 checks passed |
 | Schema version | 3 |
-| Board generated | 2026-12-22T12:09:55.209Z |
-| Availability generated | 2026-12-22T11:22:32.961Z |
+| Board generated | 2026-12-23T11:24:13.809Z |
+| Availability generated | 2026-12-23T11:22:07.365Z |
 
 **Recommendation column** — v1 (VORP) and v2 (β total_score_beta) agreement per row. 
 `✓ agree` = both layers rank this player similarly; 
@@ -32,7 +32,7 @@ Not a new ranking — the same logic the app runs, in a table.
 | 6 | Ja'Marr Chase | WR | CIN | 6 |  | 150 | 175 | +25 | 4 | ✓ agree (v1 pos #2, v2 pos #2) |
 | 7 | James Cook | RB | BUF | 7 |  | 145 | 150 | +5 | 5 | ✓ agree (v1 pos #5, v2 pos #5) |
 | 8 | Trey McBride | TE | ARI | 14 |  | 140 | 166 | +26 | 22 | ✓ agree (v1 pos #1, v2 pos #1) |
-| 9 | Amon-Ra St. Brown | WR | DET | 6 | O | 140 | 157 | +17 | 7 | ✓ agree (v1 pos #3, v2 pos #3) |
+| 9 | Amon-Ra St. Brown | WR | DET | 6 | Q | 140 | 163 | +23 | 7 | ✓ agree (v1 pos #3, v2 pos #3) |
 | 10 | Derrick Henry | RB | BAL | 13 |  | 122 | 125 | +3 | 7 | ✓ agree (v1 pos #6, v2 pos #6) |
 | 11 | Chase Brown | RB | CIN | 6 | Q | 117 | 117 | -0 | 14 | ✓ agree (v1 pos #7, v2 pos #7) |
 | 12 | Rashee Rice | WR | KC | 5 |  | 114 | 127 | +13 | 30 | ✓ agree (v1 pos #4, v2 pos #5) |
@@ -42,24 +42,24 @@ Not a new ranking — the same logic the app runs, in a table.
 | 16 | Josh Allen | QB | BUF | 7 |  | 106 | 106 | +0 | 4 | ✓ agree (v1 pos #1, v2 pos #1) |
 | 17 | Kyren Williams | RB | LAR | 11 |  | 104 | 112 | +8 | 13 | ✓ agree (v1 pos #10, v2 pos #8) |
 | 18 | Chris Olave | WR | NO | 8 |  | 104 | 107 | +3 | 29 | ✓ agree (v1 pos #6, v2 pos #6) |
-| 19 | Drake London | WR | ATL | 11 | O | 103 | 92 | -11 | 19 | ✓ agree (v1 pos #7, v2 pos #8) |
+| 19 | Drake London | WR | ATL | 11 | Q | 103 | 99 | -4 | 19 | ✓ agree (v1 pos #7, v2 pos #8) |
 | 20 | Javonte Williams | RB | DAL | 14 |  | 99 | 105 | +6 | 30 | ✓ agree (v1 pos #11, v2 pos #11) |
 | 21 | Omarion Hampton | RB | LAC | 7 |  | 93 | 96 | +3 | 12 | ✓ agree (v1 pos #12, v2 pos #12) |
-| 22 | Travis Etienne | RB | NO | 8 |  | 90 | 85 | -6 | 34 | ✓ agree (v1 pos #13, v2 pos #15) |
-| 23 | D'Andre Swift | RB | CHI | 10 |  | 84 | 86 | +2 | 46 | ✓ agree (v1 pos #14, v2 pos #14) |
+| 22 | Travis Etienne | RB | NO | 8 |  | 90 | 85 | -6 | 34 | ✓ agree (v1 pos #13, v2 pos #16) |
+| 23 | D'Andre Swift | RB | CHI | 10 |  | 84 | 86 | +2 | 46 | ✓ agree (v1 pos #14, v2 pos #15) |
 | 24 | Ashton Jeanty | RB | LV | 13 |  | 84 | 88 | +5 | 12 | ✓ agree (v1 pos #15, v2 pos #13) |
-| 25 | Saquon Barkley | RB | PHI | 10 | O | 83 | 79 | -5 | 10 | ✓ agree (v1 pos #16, v2 pos #16) |
+| 25 | Saquon Barkley | RB | PHI | 10 | Q | 83 | 86 | +3 | 10 | ✓ agree (v1 pos #16, v2 pos #14) |
 | 26 | CeeDee Lamb | WR | DAL | 14 |  | 79 | 99 | +20 | 10 | ✓ agree (v1 pos #8, v2 pos #7) |
-| 27 | Bucky Irving | RB | TB | 10 | O | 75 | 65 | -10 | 32 | ✓ agree (v1 pos #17, v2 pos #18) |
+| 27 | Bucky Irving | RB | TB | 10 | Q | 75 | 73 | -2 | 32 | ✓ agree (v1 pos #17, v2 pos #17) |
 | 28 | George Kittle | TE | SF | 8 |  | 74 | 85 | +10 | 80 | ✓ agree (v1 pos #2, v2 pos #2) |
 | 29 | Brock Bowers | TE | LV | 13 |  | 71 | 74 | +4 | 19 | ✓ agree (v1 pos #3, v2 pos #3) |
 | 30 | Brock Purdy | QB | SF | 8 |  | 70 | 71 | +2 | 56 | ✓ agree (v1 pos #2, v2 pos #2) |
-| 31 | Jaylen Warren | RB | PIT | 9 |  | 67 | 68 | +1 | 52 | ✓ agree (v1 pos #18, v2 pos #17) |
+| 31 | Jaylen Warren | RB | PIT | 9 |  | 67 | 68 | +1 | 52 | ✓ agree (v1 pos #18, v2 pos #18) |
 | 32 | Matthew Stafford | QB | LAR | 11 |  | 65 | 67 | +2 | 65 | ✓ agree (v1 pos #3, v2 pos #3) |
 | 33 | Nico Collins | WR | HOU | 8 |  | 64 | 73 | +8 | 23 | ✓ agree (v1 pos #9, v2 pos #9) |
-| 34 | Drake Maye | QB | NE | 11 | O | 62 | 52 | -10 | 11 | ✓ agree (v1 pos #4, v2 pos #5) |
+| 34 | Drake Maye | QB | NE | 11 | O | 62 | 52 | -10 | 11 | ✓ agree (v1 pos #4, v2 pos #6) |
 | 35 | Patrick Mahomes | QB | KC | 5 |  | 62 | 63 | +2 | 39 | ✓ agree (v1 pos #5, v2 pos #4) |
-| 36 | Trevor Lawrence | QB | JAX | 7 | O | 59 | 51 | -9 | 42 | ✓ agree (v1 pos #6, v2 pos #6) |
+| 36 | Trevor Lawrence | QB | JAX | 7 | Q | 59 | 59 | -0 | 42 | ✓ agree (v1 pos #6, v2 pos #5) |
 | 37 | Malik Nabers | WR | NYG | 8 |  | 59 | 50 | -9 | 27 | ✓ agree (v1 pos #10, v2 pos #13) |
 | 38 | Garrett Wilson | WR | NYJ | 13 |  | 58 | 46 | -12 | 38 | β says: QB EPA Geno Smith -5.86 · team offense -5.08 · snap share +2.55 |
 | 39 | Breece Hall | RB | NYJ | 13 |  | 57 | 54 | -3 | 27 | ✓ agree (v1 pos #19, v2 pos #20) |
@@ -69,124 +69,124 @@ Not a new ranking — the same logic the app runs, in a table.
 | 43 | Zay Flowers | WR | BAL | 13 |  | 54 | 48 | -5 | 40 | ✓ agree (v1 pos #13, v2 pos #15) |
 | 44 | RJ Harvey | RB | DEN | 10 |  | 45 | 48 | +3 | 56 | ✓ agree (v1 pos #22, v2 pos #22) |
 | 45 | Quentin Johnston | WR | LAC | 7 |  | 42 | 49 | +7 | 104 | ✓ agree (v1 pos #14, v2 pos #14) |
-| 46 | Christian Watson | WR | GB | 11 |  | 41 | 46 | +5 | 64 | ✓ agree (v1 pos #15, v2 pos #16) |
-| 47 | Quinshon Judkins | RB | CLE | 11 | O | 40 | 27 | -14 | 45 | ✓ agree (v1 pos #23, v2 pos #26) |
+| 46 | Christian Watson | WR | GB | 11 | Q | 41 | 45 | +4 | 64 | ✓ agree (v1 pos #15, v2 pos #17) |
+| 47 | Quinshon Judkins | RB | CLE | 11 | Q | 40 | 33 | -7 | 45 | ✓ agree (v1 pos #23, v2 pos #24) |
 | 48 | Jameson Williams | WR | DET | 6 |  | 35 | 56 | +20 | 53 | β says: QB EPA Jared Goff +10 · team offense +3.28 · snap share +3.03 |
 | 49 | Kyle Pitts | TE | ATL | 11 |  | 35 | 35 | -1 | 67 | ✓ agree (v1 pos #4, v2 pos #5) |
 | 50 | Courtland Sutton | WR | DEN | 10 |  | 34 | 52 | +17 | 72 | β says: QB EPA Bo Nix +6.66 · snap share +2.31 · team pass rate +2.3 |
-| 51 | Dallas Goedert | TE | PHI | 10 | O | 34 | 20 | -14 | 94 | ✓ agree (v1 pos #5, v2 pos #8) |
+| 51 | Dallas Goedert | TE | PHI | 10 |  | 34 | 27 | -7 | 94 | ✓ agree (v1 pos #5, v2 pos #8) |
 | 52 | J.K. Dobbins | RB | JAX | 7 |  | 33 | 34 | +1 | 68 | ✓ agree (v1 pos #24, v2 pos #23) |
 | 53 | Tetairoa McMillan | WR | CAR | 5 |  | 30 | 31 | +2 | 38 | ✓ agree (v1 pos #18, v2 pos #19) |
-| 54 | Kenneth Walker III | RB | KC | 5 |  | 28 | 29 | +1 | 19 | ✓ agree (v1 pos #25, v2 pos #24) |
-| 55 | Tony Pollard | RB | TEN | 9 |  | 28 | 28 | +0 | 63 | ✓ agree (v1 pos #26, v2 pos #25) |
+| 54 | Kenneth Walker III | RB | KC | 5 |  | 28 | 29 | +1 | 19 | ✓ agree (v1 pos #25, v2 pos #25) |
+| 55 | Tony Pollard | RB | TEN | 9 |  | 28 | 28 | +0 | 63 | ✓ agree (v1 pos #26, v2 pos #26) |
 | 56 | Justin Herbert | QB | LAC | 7 |  | 28 | 31 | +3 | 33 | ✓ agree (v1 pos #7, v2 pos #7) |
-| 57 | Zach Charbonnet | RB | SEA | 11 | O | 27 | 23 | -4 | 101 | ✓ agree (v1 pos #27, v2 pos #28) |
-| 58 | Stefon Diggs | WR | WAS | 7 |  | 27 | 16 | -11 | 105 | β says: RZ pass rate -7.25 · team pass rate -5.5 · target share +1.86 |
+| 57 | Zach Charbonnet | RB | SEA | 11 | Q | 27 | 27 | +0 | 101 | ✓ agree (v1 pos #27, v2 pos #27) |
+| 58 | Stefon Diggs | WR | WAS | 7 | Q | 27 | 15 | -11 | 105 | β says: RZ pass rate -7.25 · team pass rate -5.5 · target share +1.86 |
 | 59 | Sam LaPorta | TE | DET | 6 |  | 26 | 47 | +20 | 58 | ✓ agree (v1 pos #6, v2 pos #4) |
 | 60 | Dak Prescott | QB | DAL | 14 |  | 25 | 26 | +2 | 37 | ✓ agree (v1 pos #8, v2 pos #8) |
 | 61 | Rome Odunze | WR | CHI | 10 |  | 23 | 27 | +3 | 65 | ✓ agree (v1 pos #20, v2 pos #21) |
 | 62 | Phil Mafah | RB | NYG | 8 |  | 22 | 23 | +1 | 665 | ✓ agree (v1 pos #28, v2 pos #29) |
-| 63 | Tyrone Tracy Jr. | RB | NYG | 8 |  | 21 | 23 | +2 | 110 | ✓ agree (v1 pos #29, v2 pos #27) |
+| 63 | Tyrone Tracy Jr. | RB | NYG | 8 |  | 21 | 23 | +2 | 110 | ✓ agree (v1 pos #29, v2 pos #28) |
 | 64 | DK Metcalf | WR | PIT | 9 |  | 21 | 26 | +5 | 73 | ✓ agree (v1 pos #21, v2 pos #22) |
 | 65 | Jaylen Waddle | WR | DEN | 10 |  | 19 | 35 | +15 | 42 | β says: QB EPA Bo Nix +6.66 · team pass rate +2.3 · target share +2.1 |
-| 66 | DeVonta Smith | WR | PHI | 10 | Q | 18 | 14 | -4 | 33 | β says: RZ pass rate -6.7 · target share +3.9 · team pass rate -3.5 |
+| 66 | DeVonta Smith | WR | PHI | 10 |  | 18 | 15 | -4 | 33 | β says: RZ pass rate -6.7 · target share +3.9 · team pass rate -3.5 |
 | 67 | Justin Jefferson | WR | MIN | 6 |  | 17 | 31 | +14 | 12 | β says: target share +7.26 · team offense -4.6 · snap share +3.63 |
 | 68 | Michael Pittman | WR | PIT | 9 |  | 17 | 22 | +5 | 107 | ✓ agree (v1 pos #25, v2 pos #23) |
 | 69 | Harold Fannin Jr. | TE | CLE | 11 |  | 17 | 7 | -10 | 63 | β says: team offense -7.6 · QB EPA Shedeur Sanders -5.66 · team pass rate +2.2 |
 | 70 | Jared Goff | QB | DET | 6 |  | 16 | 19 | +3 | 62 | ✓ agree (v1 pos #9, v2 pos #9) |
 | 71 | Bo Nix | QB | DEN | 10 |  | 16 | 17 | +2 | 45 | ✓ agree (v1 pos #10, v2 pos #10) |
 | 72 | Caleb Williams | QB | CHI | 10 |  | 16 | 16 | +0 | 22 | ✓ agree (v1 pos #11, v2 pos #11) |
-| 73 | Travis Kelce | TE | KC | 5 |  | 15 | 30 | +15 | 89 | ✓ agree (v1 pos #8, v2 pos #6) |
+| 73 | Travis Kelce | TE | KC | 5 |  | 15 | 30 | +15 | 89 | ✓ agree (v1 pos #8, v2 pos #7) |
 | 74 | Daniel Jones | QB | ATL | 11 |  | 15 | 15 | -1 | 132 | ✓ agree (v1 pos #12, v2 pos #12) |
-| 75 | Jake Ferguson | TE | DAL | 14 | O | 14 | 30 | +16 | 97 | ✓ agree (v1 pos #9, v2 pos #7) |
+| 75 | Jake Ferguson | TE | DAL | 14 | Q | 14 | 33 | +18 | 97 | ✓ agree (v1 pos #9, v2 pos #6) |
 | 76 | Jauan Jennings | WR | MIN | 6 |  | 13 | 17 | +4 | 123 | ✓ agree (v1 pos #26, v2 pos #24) |
 | 77 | Emeka Egbuka | WR | TB | 10 |  | 9 | 14 | +4 | 38 | ✓ agree (v1 pos #27, v2 pos #29) |
 | 78 | Ladd McConkey | WR | LAC | 7 |  | 9 | 16 | +8 | 35 | ✓ agree (v1 pos #28, v2 pos #25) |
 | 79 | Juwan Johnson | TE | NO | 8 |  | 8 | 4 | -4 | 103 | β says: team offense -3.52 · RZ pass rate -2.9 · team pass rate +2.7 |
-| 80 | Aaron Jones | RB | MIN | 6 |  | 7 | 7 | -0 | 85 | ✓ agree (v1 pos #30, v2 pos #30) |
-| 81 | Tyler Warren | TE | IND | 13 | Q | 6 | 9 | +3 | 49 | ✓ agree (v1 pos #11, v2 pos #9) |
+| 80 | Aaron Jones | RB | MIN | 6 | Q | 7 | 7 | -1 | 85 | ✓ agree (v1 pos #30, v2 pos #30) |
+| 81 | Tyler Warren | TE | IND | 13 |  | 6 | 9 | +3 | 49 | ✓ agree (v1 pos #11, v2 pos #9) |
 | 82 | Jakobi Meyers | WR | JAX | 7 |  | 4 | 8 | +4 | 77 | ✓ agree (v1 pos #29, v2 pos #31) |
 | 83 | Hunter Henry | TE | NE | 11 |  | 3 | 4 | +1 | 92 | ✓ agree (v1 pos #12, v2 pos #13) |
 | 84 | Dalton Kincaid | TE | BUF | 7 |  | 3 | 5 | +2 | 81 | ✓ agree (v1 pos #13, v2 pos #12) |
 | 85 | Deebo Samuel Sr. | WR | SF | 8 | Q | 2 | 14 | +12 | 130 | ✓ agree (v1 pos #30, v2 pos #28) |
 | 86 | Dalton Schultz | TE | HOU | 8 |  | 2 | 8 | +6 | 98 | β says: QB EPA C.J. Stroud +4.42 · 1 dome playoff wks +1.5 · target share +0.72 |
-| 87 | Joe Burrow | QB | CIN | 6 |  | 0 | 0 | +0 | 15 | ✓ agree (v1 pos #13, v2 pos #13) |
+| 87 | Joe Burrow | QB | CIN | 6 | Q | 0 | 0 | +0 | 15 | ✓ agree (v1 pos #13, v2 pos #13) |
 | 88 | Parker Washington | WR | JAX | 7 |  | 0 | 1 | +1 | 68 | ✓ agree (v1 pos #31, v2 pos #34) |
 | 89 | Audric Estime | RB | NO | 8 |  | 0 | -1 | -1 | 190 | ✓ agree (v1 pos #31, v2 pos #31) |
-| 90 | Colston Loveland | TE | CHI | 10 | O | 0 | 1 | +1 | 37 | ✓ agree (v1 pos #15, v2 pos #16) |
+| 90 | Colston Loveland | TE | CHI | 10 | Q | 0 | 1 | +1 | 37 | ✓ agree (v1 pos #15, v2 pos #16) |
 | 91 | Keenan Allen | WR | SF | 8 |  | -1 | 11 | +11 | 180 | ✓ agree (v1 pos #32, v2 pos #30) |
 | 92 | Alvin Kamara | RB | NO | 8 |  | -2 | -2 | -1 | 119 | ✓ agree (v1 pos #32, v2 pos #32) |
-| 93 | Mike Evans | WR | SF | 8 | O | -3 | 6 | +9 | 60 | ✓ agree (v1 pos #33, v2 pos #32) |
+| 93 | Mike Evans | WR | SF | 8 | Q | -3 | 6 | +9 | 60 | ✓ agree (v1 pos #33, v2 pos #32) |
 | 94 | Jacoby Brissett | QB | BAL | 13 |  | -4 | -4 | +0 | 203 | ✓ agree (v1 pos #14, v2 pos #14) |
 | 95 | Khalil Shakir | WR | BUF | 7 |  | -5 | -2 | +3 | 120 | ✓ agree (v1 pos #34, v2 pos #36) |
 | 96 | Marvin Harrison Jr. | WR | HOU | 8 |  | -5 | 0 | +6 | 73 | ✓ agree (v1 pos #35, v2 pos #35) |
 | 97 | Brenton Strange | TE | JAX | 7 |  | -8 | -7 | +1 | 104 | ✓ agree (v1 pos #16, v2 pos #17) |
-| 98 | Darren Waller | TE | CAR | 5 | O | -9 | -12 | -3 | 355 | ✓ agree (v1 pos #17, v2 pos #18) |
-| 99 | Kimani Vidal | RB | LAC | 7 | O | -9 | -5 | +4 | 141 | ✓ agree (v1 pos #33, v2 pos #33) |
+| 98 | Darren Waller | TE | CAR | 5 | Q | -9 | -14 | -5 | 355 | ✓ agree (v1 pos #17, v2 pos #18) |
+| 99 | Kimani Vidal | RB | LAC | 7 | D | -9 | -6 | +3 | 141 | ✓ agree (v1 pos #33, v2 pos #33) |
 | 100 | Woody Marks | RB | HOU | 8 |  | -9 | -8 | +1 | 105 | ✓ agree (v1 pos #34, v2 pos #34) |
 | 101 | Romeo Doubs | WR | NE | 11 |  | -10 | -8 | +2 | 117 | ✓ agree (v1 pos #36, v2 pos #37) |
-| 102 | Jayden Daniels | QB | WAS | 7 | Q | -10 | -8 | +2 | 20 | ✓ agree (v1 pos #15, v2 pos #15) |
+| 102 | Jayden Daniels | QB | WAS | 7 |  | -10 | -9 | +2 | 20 | ✓ agree (v1 pos #15, v2 pos #15) |
 | 103 | Baker Mayfield | QB | TB | 10 |  | -11 | -11 | +0 | 77 | ✓ agree (v1 pos #16, v2 pos #16) |
 | 104 | Troy Franklin | WR | DEN | 10 |  | -12 | 2 | +13 | 171 | β says: QB EPA Bo Nix +6.66 · team pass rate +2.3 · team offense +2 |
 | 105 | Zach Ertz | TE | PHI | 10 |  | -13 | -22 | -9 | 646 | ✓ agree (v1 pos #18, v2 pos #20) |
 | 106 | Kyler Murray | QB | MIN | 6 |  | -15 | -12 | +4 | 89 | ✓ agree (v1 pos #17, v2 pos #17) |
 | 107 | Colby Parkinson | TE | LAR | 11 |  | -16 | 4 | +20 | 136 | β says: QB EPA Matthew Stafford +10 · team offense +5.8 · 1 dome playoff wks +1.5 |
 | 108 | Chuba Hubbard | RB | CAR | 5 |  | -19 | -20 | -1 | 66 | ✓ agree (v1 pos #35, v2 pos #38) |
-| 109 | Jacory Croskey-Merritt | RB | WAS | 7 | Q | -19 | -17 | +2 | 95 | ✓ agree (v1 pos #36, v2 pos #35) |
+| 109 | Jacory Croskey-Merritt | RB | WAS | 7 |  | -19 | -18 | +2 | 95 | ✓ agree (v1 pos #36, v2 pos #35) |
 | 110 | Rachaad White | RB | WAS | 7 |  | -21 | -18 | +3 | 125 | ✓ agree (v1 pos #37, v2 pos #36) |
 | 111 | Kyle Monangai | RB | CHI | 10 |  | -21 | -18 | +2 | 61 | ✓ agree (v1 pos #38, v2 pos #37) |
 | 112 | Oronde Gadsden II | TE | LAC | 7 |  | -24 | -19 | +6 | 83 | ✓ agree (v1 pos #20, v2 pos #19) |
 | 113 | Jordan Mason | RB | MIN | 6 |  | -24 | -25 | -0 | 91 | ✓ agree (v1 pos #39, v2 pos #39) |
-| 114 | Brian Thomas Jr. | WR | JAX | 7 |  | -25 | -23 | +2 | 75 | ✓ agree (v1 pos #38, v2 pos #41) |
+| 114 | Brian Thomas Jr. | WR | JAX | 7 |  | -25 | -23 | +2 | 75 | ✓ agree (v1 pos #38, v2 pos #40) |
 | 115 | Makai Lemon | WR | PHI | 10 |  | -27 |  |  | 91 | v1 pos #39 vs v2 pos #189 |
 | 116 | Jordan Love | QB | GB | 11 |  | -27 | -27 | +0 | 66 | ✓ agree (v1 pos #18, v2 pos #18) |
-| 117 | Tre Tucker | WR | LV | 13 |  | -27 | -22 | +5 | 184 | ✓ agree (v1 pos #40, v2 pos #39) |
+| 117 | Tre Tucker | WR | LV | 13 |  | -27 | -22 | +5 | 184 | ✓ agree (v1 pos #40, v2 pos #38) |
 | 118 | Bam Knight | RB | ARI | 14 |  | -29 | -28 | +1 | 669 | ✓ agree (v1 pos #40, v2 pos #40) |
-| 119 | DJ Moore | WR | BUF | 7 |  | -29 | -24 | +5 | 49 | ✓ agree (v1 pos #41, v2 pos #42) |
+| 119 | DJ Moore | WR | BUF | 7 |  | -29 | -24 | +5 | 49 | ✓ agree (v1 pos #41, v2 pos #41) |
 | 120 | Albert Okwuegbunam | TE | LV | 13 |  | -29 | -28 | +1 | 697 | ✓ agree (v1 pos #21, v2 pos #21) |
 | 121 | Chris Godwin Jr. | WR | TB | 10 |  | -30 | -31 | -0 | 88 | ✓ agree (v1 pos #42, v2 pos #44) |
 | 122 | Theo Johnson | TE | NYG | 8 |  | -31 | -39 | -8 | 144 | β says: QB EPA J.J. McCarthy -5.23 · RZ pass rate -4 · team pass rate -3.6 |
-| 123 | Kayshon Boutte | WR | HOU | 8 | O | -33 | -20 | +13 | 164 | β says: Out +6.56 · QB EPA C.J. Stroud +4.42 · moved NE→HOU +1.64 |
+| 123 | Kayshon Boutte | WR | HOU | 8 |  | -33 | -26 | +7 | 164 | ✓ agree (v1 pos #43, v2 pos #42) |
 | 124 | Chris Rodriguez Jr. | RB | JAX | 7 |  | -33 | -29 | +4 | 125 | ✓ agree (v1 pos #41, v2 pos #41) |
-| 125 | Michael Carter | RB | TEN | 9 |  | -34 | -36 | -2 | 660 | ✓ agree (v1 pos #42, v2 pos #44) |
-| 126 | C.J. Stroud | QB | HOU | 8 |  | -34 | -33 | +2 | 102 | ✓ agree (v1 pos #19, v2 pos #21) |
-| 127 | Sam Darnold | QB | SEA | 11 |  | -36 | -36 | +0 | 92 | ✓ agree (v1 pos #20, v2 pos #22) |
+| 125 | Michael Carter | RB | TEN | 9 |  | -34 | -36 | -2 | 660 | ✓ agree (v1 pos #42, v2 pos #43) |
+| 126 | C.J. Stroud | QB | HOU | 8 |  | -34 | -33 | +2 | 102 | ✓ agree (v1 pos #19, v2 pos #20) |
+| 127 | Sam Darnold | QB | SEA | 11 |  | -36 | -36 | +0 | 92 | ✓ agree (v1 pos #20, v2 pos #21) |
 | 128 | AJ Barner | TE | SEA | 11 |  | -36 | -38 | -2 | 126 | ✓ agree (v1 pos #23, v2 pos #25) |
 | 129 | Josh Downs | WR | KC | 5 |  | -36 | -22 | +14 | 111 | β says: QB EPA Patrick Mahomes +6.8 · team pass rate +3.2 · moved IND→KC +1.81 |
 | 130 | Jordan Addison | WR | MIN | 6 |  | -37 | -32 | +5 | 99 | ✓ agree (v1 pos #45, v2 pos #45) |
 | 131 | Theo Wease Jr. | WR | LAC | 7 |  | -37 | -29 | +7 | 666 | ✓ agree (v1 pos #46, v2 pos #43) |
 | 132 | Cade Otton | TE | TB | 10 |  | -37 | -34 | +3 | 148 | ✓ agree (v1 pos #24, v2 pos #22) |
 | 133 | Marquise Brown | WR | PHI | 10 |  | -37 | -45 | -8 | 685 | ✓ agree (v1 pos #47, v2 pos #49) |
-| 134 | Jawhar Jordan | RB | HOU | 8 |  | -37 | -36 | +1 | 643 | ✓ agree (v1 pos #43, v2 pos #45) |
+| 134 | Jawhar Jordan | RB | HOU | 8 |  | -37 | -36 | +1 | 643 | ✓ agree (v1 pos #43, v2 pos #44) |
 | 135 | Keon Coleman | WR | BUF | 7 |  | -38 | -37 | +2 | 206 | ✓ agree (v1 pos #48, v2 pos #46) |
-| 136 | Tyler Allgeier | RB | ARI | 14 |  | -41 | -38 | +3 | 89 | ✓ agree (v1 pos #44, v2 pos #46) |
-| 137 | Carson Wentz | QB | MIN | 6 | O | -41 | -30 | +11 | 633 | ✓ agree (v1 pos #21, v2 pos #19) |
-| 138 | Tyler Shough | QB | NO | 8 | O | -41 | -31 | +10 | 88 | ✓ agree (v1 pos #22, v2 pos #20) |
+| 136 | Tyler Allgeier | RB | ARI | 14 |  | -41 | -38 | +3 | 89 | ✓ agree (v1 pos #44, v2 pos #45) |
+| 137 | Carson Wentz | QB | MIN | 6 | Q | -41 | -36 | +4 | 633 | ✓ agree (v1 pos #21, v2 pos #22) |
+| 138 | Tyler Shough | QB | NO | 8 | O | -41 | -31 | +10 | 88 | ✓ agree (v1 pos #22, v2 pos #19) |
 | 139 | Justin Fields | QB | KC | 5 |  | -41 | -38 | +4 | 465 | ✓ agree (v1 pos #23, v2 pos #23) |
-| 140 | Blake Corum | RB | LAR | 11 |  | -41 | -35 | +6 | 68 | ✓ agree (v1 pos #45, v2 pos #43) |
+| 140 | Blake Corum | RB | LAR | 11 |  | -41 | -35 | +6 | 68 | ✓ agree (v1 pos #45, v2 pos #42) |
 | 141 | David Njoku | TE | LAC | 7 |  | -42 | -35 | +8 | 131 | ✓ agree (v1 pos #25, v2 pos #23) |
 | 142 | Luther Burden III | WR | CHI | 10 |  | -43 | -42 | +1 | 40 | ✓ agree (v1 pos #49, v2 pos #48) |
 | 143 | Jalen Coker | WR | CAR | 5 |  | -44 | -49 | -5 | 132 | ✓ agree (v1 pos #50, v2 pos #52) |
 | 144 | Bryce Young | QB | CAR | 5 |  | -46 | -46 | +0 | 130 | ✓ agree (v1 pos #24, v2 pos #24) |
 | 145 | Mack Hollins | WR | NE | 11 |  | -46 | -46 | -0 | 697 | ✓ agree (v1 pos #51, v2 pos #50) |
 | 146 | Pat Freiermuth | TE | PIT | 9 |  | -47 | -45 | +2 | 230 | ✓ agree (v1 pos #26, v2 pos #28) |
-| 147 | T.J. Hockenson | TE | MIN | 6 |  | -48 | -44 | +4 | 128 | ✓ agree (v1 pos #27, v2 pos #27) |
-| 148 | Isiah Pacheco | RB | DET | 6 | O | -49 | -32 | +18 | 151 | β says: Out +9.88 · 2 dome playoff wks +3 · moved KC→DET +2.47 |
+| 147 | T.J. Hockenson | TE | MIN | 6 | Q | -48 | -43 | +5 | 128 | ✓ agree (v1 pos #27, v2 pos #27) |
+| 148 | Isiah Pacheco | RB | DET | 6 | Q | -49 | -40 | +9 | 151 | ✓ agree (v1 pos #46, v2 pos #46) |
 | 149 | J.J. McCarthy | QB | NYG | 8 |  | -50 | -46 | +4 | 224 | ✓ agree (v1 pos #25, v2 pos #25) |
 | 150 | Devin Neal | RB | WAS | 7 |  | -50 | -46 | +4 | 169 | ✓ agree (v1 pos #47, v2 pos #47) |
 | 151 | Aaron Rodgers | QB | PIT | 9 |  | -51 | -51 | +0 | 186 | ✓ agree (v1 pos #26, v2 pos #26) |
 | 152 | Rashid Shaheed | WR | SEA | 11 |  | -52 | -54 | -2 | 150 | ✓ agree (v1 pos #52, v2 pos #53) |
 | 153 | Chig Okonkwo | TE | WAS | 7 |  | -52 | -60 | -8 | 137 | ✓ agree (v1 pos #28, v2 pos #31) |
 | 154 | Greg Dulcich | TE | MIA | 6 |  | -52 | -54 | -2 | 230 | ✓ agree (v1 pos #29, v2 pos #30) |
-| 155 | Austin Ekeler | RB | WAS | 7 |  | -52 | -51 | +2 | 632 | ✓ agree (v1 pos #48, v2 pos #49) |
-| 156 | Justice Hill | RB | BAL | 13 | Q | -53 | -50 | +3 | 220 | ✓ agree (v1 pos #49, v2 pos #48) |
+| 155 | Austin Ekeler | RB | WAS | 7 |  | -52 | -51 | +2 | 632 | ✓ agree (v1 pos #48, v2 pos #48) |
+| 156 | Justice Hill | RB | BAL | 13 |  | -53 | -52 | +1 | 220 | ✓ agree (v1 pos #49, v2 pos #49) |
 | 157 | Tyler Higbee | TE | LAR | 11 |  | -55 | -35 | +20 | 652 | β says: QB EPA Matthew Stafford +10 · team offense +5.8 · 1 dome playoff wks +1.5 |
 | 158 | Mark Andrews | TE | BAL | 13 |  | -55 | -70 | -14 | 96 | ✓ agree (v1 pos #31, v2 pos #34) |
 | 159 | Devin Singletary | RB | NYG | 8 |  | -57 | -55 | +2 | 660 | ✓ agree (v1 pos #50, v2 pos #50) |
 | 160 | Jalen McMillan | WR | TB | 10 |  | -57 | -57 | -0 | 165 | ✓ agree (v1 pos #53, v2 pos #54) |
 | 161 | Ryan Flournoy | WR | DAL | 14 |  | -57 | -39 | +19 | 199 | β says: QB EPA Dak Prescott +10 · team offense +3.92 · team pass rate +2.3 |
-| 162 | Cooper Kupp | WR | SEA | 11 |  | -58 | -60 | -3 | 196 | ✓ agree (v1 pos #55, v2 pos #55) |
-| 163 | Tory Horton | WR | SEA | 11 |  | -58 | -61 | -4 | 199 | ✓ agree (v1 pos #56, v2 pos #56) |
+| 162 | Cooper Kupp | WR | SEA | 11 |  | -58 | -60 | -3 | 196 | ✓ agree (v1 pos #55, v2 pos #56) |
+| 163 | Tory Horton | WR | SEA | 11 |  | -58 | -61 | -4 | 199 | ✓ agree (v1 pos #56, v2 pos #57) |
 | 164 | Devaughn Vele | WR | NO | 8 |  | -58 | -63 | -5 | 209 | ✓ agree (v1 pos #57, v2 pos #58) |
 | 165 | Elic Ayomanor | WR | TEN | 9 |  | -60 | -66 | -6 | 185 | ✓ agree (v1 pos #58, v2 pos #59) |
 | 166 | Xavier Worthy | WR | KC | 5 |  | -61 | -48 | +12 | 122 | β says: QB EPA Patrick Mahomes +6.8 · team pass rate +3.2 · 1 dome playoff wks +1.5 |
@@ -196,18 +196,18 @@ Not a new ranking — the same logic the app runs, in a table.
 | 170 | Mason Taylor | TE | NYJ | 13 |  | -62 | -75 | -13 | 138 | β says: QB EPA Geno Smith -5.86 · team offense -5.08 · RZ pass rate -1.9 |
 | 171 | Marcus Mariota | QB | WAS | 7 |  | -63 | -62 | +2 | 508 | ✓ agree (v1 pos #27, v2 pos #27) |
 | 172 | Ty Johnson | RB | BUF | 7 |  | -63 | -59 | +4 | 534 | ✓ agree (v1 pos #53, v2 pos #52) |
-| 173 | Darius Slayton | WR | IND | 13 |  | -66 | -62 | +4 | 541 | β says: RZ pass rate -4.05 · moved NYG→IND +3.3 · team offense +2.88 |
+| 173 | Darius Slayton | WR | MIN | 6 |  | -66 | -59 | +7 | 541 | β says: RZ pass rate -4.05 · moved NYG→MIN +3.3 · 2 dome playoff wks +3 |
 | 174 | Evan Engram | TE | DEN | 10 |  | -67 | -54 | +13 | 462 | β says: QB EPA Bo Nix +6.66 · team pass rate +2.3 · team offense +2 |
 | 175 | Dawson Knox | TE | BUF | 7 |  | -68 | -66 | +2 | 684 | ✓ agree (v1 pos #34, v2 pos #33) |
 | 176 | Calvin Ridley | WR | TEN | 9 |  | -69 | -76 | -8 | 180 | β says: QB EPA Cam Ward -10 · team offense -6.4 · team pass rate +5.6 |
 | 177 | Jaylen Wright | RB | MIA | 6 | Q | -69 | -67 | +2 | 174 | ✓ agree (v1 pos #54, v2 pos #54) |
 | 178 | Noah Fant | TE | NO | 8 |  | -70 | -71 | -1 | 642 | ✓ agree (v1 pos #35, v2 pos #35) |
-| 179 | Samaje Perine | RB | CIN | 6 |  | -71 | -71 | -0 | 456 | ✓ agree (v1 pos #55, v2 pos #56) |
+| 179 | Samaje Perine | RB | CIN | 6 | Q | -71 | -69 | +2 | 456 | ✓ agree (v1 pos #55, v2 pos #56) |
 | 180 | Emanuel Wilson | RB | SEA | 11 |  | -71 | -67 | +5 | 161 | ✓ agree (v1 pos #56, v2 pos #53) |
-| 181 | Kevin Austin Jr. | WR | NO | 8 |  | -71 | -76 | -5 | 999 | β says: team offense -3.52 · RZ pass rate -2.9 · team pass rate +2.7 |
+| 181 | Kevin Austin Jr. | WR | NO | 8 |  | -71 | -76 | -5 | 999 | ✓ agree (v1 pos #63, v2 pos #66) |
 | 182 | Geno Smith | QB | NYJ | 13 |  | -71 | -68 | +4 | 210 | ✓ agree (v1 pos #28, v2 pos #28) |
 | 183 | Sean Tucker | RB | TB | 10 |  | -72 | -72 | -0 | 155 | ✓ agree (v1 pos #57, v2 pos #57) |
-| 184 | Tua Tagovailoa | QB | ATL | 11 |  | -75 | -72 | +4 | 237 | ✓ agree (v1 pos #29, v2 pos #30) |
+| 184 | Tua Tagovailoa | QB | ATL | 11 |  | -75 | -72 | +4 | 237 | ✓ agree (v1 pos #29, v2 pos #29) |
 | 185 | Mike Gesicki | TE | CIN | 6 |  | -75 | -61 | +14 | 396 | β says: team pass rate +7.5 · QB EPA Joe Burrow +3.88 · RZ pass rate +2.95 |
 | 186 | Sterling Shepard | WR | NYJ | 13 |  | -76 | -87 | -11 | 277 | β says: QB EPA Geno Smith -5.86 · team offense -5.08 · moved TB→NYJ +3.81 |
 | 187 | Raheim Sanders | RB | CLE | 11 |  | -77 | -83 | -6 | 690 | ✓ agree (v1 pos #58, v2 pos #60) |
@@ -216,26 +216,26 @@ Not a new ranking — the same logic the app runs, in a table.
 | 190 | Michael Mayer | TE | LV | 13 |  | -79 | -78 | +1 | 418 | ✓ agree (v1 pos #38, v2 pos #39) |
 | 191 | Darnell Washington | TE | PIT | 9 |  | -80 | -78 | +2 | 471 | ✓ agree (v1 pos #39, v2 pos #38) |
 | 192 | Shedeur Sanders | QB | CLE | 11 |  | -80 | -80 | +0 | 227 | ✓ agree (v1 pos #30, v2 pos #32) |
-| 193 | Malik Willis | QB | MIA | 6 |  | -81 | -77 | +4 | 122 | ✓ agree (v1 pos #31, v2 pos #31) |
+| 193 | Malik Willis | QB | MIA | 6 |  | -81 | -77 | +4 | 122 | ✓ agree (v1 pos #31, v2 pos #30) |
 | 194 | Tez Johnson | WR | TB | 10 |  | -81 | -81 | -0 | 674 | β says: team pass rate -0.6 · QB EPA Baker Mayfield +0.45 · team offense -0.36 |
-| 195 | Xavier Hutchinson | WR | HOU | 8 | Q | -82 | -74 | +8 | 679 | ✓ agree (v1 pos #66, v2 pos #64) |
+| 195 | Xavier Hutchinson | WR | HOU | 8 |  | -82 | -77 | +5 | 679 | ✓ agree (v1 pos #66, v2 pos #68) |
 | 196 | Kendre Miller | RB | DAL | 14 |  | -83 | -74 | +9 | 180 | ✓ agree (v1 pos #60, v2 pos #59) |
 | 197 | Andrei Iosivas | WR | CIN | 6 |  | -83 | -68 | +15 | 503 | β says: team pass rate +7.5 · QB EPA Joe Burrow +3.88 · RZ pass rate +2.95 |
-| 198 | Olamide Zaccheaus | WR | ATL | 11 | O | -84 | -76 | +8 | 698 | ✓ agree (v1 pos #68, v2 pos #67) |
+| 198 | Olamide Zaccheaus | WR | ATL | 11 |  | -84 | -86 | -2 | 698 | β says: moved CHI→ATL +4.18 · RZ pass rate -2.85 · team pass rate -1.9 |
 | 199 | DeMario Douglas | WR | NE | 11 |  | -84 | -84 | -0 | 484 | β says: team offense +6.36 · RZ pass rate -3.65 · team pass rate -2.8 |
 | 200 | Mac Jones | QB | SF | 8 |  | -84 | -83 | +2 | 403 | ✓ agree (v1 pos #32, v2 pos #33) |
 | 201 | Isaiah Likely | TE | NYG | 8 |  | -85 | -92 | -7 | 105 | ✓ agree (v1 pos #40, v2 pos #43) |
 | 202 | Pat Bryant | WR | DEN | 10 |  | -86 | -72 | +13 | 172 | β says: QB EPA Bo Nix +6.66 · team pass rate +2.3 · team offense +2 |
 | 203 | Jameis Winston | QB | NYG | 8 |  | -86 | -85 | +2 | 468 | ✓ agree (v1 pos #33, v2 pos #34) |
-| 204 | Jalen Nailor | WR | LV | 13 |  | -86 | -81 | +6 | 171 | ✓ agree (v1 pos #71, v2 pos #72) |
+| 204 | Jalen Nailor | WR | LV | 13 |  | -86 | -81 | +6 | 171 | ✓ agree (v1 pos #71, v2 pos #70) |
 | 205 | Joe Flacco | QB | CIN | 6 |  | -86 | -86 | +0 | 493 | ✓ agree (v1 pos #34, v2 pos #35) |
-| 206 | Jake Browning | QB | LAC | 7 | O | -87 | -70 | +17 | 640 | β says: Out +10 · moved CIN→LAC +4.34 · 2 dome playoff wks +3 |
+| 206 | Jake Browning | QB | LAC | 7 |  | -87 | -80 | +7 | 640 | β says: moved CIN→LAC +4.34 · 2 dome playoff wks +3 |
 | 207 | Adonai Mitchell | WR | NYJ | 13 |  | -88 | -102 | -15 | 162 | β says: QB EPA Geno Smith -5.86 · team offense -5.08 · RZ pass rate -1.9 |
-| 208 | Greg Dortch | WR | BUF | 7 |  | -88 | -82 | +6 | 585 | ✓ agree (v1 pos #73, v2 pos #75) |
+| 208 | Greg Dortch | WR | BUF | 7 |  | -88 | -82 | +6 | 585 | ✓ agree (v1 pos #73, v2 pos #73) |
 | 209 | John Metchie III | WR | CAR | 5 |  | -89 | -90 | -1 | 697 | β says: moved NYJ→CAR +4.44 · QB EPA Bryce Young -1.86 · team pass rate -1.7 |
 | 210 | Braelon Allen | RB | NYJ | 13 |  | -90 | -94 | -4 | 135 | β says: team offense -3.81 |
 | 211 | Isaiah Davis | RB | NYJ | 13 |  | -90 | -94 | -4 | 518 | β says: team offense -3.81 |
-| 212 | Darnell Mooney | WR | NYG | 8 | O | -90 | -85 | +5 | 194 | ✓ agree (v1 pos #75, v2 pos #77) |
+| 212 | Darnell Mooney | WR | NYG | 8 | Q | -90 | -92 | -2 | 194 | β says: QB EPA J.J. McCarthy -5.23 · moved ATL→NYG +4.51 · RZ pass rate -4 |
 | 213 | Shane Zylstra | TE | NE | 11 |  | -91 | -86 | +4 | 677 | ✓ agree (v1 pos #41, v2 pos #42) |
 | 214 | Jaret Patterson | RB | DEN | 10 |  | -91 | -83 | +8 | 633 | ✓ agree (v1 pos #63, v2 pos #61) |
 | 215 | Keaton Mitchell | RB | LAC | 7 |  | -91 | -84 | +7 | 148 | ✓ agree (v1 pos #64, v2 pos #62) |
@@ -243,7 +243,7 @@ Not a new ranking — the same logic the app runs, in a table.
 | 217 | Cam Ward | QB | TEN | 9 |  | -92 | -91 | +2 | 116 | ✓ agree (v1 pos #36, v2 pos #36) |
 | 218 | Jordyn Tyson | WR | NO | 8 |  | -93 |  |  | 62 | v1 pos #77 vs v2 pos #190 |
 | 219 | Denzel Boston | WR | CLE | 11 |  | -93 |  |  | 153 | v1 pos #78 vs v2 pos #191 |
-| 220 | Carnell Tate | WR | TEN | 9 | O | -93 |  |  | 61 | v1 pos #79 vs v2 pos #192 |
+| 220 | Carnell Tate | WR | TEN | 9 | Q | -93 |  |  | 61 | v1 pos #79 vs v2 pos #192 |
 | 221 | Omar Cooper Jr. | WR | NYJ | 13 |  | -93 |  |  | 151 | v1 pos #80 vs v2 pos #193 |
 | 222 | Jaydon Blue | RB | NO | 8 |  | -94 | -87 | +7 | 189 | ✓ agree (v1 pos #65, v2 pos #63) |
 | 223 | Shedrick Jackson | WR | ARI | 14 |  | -95 | -73 | +22 | 587 | β says: team pass rate +9.1 · RZ pass rate +7.1 · moved LV→ARI +4.75 |
@@ -259,40 +259,40 @@ Not a new ranking — the same logic the app runs, in a table.
 | 233 | Austin Hooper | TE | ATL | 11 |  | -98 | -99 | -1 | 430 | ✓ agree (v1 pos #45, v2 pos #46) |
 | 234 | Marvin Mims Jr. | WR | DEN | 10 |  | -98 | -85 | +13 | 192 | β says: QB EPA Bo Nix +6.66 · team pass rate +2.3 · team offense +2 |
 | 235 | Van Jefferson | WR | WAS | 7 |  | -98 | -105 | -6 | 634 | β says: RZ pass rate -7.25 · team pass rate -5.5 · moved TEN→WAS +4.92 |
-| 236 | Cedric Tillman | WR | NO | 8 |  | -98 | -98 | +0 | 667 | ✓ agree (v1 pos #87, v2 pos #87) |
+| 236 | Cedric Tillman | WR | NO | 8 |  | -98 | -98 | +0 | 667 | ✓ agree (v1 pos #87, v2 pos #84) |
 | 237 | Ja'Tavion Sanders | TE | CAR | 5 |  | -99 | -105 | -5 | 576 | β says: QB EPA Bryce Young -1.86 · team pass rate -1.7 · team offense -1.56 |
-| 238 | Lil'Jordan Humphrey | WR | DEN | 10 | O | -99 | -76 | +23 | 630 | β says: Out +10 · QB EPA Bo Nix +6.66 · team pass rate +2.3 |
+| 238 | Lil'Jordan Humphrey | WR | DEN | 10 |  | -99 | -86 | +13 | 630 | β says: QB EPA Bo Nix +6.66 · team pass rate +2.3 · team offense +2 |
 | 239 | Brian Robinson | RB | ATL | 11 |  | -101 | -97 | +4 | 80 | ✓ agree (v1 pos #68, v2 pos #68) |
-| 240 | Tank Bigsby | RB | PHI | 10 |  | -103 | -102 | +1 | 147 | ✓ agree (v1 pos #69, v2 pos #72) |
+| 240 | Tank Bigsby | RB | PHI | 10 |  | -103 | -102 | +1 | 147 | ✓ agree (v1 pos #69, v2 pos #71) |
 | 241 | Tommy Tremble | TE | CAR | 5 |  | -103 | -109 | -5 | 597 | β says: QB EPA Bryce Young -1.86 · team pass rate -1.7 · team offense -1.56 |
 | 242 | Jonnu Smith | TE | GB | 11 |  | -103 | -93 | +10 | 695 | β says: QB EPA Jordan Love +10 · moved PIT→GB +5.17 · RZ pass rate -5 |
-| 243 | Matthew Golden | WR | GB | 11 |  | -104 | -100 | +5 | 118 | ✓ agree (v1 pos #89, v2 pos #88) |
+| 243 | Matthew Golden | WR | GB | 11 |  | -104 | -100 | +5 | 118 | β says: QB EPA Jordan Love +10 · RZ pass rate -5 · team pass rate -4.7 |
 | 244 | Tyrod Taylor | QB | GB | 11 |  | -105 | -99 | +5 | 611 | ✓ agree (v1 pos #38, v2 pos #38) |
-| 245 | Ray Davis | RB | BUF | 7 |  | -105 | -101 | +4 | 167 | ✓ agree (v1 pos #70, v2 pos #71) |
+| 245 | Ray Davis | RB | BUF | 7 |  | -105 | -101 | +4 | 167 | ✓ agree (v1 pos #70, v2 pos #70) |
 | 246 | Isaiah Hodgins | WR | PIT | 9 |  | -106 | -97 | +8 |  | β says: moved NYG→PIT +5.28 · team pass rate +2.5 · RZ pass rate -1.6 |
-| 247 | Jerome Ford | RB | ARI | 14 |  | -107 | -100 | +6 | 637 | ✓ agree (v1 pos #71, v2 pos #70) |
+| 247 | Jerome Ford | RB | ARI | 14 |  | -107 | -100 | +6 | 637 | ✓ agree (v1 pos #71, v2 pos #69) |
 | 248 | Jackson Hawes | TE | BUF | 7 |  | -107 | -105 | +2 | 614 | ✓ agree (v1 pos #49, v2 pos #52) |
 | 249 | Roman Wilson | WR | PIT | 9 |  | -107 | -105 | +2 | 688 | ✓ agree (v1 pos #91, v2 pos #91) |
 | 250 | Jahdae Walker | WR | CHI | 10 |  | -108 | -107 | +1 | 664 | ✓ agree (v1 pos #92, v2 pos #93) |
-| 251 | Ollie Gordon II | RB | MIA | 6 | O | -109 | -100 | +9 | 385 | ✓ agree (v1 pos #72, v2 pos #69) |
+| 251 | Ollie Gordon II | RB | MIA | 6 | Q | -109 | -107 | +3 | 385 | ✓ agree (v1 pos #72, v2 pos #74) |
 | 252 | Kirk Cousins | QB | MIN | 6 |  | -111 | -102 | +9 | 260 | ✓ agree (v1 pos #39, v2 pos #39) |
-| 253 | Tre Harris | WR | LAC | 7 | O | -111 | -95 | +16 | 179 | β says: Out +10 · 2 dome playoff wks +3 · QB EPA Justin Herbert +2.43 |
+| 253 | Tre Harris | WR | LAC | 7 | Q | -111 | -102 | +9 | 179 | β says: Questionable +3.32 · 2 dome playoff wks +3 · QB EPA Justin Herbert +2.43 |
 | 254 | Tyler Johnson | WR | NYJ | 13 |  | -112 | -127 | -15 | 280 | β says: QB EPA Geno Smith -5.86 · team offense -5.08 · RZ pass rate -1.9 |
-| 255 | Nate Carter | RB | KC | 5 |  | -113 | -104 | +8 | 609 | ✓ agree (v1 pos #73, v2 pos #73) |
+| 255 | Nate Carter | RB | KC | 5 |  | -113 | -104 | +8 | 609 | ✓ agree (v1 pos #73, v2 pos #72) |
 | 256 | Davis Mills | QB | HOU | 8 |  | -113 | -111 | +2 | 543 | ✓ agree (v1 pos #40, v2 pos #40) |
-| 257 | Tyrell Shavers | WR | BUF | 7 |  | -113 | -112 | +2 | 519 | ✓ agree (v1 pos #95, v2 pos #98) |
+| 257 | Tyrell Shavers | WR | BUF | 7 |  | -113 | -112 | +2 | 519 | ✓ agree (v1 pos #95, v2 pos #97) |
 | 258 | Rashod Bateman | WR | BAL | 13 |  | -114 | -128 | -14 | 203 | β says: team pass rate -8.3 · RZ pass rate -7.45 · team offense +1.36 |
-| 259 | David Sills | WR | TB | 10 |  | -114 | -108 | +6 | 405 | ✓ agree (v1 pos #97, v2 pos #96) |
-| 260 | Ameer Abdullah | RB | JAX | 7 |  | -114 | -106 | +8 | 599 | ✓ agree (v1 pos #74, v2 pos #74) |
-| 261 | Antonio Williams | WR | WAS | 7 |  | -115 |  |  | 156 | v1 pos #98 vs v2 pos #194 |
-| 262 | Jared Wayne | WR | MIA | 6 | Q | -115 | -108 | +7 | 682 | β says: moved HOU→MIA +5.77 · Questionable +3.46 · QB EPA Malik Willis +2.56 |
+| 259 | David Sills | WR | TB | 10 |  | -114 | -108 | +6 | 405 | ✓ agree (v1 pos #97, v2 pos #95) |
+| 260 | Ameer Abdullah | RB | JAX | 7 |  | -114 | -106 | +8 | 599 | ✓ agree (v1 pos #74, v2 pos #73) |
+| 261 | Antonio Williams | WR | WAS | 7 | Q | -115 |  |  | 156 | v1 pos #98 vs v2 pos #194 |
+| 262 | Jared Wayne | WR | MIA | 6 |  | -115 | -112 | +4 | 682 | ✓ agree (v1 pos #99, v2 pos #98) |
 | 263 | Elijah Higgins | TE | ARI | 14 |  | -116 | -99 | +17 | 668 | β says: team pass rate +9.1 · RZ pass rate +7.1 · 1 dome playoff wks +1.5 |
-| 264 | Brandin Cooks | WR | SF | 8 | O | -116 | -91 | +24 | 587 | β says: Out +10 · QB EPA Brock Purdy +6.15 · moved BUF→SF +5.78 |
-| 265 | Tim Patrick | WR | NYJ | 13 | O | -116 | -115 | +1 | 573 | ✓ agree (v1 pos #101, v2 pos #100) |
+| 264 | Brandin Cooks | WR | SF | 8 |  | -116 | -101 | +14 | 587 | β says: QB EPA Brock Purdy +6.15 · moved BUF→SF +5.78 · team offense +3.52 |
+| 265 | Tim Patrick | WR | NYJ | 13 |  | -116 | -125 | -9 | 573 | β says: QB EPA Geno Smith -5.86 · moved JAX→NYJ +5.79 · team offense -5.08 |
 | 266 | Scott Matlock | RB | LAC | 7 |  | -116 | -114 | +2 |  | ✓ agree (v1 pos #75, v2 pos #76) |
 | 267 | Demarcus Robinson | WR | SF | 8 |  | -116 | -107 | +9 | 679 | β says: QB EPA Brock Purdy +6.15 · team offense +3.52 · RZ pass rate -2.15 |
 | 268 | Adam Trautman | TE | DEN | 10 |  | -116 | -103 | +13 | 675 | ✓ agree (v1 pos #51, v2 pos #49) |
-| 269 | Mitchell Tinsley | WR | CIN | 6 | O | -116 | -92 | +24 | 608 | β says: Out +10 · team pass rate +7.5 · QB EPA Joe Burrow +3.88 |
+| 269 | Mitchell Tinsley | WR | CIN | 6 |  | -116 | -102 | +14 | 608 | β says: team pass rate +7.5 · QB EPA Joe Burrow +3.88 · RZ pass rate +2.95 |
 | 270 | Kalif Raymond | WR | CHI | 10 |  | -117 | -110 | +6 | 645 | β says: moved DET→CHI +5.84 · RZ pass rate -4.7 · QB EPA Caleb Williams +4.37 |
 | 271 | Tutu Atwell | WR | LAR | 11 |  | -117 | -98 | +20 | 691 | β says: QB EPA Matthew Stafford +10 · team offense +5.8 · 1 dome playoff wks +1.5 |
 | 272 | Mitchell Evans | TE | CAR | 5 |  | -117 | -123 | -5 | 567 | β says: QB EPA Bryce Young -1.86 · team pass rate -1.7 · team offense -1.56 |
@@ -301,23 +301,23 @@ Not a new ranking — the same logic the app runs, in a table.
 | 275 | Chris Moore | WR | BAL | 13 |  | -119 | -128 | -8 | 999 | β says: team pass rate -8.3 · RZ pass rate -7.45 · moved WAS→BAL +5.97 |
 | 276 | Michael Bandy | WR | DEN | 10 |  | -120 | -107 | +13 | 519 | β says: QB EPA Bo Nix +6.66 · team pass rate +2.3 · team offense +2 |
 | 277 | Cade Stover | TE | HOU | 8 |  | -120 | -115 | +5 | 683 | ✓ agree (v1 pos #54, v2 pos #55) |
-| 278 | Kenyon Sadiq | TE | NYJ | 13 |  | -120 |  |  | 109 | v1 pos #55 vs v2 pos #108 |
+| 278 | Kenyon Sadiq | TE | NYJ | 13 |  | -120 |  |  | 109 | v1 pos #55 vs v2 pos #107 |
 | 279 | Terrell Jennings | RB | NE | 11 |  | -120 | -116 | +5 | 454 | ✓ agree (v1 pos #77, v2 pos #78) |
 | 280 | Jalen Tolbert | WR | MIA | 6 |  | -121 | -117 | +4 | 617 | β says: moved DAL→MIA +6.04 · QB EPA Malik Willis +2.56 · RZ pass rate -2 |
 | 281 | Nicholas Singleton | RB | TEN | 9 |  | -121 |  |  | 167 | v1 pos #78 vs v2 pos #119 |
-| 282 | Treylon Burks | WR | WAS | 7 | D | -122 | -123 | -1 | 679 | ✓ agree (v1 pos #109, v2 pos #107) |
+| 282 | Treylon Burks | WR | WAS | 7 | D | -122 | -123 | -1 | 679 | β says: Doubtful +10 · RZ pass rate -7.25 · team pass rate -5.5 |
 | 283 | Ben Sinnott | TE | WAS | 7 |  | -122 | -133 | -11 | 672 | β says: RZ pass rate -7.25 · team pass rate -5.5 · 1 dome playoff wks +1.5 |
 | 284 | Marquez Valdes-Scantling | WR | DAL | 14 |  | -123 | -98 | +25 | 630 | β says: QB EPA Dak Prescott +10 · moved PIT→DAL +6.15 · team offense +3.92 |
 | 285 | Xavier Restrepo | WR | TEN | 9 |  | -123 | -131 | -8 | 633 | β says: QB EPA Cam Ward -10 · team offense -6.4 · team pass rate +5.6 |
-| 286 | Ty Simpson | QB | LAR | 11 | O | -124 |  |  | 242 | v1 pos #41 vs v2 pos #71 |
+| 286 | Ty Simpson | QB | LAR | 11 |  | -124 |  |  | 242 | v1 pos #41 vs v2 pos #71 |
 | 287 | Jakobie Keeney-James | WR | PIT | 9 |  | -124 | -116 | +8 | 700 | β says: moved GB→PIT +6.2 · team pass rate +2.5 · RZ pass rate -1.6 |
 | 288 | Corey Kiner | RB | NE | 11 |  | -124 | -113 | +11 | 487 | β says: moved ARI→NE +6.2 · team offense +4.77 |
 | 289 | Kyle Williams | WR | NE | 11 |  | -124 | -124 | -0 | 195 | β says: team offense +6.36 · RZ pass rate -3.65 · team pass rate -2.8 |
-| 290 | Isaiah Bond | WR | CLE | 11 | O | -125 | -127 | -2 | 683 | ✓ agree (v1 pos #114, v2 pos #111) |
+| 290 | Isaiah Bond | WR | CLE | 11 |  | -125 | -137 | -12 | 683 | β says: team offense -7.6 · QB EPA Shedeur Sanders -5.66 · team pass rate +2.2 |
 | 291 | Tyler Badie | RB | DEN | 10 |  | -126 | -123 | +3 | 643 | ✓ agree (v1 pos #80, v2 pos #80) |
-| 292 | Eli Stowers | TE | PHI | 10 | Q | -126 |  |  | 140 | v1 pos #57 vs v2 pos #109 |
+| 292 | Eli Stowers | TE | PHI | 10 | Q | -126 |  |  | 140 | v1 pos #57 vs v2 pos #108 |
 | 293 | James Mitchell | TE | DAL | 14 |  | -126 | -101 | +25 | 577 | β says: QB EPA Dak Prescott +10 · moved CAR→DAL +6.32 · team offense +3.92 |
-| 294 | Tahj Washington | WR | PHI | 10 |  | -127 | -130 | -3 | 657 | ✓ agree (v1 pos #115, v2 pos #117) |
+| 294 | Tahj Washington | WR | PHI | 10 |  | -127 | -130 | -3 | 657 | ✓ agree (v1 pos #115, v2 pos #116) |
 | 295 | Jahan Dotson | WR | ATL | 11 |  | -127 | -126 | +0 | 508 | β says: moved PHI→ATL +6.33 · RZ pass rate -2.85 · team pass rate -1.9 |
 | 296 | Tyler Conklin | TE | DET | 6 |  | -127 | -104 | +23 | 645 | β says: QB EPA Jared Goff +10 · moved LAC→DET +6.36 · team offense +3.28 |
 | 297 | Nate Adkins | TE | DEN | 10 |  | -128 | -115 | +13 | 628 | β says: QB EPA Bo Nix +6.66 · team pass rate +2.3 · team offense +2 |
@@ -331,18 +331,18 @@ Not a new ranking — the same logic the app runs, in a table.
 | 305 | Drew Sample | TE | CIN | 6 |  | -131 | -117 | +14 | 644 | β says: team pass rate +7.5 · QB EPA Joe Burrow +3.88 · RZ pass rate +2.95 |
 | 306 | Zamir White | RB | NO | 8 |  | -131 | -125 | +5 | 632 | ✓ agree (v1 pos #83, v2 pos #81) |
 | 307 | DJ Giddens | RB | IND | 13 |  | -131 | -129 | +2 | 503 | ✓ agree (v1 pos #84, v2 pos #83) |
-| 308 | Casey Washington | WR | CAR | 5 |  | -131 | -130 | +1 | 688 | ✓ agree (v1 pos #118, v2 pos #119) |
+| 308 | Casey Washington | WR | CAR | 5 |  | -131 | -130 | +1 | 688 | ✓ agree (v1 pos #118, v2 pos #118) |
 | 309 | Scott Miller | WR | CHI | 10 |  | -132 | -125 | +7 | 549 | β says: moved PIT→CHI +6.59 · RZ pass rate -4.7 · QB EPA Caleb Williams +4.37 |
 | 310 | Dare Ogunbowale | RB | HOU | 8 |  | -132 | -131 | +1 | 662 | ✓ agree (v1 pos #85, v2 pos #85) |
-| 311 | Darius Cooper | WR | PHI | 10 | O | -132 | -132 | +0 | 658 | ✓ agree (v1 pos #120, v2 pos #121) |
-| 312 | Jack Bech | WR | LV | 13 | O | -132 | -121 | +11 | 208 | β says: Out +10 · team offense -8.6 · team pass rate +4.4 |
+| 311 | Darius Cooper | WR | PHI | 10 | Q | -132 | -138 | -6 | 658 | β says: RZ pass rate -6.7 · Questionable +3.96 · team pass rate -3.5 |
+| 312 | Jack Bech | WR | LV | 13 | Q | -132 | -127 | +5 | 208 | β says: team offense -8.6 · team pass rate +4.4 · Questionable +3.96 |
 | 313 | AJ Dillon | RB | PHI | 10 |  | -132 | -131 | +1 | 688 | ✓ agree (v1 pos #86, v2 pos #86) |
 | 314 | Isaiah Williams | WR | NYJ | 13 |  | -132 | -147 | -15 | 650 | β says: QB EPA Geno Smith -5.86 · team offense -5.08 · RZ pass rate -1.9 |
 | 315 | Xavier Smith | WR | LAR | 11 |  | -132 | -113 | +19 | 551 | β says: QB EPA Matthew Stafford +10 · team offense +5.8 · 1 dome playoff wks +1.5 |
 | 316 | Grant Calcaterra | TE | PHI | 10 |  | -133 | -143 | -10 | 668 | β says: RZ pass rate -6.7 · team pass rate -3.5 · team offense +1.04 |
-| 317 | Keleki Latu | TE | BUF | 7 | O | -133 | -122 | +12 | 627 | β says: Out +10 · QB EPA Josh Allen +7.59 · team pass rate -6 |
-| 318 | Luke Farrell | TE | SF | 8 |  | -134 | -126 | +9 | 491 | ✓ agree (v1 pos #68, v2 pos #65) |
-| 319 | Josh Johnson | QB | ARI | 14 | O | -135 | -117 | +18 | 544 | ✓ agree (v1 pos #42, v2 pos #41) |
+| 317 | Keleki Latu | TE | BUF | 7 | Q | -133 | -128 | +6 | 627 | ✓ agree (v1 pos #67, v2 pos #65) |
+| 318 | Luke Farrell | TE | SF | 8 |  | -134 | -126 | +9 | 491 | β says: QB EPA Brock Purdy +6.15 · team offense +3.52 · RZ pass rate -2.15 |
+| 319 | Josh Johnson | QB | ARI | 14 |  | -135 | -127 | +8 | 544 | ✓ agree (v1 pos #42, v2 pos #41) |
 | 320 | Rasheen Ali | RB | BAL | 13 |  | -136 | -135 | +1 | 682 | ✓ agree (v1 pos #87, v2 pos #89) |
 | 321 | John FitzPatrick | TE | KC | 5 |  | -137 | -118 | +19 | 392 | β says: moved GB→KC +6.83 · QB EPA Patrick Mahomes +6.8 · team pass rate +3.2 |
 | 322 | KC Concepcion | WR | CLE | 11 |  | -137 |  |  | 111 | v1 pos #124 vs v2 pos #196 |
@@ -350,7 +350,7 @@ Not a new ranking — the same logic the app runs, in a table.
 | 324 | LeQuint Allen Jr. | RB | JAX | 7 | Q | -137 | -131 | +7 | 510 | β says: Questionable +4.12 · 1 dome playoff wks +1.5 · team offense +0.93 |
 | 325 | Dante Pettis | WR | SF | 8 | Q | -137 | -118 | +20 | 524 | β says: moved NO→SF +6.87 · QB EPA Brock Purdy +6.15 · Questionable +4.12 |
 | 326 | Adam Thielen | WR | MIN | 6 |  | -138 | -128 | +10 | 163 | β says: moved PIT→MIN +6.89 · team offense -4.6 · RZ pass rate +3.15 |
-| 327 | Jamari Thrash | WR | TEN | 9 |  | -140 | -140 | -1 | 240 | ✓ agree (v1 pos #127, v2 pos #126) |
+| 327 | Jamari Thrash | WR | TEN | 9 |  | -140 | -140 | -1 | 240 | ✓ agree (v1 pos #127, v2 pos #125) |
 | 328 | Will Shipley | RB | PHI | 10 | Q | -140 | -135 | +5 | 686 | ✓ agree (v1 pos #89, v2 pos #88) |
 | 329 | Konata Mumpfield | WR | LAR | 11 |  | -141 | -121 | +20 | 678 | β says: QB EPA Matthew Stafford +10 · team offense +5.8 · 1 dome playoff wks +1.5 |
 | 330 | Stone Smartt | TE | NO | 8 | O | -141 | -129 | +12 | 545 | β says: Out +10 · moved NYJ→NO +7.05 · team offense -3.52 |
@@ -365,41 +365,41 @@ Not a new ranking — the same logic the app runs, in a table.
 | 339 | Jordan Watkins | WR | SF | 8 |  | -144 | -136 | +9 | 999 | β says: QB EPA Brock Purdy +6.15 · team offense +3.52 · RZ pass rate -2.15 |
 | 340 | Charlie Woerner | TE | ATL | 11 |  | -145 | -151 | -6 | 539 | β says: RZ pass rate -2.85 · team pass rate -1.9 · team offense -0.84 |
 | 341 | Cody White | WR | MIN | 6 |  | -145 | -135 | +10 | 529 | β says: moved SEA→MIN +7.26 · team offense -4.6 · RZ pass rate +3.15 |
-| 342 | Elijah Moore | WR | PHI | 10 |  | -145 | -148 | -2 | 563 | ✓ agree (v1 pos #132, v2 pos #131) |
+| 342 | Elijah Moore | WR | PHI | 10 |  | -145 | -148 | -2 | 563 | ✓ agree (v1 pos #132, v2 pos #130) |
 | 343 | Evan Hull | RB | ARI | 14 |  | -145 | -137 | +8 | 686 | ✓ agree (v1 pos #91, v2 pos #90) |
 | 344 | Brenden Bates | TE | JAX | 7 |  | -146 | -138 | +8 | 351 | ✓ agree (v1 pos #78, v2 pos #75) |
 | 345 | Lucas Krull | TE | DEN | 10 |  | -146 | -133 | +13 | 338 | β says: QB EPA Bo Nix +6.66 · team pass rate +2.3 · team offense +2 |
-| 346 | Jimmy Horn Jr. | WR | CLE | 11 |  | -146 | -151 | -5 | 663 | ✓ agree (v1 pos #133, v2 pos #136) |
+| 346 | Jimmy Horn Jr. | WR | CLE | 11 |  | -146 | -151 | -5 | 663 | ✓ agree (v1 pos #133, v2 pos #135) |
 | 347 | Tay Martin | WR | DET | 6 |  | -147 | -122 | +24 | 534 | β says: QB EPA Jared Goff +10 · moved WAS→DET +7.35 · team offense +3.28 |
-| 348 | Johnny Mundt | TE | PHI | 10 |  | -147 | -149 | -2 | 550 | β says: moved JAX→PHI +7.36 · RZ pass rate -6.7 · team pass rate -3.5 |
-| 349 | Dont'e Thornton Jr. | WR | LV | 13 | O | -147 | -136 | +11 | 677 | β says: Out +10 · team offense -8.6 · team pass rate +4.4 |
-| 350 | Malik Heath | WR | WAS | 7 |  | -148 | -152 | -4 | 419 | ✓ agree (v1 pos #136, v2 pos #139) |
+| 348 | Johnny Mundt | TE | PHI | 10 |  | -147 | -149 | -2 | 550 | ✓ agree (v1 pos #80, v2 pos #82) |
+| 349 | Dont'e Thornton Jr. | WR | LV | 13 |  | -147 | -146 | +1 | 677 | β says: team offense -8.6 · team pass rate +4.4 · 2 dome playoff wks +3 |
+| 350 | Malik Heath | WR | WAS | 7 |  | -148 | -152 | -4 | 419 | ✓ agree (v1 pos #136, v2 pos #138) |
 | 351 | James Proche | WR | TEN | 9 |  | -148 | -156 | -8 | 466 | β says: QB EPA Cam Ward -10 · team offense -6.4 · team pass rate +5.6 |
 | 352 | Hassan Haskins | RB | CLE | 11 |  | -148 | -146 | +2 | 999 | ✓ agree (v1 pos #92, v2 pos #95) |
 | 353 | Efton Chism III | WR | NE | 11 |  | -148 | -149 | -0 | 572 | β says: team offense +6.36 · RZ pass rate -3.65 · team pass rate -2.8 |
-| 354 | Quintin Morris | TE | JAX | 7 |  | -149 | -148 | +1 | 550 | ✓ agree (v1 pos #81, v2 pos #82) |
+| 354 | Quintin Morris | TE | JAX | 7 |  | -149 | -148 | +1 | 550 | ✓ agree (v1 pos #81, v2 pos #80) |
 | 355 | Kaleb Johnson | RB | GB | 11 |  | -149 | -138 | +11 | 173 | ✓ agree (v1 pos #93, v2 pos #91) |
 | 356 | Josiah Deguara | TE | SF | 8 |  | -149 | -133 | +16 | 542 | β says: moved ARI→SF +7.43 · QB EPA Brock Purdy +6.15 · team offense +3.52 |
 | 357 | Justin Watson | WR | KC | 5 |  | -149 | -130 | +20 | 534 | β says: moved HOU→KC +7.47 · QB EPA Patrick Mahomes +6.8 · team pass rate +3.2 |
 | 358 | Brycen Tremayne | WR | CAR | 5 |  | -149 | -155 | -5 | 490 | β says: QB EPA Bryce Young -1.86 · team pass rate -1.7 · team offense -1.56 |
-| 359 | Quentin Skinner | WR | PHI | 10 |  | -149 | -152 | -2 |  | ✓ agree (v1 pos #141, v2 pos #138) |
+| 359 | Quentin Skinner | WR | PHI | 10 |  | -149 | -152 | -2 |  | β says: moved NYJ→PHI +7.47 · RZ pass rate -6.7 · team pass rate -3.5 |
 | 360 | Savion Williams | WR | GB | 11 |  | -150 | -145 | +5 | 679 | β says: QB EPA Jordan Love +10 · RZ pass rate -5 · team pass rate -4.7 |
 | 361 | Trevor Etienne | RB | CAR | 5 |  | -150 | -151 | -1 | 690 | β says: team offense -1.17 |
-| 362 | Amar Johnson | RB | LAC | 7 |  | -150 | -148 | +2 | 454 | ✓ agree (v1 pos #95, v2 pos #98) |
+| 362 | Amar Johnson | RB | LAC | 7 |  | -150 | -148 | +2 | 454 | ✓ agree (v1 pos #95, v2 pos #97) |
 | 363 | Brevyn Spann-Ford | TE | DAL | 14 |  | -150 | -132 | +19 | 634 | β says: QB EPA Dak Prescott +10 · team offense +3.92 · team pass rate +2.3 |
 | 364 | Xavier Weaver | WR | ARI | 14 | Q | -150 | -129 | +21 | 647 | β says: team pass rate +9.1 · RZ pass rate +7.1 · Questionable +4.51 |
 | 365 | Ronnie Rivers | RB | LAR | 11 |  | -151 | -145 | +6 | 617 | ✓ agree (v1 pos #96, v2 pos #94) |
 | 366 | Dameon Pierce | RB | CHI | 10 |  | -151 | -141 | +10 | 627 | β says: moved KC→CHI +7.57 · team offense +2.37 |
 | 367 | Dylan Drummond | WR | ATL | 11 |  | -152 | -158 | -6 | 251 | β says: RZ pass rate -2.85 · team pass rate -1.9 · team offense -0.84 |
-| 368 | Velus Jones Jr. | RB | SEA | 11 |  | -153 | -152 | +1 | 549 | ✓ agree (v1 pos #98, v2 pos #101) |
+| 368 | Velus Jones Jr. | RB | SEA | 11 |  | -153 | -152 | +1 | 549 | ✓ agree (v1 pos #98, v2 pos #100) |
 | 369 | Cam Grandy | TE | CIN | 6 |  | -153 | -139 | +14 | 303 | β says: team pass rate +7.5 · QB EPA Joe Burrow +3.88 · RZ pass rate +2.95 |
-| 370 | Drake Dabney | TE | GB | 11 |  | -154 | -149 | +5 |  | ✓ agree (v1 pos #85, v2 pos #83) |
+| 370 | Drake Dabney | TE | GB | 11 |  | -154 | -149 | +5 |  | β says: QB EPA Jordan Love +10 · RZ pass rate -5 · team pass rate -4.7 |
 | 371 | Josh Williams | RB | TB | 10 |  | -154 | -154 | -0 | 655 | β says: team offense -0.27 |
 | 372 | Tahj Brooks | RB | CIN | 6 |  | -154 | -155 | -0 | 687 | β says: team offense -0.24 |
-| 373 | Zaire Mitchell-Paden | TE | CLE | 11 |  | -155 | -159 | -4 | 999 | ✓ agree (v1 pos #86, v2 pos #89) |
+| 373 | Zaire Mitchell-Paden | TE | CLE | 11 |  | -155 | -159 | -4 | 999 | ✓ agree (v1 pos #86, v2 pos #87) |
 | 374 | Kene Nwangwu | RB | NYJ | 13 |  | -155 | -159 | -4 | 696 | β says: team offense -3.81 |
-| 375 | David Martin-Robinson | TE | TEN | 9 |  | -156 | -163 | -8 | 485 | β says: QB EPA Cam Ward -10 · team offense -6.4 · team pass rate +5.6 |
-| 376 | Andrew Ogletree | TE | IND | 13 | O | -156 | -147 | +9 | 646 | β says: Out +10 · RZ pass rate -4.05 · team offense +2.88 |
+| 375 | David Martin-Robinson | TE | TEN | 9 |  | -156 | -163 | -8 | 485 | ✓ agree (v1 pos #87, v2 pos #90) |
+| 376 | Andrew Ogletree | TE | IND | 13 | Q | -156 | -152 | +4 | 646 | β says: Questionable +4.68 · RZ pass rate -4.05 · team offense +2.88 |
 | 377 | Reggie Gilliam | RB | NE | 11 | Q | -156 | -139 | +17 | 625 | β says: moved BUF→NE +7.81 · team offense +4.77 · Questionable +4.68 |
 | 378 | KeAndre Lambert-Smith | WR | LAC | 7 |  | -156 | -151 | +6 | 649 | β says: 2 dome playoff wks +3 · QB EPA Justin Herbert +2.43 · team offense -0.92 |
 | 379 | Patrick Ricard | RB | NYG | 8 |  | -156 | -147 | +10 | 676 | β says: moved BAL→NYG +7.82 · 1 dome playoff wks +1.5 · team offense +0.36 |
@@ -409,42 +409,42 @@ Not a new ranking — the same logic the app runs, in a table.
 | 383 | Cedrick Wilson Jr. | WR | DET | 6 |  | -157 | -141 | +16 | 353 | β says: QB EPA Jared Goff +10 · moved MIA→DET +7.84 · 2 dome playoff wks +3 |
 | 384 | Nick Westbrook-Ikhine | WR | IND | 13 |  | -157 | -150 | +7 | 687 | β says: moved MIA→IND +7.87 · RZ pass rate -4.05 · team offense +2.88 |
 | 385 | Dylan Laube | RB | LV | 13 |  | -158 | -161 | -3 | 607 | β says: team offense -6.45 · 2 dome playoff wks +3 |
-| 386 | Owen Wright | RB | LV | 13 |  | -158 | -154 | +4 | 602 | ✓ agree (v1 pos #106, v2 pos #103) |
-| 387 | Roschon Johnson | RB | CHI | 10 |  | -159 | -156 | +2 | 681 | ✓ agree (v1 pos #107, v2 pos #109) |
+| 386 | Owen Wright | RB | LV | 13 |  | -158 | -154 | +4 | 602 | β says: moved TB→LV +7.92 · team offense -6.45 · 2 dome playoff wks +3 |
+| 387 | Roschon Johnson | RB | CHI | 10 |  | -159 | -156 | +2 | 681 | ✓ agree (v1 pos #107, v2 pos #108) |
 | 388 | Julius Chestnut | RB | TEN | 9 |  | -159 | -163 | -3 | 651 | β says: team offense -4.8 · 1 dome playoff wks +1.5 |
 | 389 | Jalin Hyatt | WR | NYG | 8 |  | -159 | -170 | -11 | 686 | β says: QB EPA J.J. McCarthy -5.23 · RZ pass rate -4 · team pass rate -3.6 |
-| 390 | Kylen Granson | TE | TEN | 9 |  | -160 | -160 | +0 | 505 | ✓ agree (v1 pos #89, v2 pos #90) |
+| 390 | Kylen Granson | TE | TEN | 9 |  | -160 | -160 | +0 | 505 | ✓ agree (v1 pos #89, v2 pos #88) |
 | 391 | Kendall Milton | RB | CIN | 6 |  | -160 | -160 | -0 | 657 | ✓ agree (v1 pos #109, v2 pos #112) |
 | 392 | Kalel Mullings | RB | TEN | 9 |  | -161 | -164 | -3 | 690 | β says: team offense -4.8 · 1 dome playoff wks +1.5 |
 | 393 | Tylan Wallace | WR | CLE | 11 |  | -161 | -165 | -4 | 670 | β says: moved BAL→CLE +8.05 · team offense -7.6 · QB EPA Shedeur Sanders -5.66 |
 | 394 | Ashton Dulin | WR | IND | 13 |  | -161 | -162 | -1 | 697 | β says: RZ pass rate -4.05 · team offense +2.88 · team pass rate +0.4 |
 | 395 | Samori Toure | WR | IND | 13 |  | -161 | -154 | +7 | 407 | β says: moved NO→IND +8.07 · RZ pass rate -4.05 · team offense +2.88 |
 | 396 | Trent Sherfield | WR | BUF | 7 |  | -162 | -152 | +10 | 600 | β says: moved ARI→BUF +8.09 · QB EPA Josh Allen +7.59 · team pass rate -6 |
-| 397 | Jacob Saylors | RB | DET | 6 |  | -162 | -156 | +5 | 644 | ✓ agree (v1 pos #111, v2 pos #110) |
+| 397 | Jacob Saylors | RB | DET | 6 |  | -162 | -156 | +5 | 644 | ✓ agree (v1 pos #111, v2 pos #109) |
 | 398 | Austin Trammell | WR | JAX | 7 |  | -162 | -161 | +1 | 658 | ✓ agree (v1 pos #155, v2 pos #155) |
 | 399 | Ryan Miller | WR | NE | 11 |  | -162 | -154 | +8 | 611 | β says: moved TB→NE +8.1 · team offense +6.36 · RZ pass rate -3.65 |
 | 400 | Craig Reynolds | RB | TB | 10 |  | -162 | -154 | +8 | 614 | β says: moved DET→TB +8.11 · team offense -0.27 |
-| 401 | Eric Saubert | TE | SEA | 11 |  | -162 | -166 | -4 | 576 | β says: QB EPA Sam Darnold +7.27 · team pass rate -6.2 · RZ pass rate -5.9 |
+| 401 | Eric Saubert | TE | SEA | 11 |  | -162 | -166 | -4 | 576 | ✓ agree (v1 pos #90, v2 pos #92) |
 | 402 | Tim Jones | WR | JAX | 7 |  | -162 | -162 | +1 | 642 | ✓ agree (v1 pos #157, v2 pos #156) |
-| 403 | Brady Cook | QB | MIA | 6 | O | -163 | -144 | +18 | 673 | ✓ agree (v1 pos #44, v2 pos #43) |
-| 404 | Sione Vaki | RB | DET | 6 | O | -163 | -147 | +15 | 527 | β says: Out +10 · 2 dome playoff wks +3 · team offense +2.46 |
+| 403 | Brady Cook | QB | MIA | 6 |  | -163 | -154 | +8 | 673 | ✓ agree (v1 pos #44, v2 pos #43) |
+| 404 | Sione Vaki | RB | DET | 6 |  | -163 | -157 | +5 | 527 | ✓ agree (v1 pos #113, v2 pos #110) |
 | 405 | Elijah Mitchell | RB | PHI | 10 |  | -164 | -155 | +9 | 532 | β says: moved KC→PHI +8.18 · team offense +0.78 |
 | 406 | Eric Gray | RB | IND | 13 |  | -164 | -153 | +10 | 568 | β says: moved NYG→IND +8.18 · team offense +2.16 |
 | 407 | Lew Nichols III | RB | PIT | 9 |  | -164 | -163 | +1 | 665 | ✓ agree (v1 pos #116, v2 pos #117) |
 | 408 | Brady Russell | RB | SEA | 11 |  | -164 | -163 | +1 | 541 | ✓ agree (v1 pos #117, v2 pos #115) |
 | 409 | Jordan Mims | RB | PHI | 10 |  | -164 | -155 | +9 | 337 | β says: moved TEN→PHI +8.18 · team offense +0.78 |
 | 410 | Ulysses Bentley IV | RB | CLE | 11 |  | -164 | -161 | +2 | 644 | β says: moved IND→CLE +8.18 · team offense -5.7 |
-| 411 | Jelani Woods | TE | NYJ | 13 | O | -164 | -168 | -5 | 243 | β says: Out +10 · QB EPA Geno Smith -5.86 · team offense -5.08 |
+| 411 | Jelani Woods | TE | NYJ | 13 |  | -164 | -178 | -15 | 243 | β says: QB EPA Geno Smith -5.86 · team offense -5.08 · RZ pass rate -1.9 |
 | 412 | Beaux Collins | WR | ATL | 11 |  | -164 | -162 | +2 | 503 | ✓ agree (v1 pos #158, v2 pos #158) |
 | 413 | Gage Larvadain | WR | BAL | 13 |  | -165 | -171 | -6 | 648 | β says: team pass rate -8.3 · moved CLE→BAL +8.25 · RZ pass rate -7.45 |
 | 414 | Fernando Mendoza | QB | LV | 13 |  | -166 |  |  | 108 | v1 pos #45 vs v2 pos #72 |
-| 415 | Ben Yurosek | TE | MIN | 6 |  | -166 | -163 | +3 | 641 | ✓ agree (v1 pos #92, v2 pos #93) |
+| 415 | Ben Yurosek | TE | MIN | 6 |  | -166 | -163 | +3 | 641 | ✓ agree (v1 pos #92, v2 pos #91) |
 | 416 | Robert Tonyan | TE | PIT | 9 |  | -166 | -156 | +10 | 619 | β says: moved KC→PIT +8.31 · team pass rate +2.5 · RZ pass rate -1.6 |
 | 417 | Harrison Bryant | TE | IND | 13 |  | -166 | -159 | +7 | 632 | β says: moved HOU→IND +8.32 · RZ pass rate -4.05 · team offense +2.88 |
 | 418 | Kameron Johnson | WR | TB | 10 | O | -167 | -157 | +10 | 652 | β says: Out +10 · team pass rate -0.6 · QB EPA Baker Mayfield +0.45 |
 | 419 | Dee Eskridge | WR | MIN | 6 |  | -168 | -157 | +11 | 572 | β says: moved MIA→MIN +8.39 · team offense -4.6 · RZ pass rate +3.15 |
 | 420 | Bryce Oliver | WR | HOU | 8 |  | -168 | -155 | +14 | 543 | β says: moved TEN→HOU +8.41 · QB EPA C.J. Stroud +4.42 · 1 dome playoff wks +1.5 |
-| 421 | Carter Runyon | TE | LV | 13 | O | -168 | -157 | +11 | 355 | β says: Out +10 · team offense -8.6 · team pass rate +4.4 |
+| 421 | Carter Runyon | TE | LV | 13 |  | -168 | -167 | +1 | 355 | ✓ agree (v1 pos #95, v2 pos #95) |
 | 422 | Chris Manhertz | TE | NYG | 8 |  | -168 | -179 | -11 | 625 | β says: QB EPA J.J. McCarthy -5.23 · RZ pass rate -4 · team pass rate -3.6 |
 | 423 | Pharaoh Brown | TE | IND | 13 |  | -168 | -161 | +8 | 388 | β says: moved ARI→IND +8.42 · RZ pass rate -4.05 · team offense +2.88 |
 | 424 | Dareke Young | WR | LV | 13 |  | -169 | -159 | +10 | 673 | β says: team offense -8.6 · moved SEA→LV +8.45 · team pass rate +4.4 |
@@ -453,70 +453,69 @@ Not a new ranking — the same logic the app runs, in a table.
 | 427 | Skyy Moore | WR | GB | 11 |  | -170 | -156 | +13 | 608 | β says: QB EPA Jordan Love +10 · moved SF→GB +8.49 · RZ pass rate -5 |
 | 428 | KhaDarel Hodge | WR | SF | 8 |  | -171 | -153 | +17 | 488 | β says: moved ATL→SF +8.53 · QB EPA Brock Purdy +6.15 · team offense +3.52 |
 | 429 | Blake Whiteheart | TE | CLE | 11 |  | -171 | -183 | -12 | 417 | β says: team offense -7.6 · QB EPA Shedeur Sanders -5.66 · team pass rate +2.2 |
-| 430 | Payne Durham | TE | TB | 10 |  | -171 | -171 | -0 | 564 | ✓ agree (v1 pos #100, v2 pos #98) |
-| 431 | Jack Westover | TE | WAS | 7 |  | -171 | -174 | -2 | 626 | ✓ agree (v1 pos #101, v2 pos #100) |
+| 430 | Payne Durham | TE | TB | 10 |  | -171 | -171 | -0 | 564 | β says: team pass rate -0.6 · QB EPA Baker Mayfield +0.45 · team offense -0.36 |
+| 431 | Jack Westover | TE | WAS | 7 |  | -171 | -174 | -2 | 626 | ✓ agree (v1 pos #101, v2 pos #98) |
 | 432 | Jonathan Mingo | WR | DAL | 14 |  | -172 | -153 | +19 | 673 | β says: QB EPA Dak Prescott +10 · team offense +3.92 · team pass rate +2.3 |
 | 433 | Britain Covey | WR | PHI | 10 |  | -172 | -182 | -10 | 596 | β says: RZ pass rate -6.7 · team pass rate -3.5 · team offense +1.04 |
 | 434 | Riley Leonard | QB | IND | 13 |  | -173 | -173 | +0 | 547 | ✓ agree (v1 pos #46, v2 pos #45) |
 | 435 | David Moore | WR | CAR | 5 |  | -175 | -180 | -5 | 611 | β says: QB EPA Bryce Young -1.86 · team pass rate -1.7 · team offense -1.56 |
-| 436 | Teagan Quitoriano | TE | ARI | 14 | O | -176 | -140 | +36 | 612 | β says: Out +10 · team pass rate +9.1 · moved ATL→ARI +8.78 |
-| 437 | Ko Kieft | TE | TB | 10 |  | -176 | -176 | -0 | 641 | ✓ agree (v1 pos #103, v2 pos #101) |
-| 438 | E.J. Jenkins | TE | ATL | 11 |  | -176 | -173 | +3 | 527 | β says: moved PHI→ATL +8.78 · RZ pass rate -2.85 · team pass rate -1.9 |
-| 439 | Cameron Latu | TE | NE | 11 |  | -176 | -167 | +9 | 336 | β says: moved PHI→NE +8.78 · team offense +6.36 · RZ pass rate -3.65 |
-| 440 | Brayden Willis | TE | SF | 8 |  | -176 | -167 | +9 | 592 | β says: QB EPA Brock Purdy +6.15 · team offense +3.52 · RZ pass rate -2.15 |
-| 441 | Hayden Rucci | TE | PHI | 10 |  | -176 | -176 | -1 | 510 | β says: moved MIA→PHI +8.78 · RZ pass rate -6.7 · team pass rate -3.5 |
-| 442 | Nick Kallerup | TE | SEA | 11 |  | -176 | -179 | -4 | 288 | β says: QB EPA Sam Darnold +7.27 · team pass rate -6.2 · RZ pass rate -5.9 |
-| 443 | Thomas Fidone II | TE | NYG | 8 |  | -176 | -186 | -11 | 645 | ✓ agree (v1 pos #109, v2 pos #107) |
-| 444 | Tai Felton | WR | MIN | 6 |  | -176 | -173 | +3 | 693 | ✓ agree (v1 pos #170, v2 pos #171) |
-| 445 | Xavier Gipson | WR | NYG | 8 |  | -176 | -178 | -2 | 531 | β says: moved PHI→NYG +8.81 · QB EPA J.J. McCarthy -5.23 · RZ pass rate -4 |
-| 446 | Alex Bachman | WR | LAR | 11 |  | -179 | -150 | +28 | 429 | β says: QB EPA Matthew Stafford +10 · moved LV→LAR +8.93 · team offense +5.8 |
-| 447 | Derius Davis | WR | LAC | 7 |  | -179 | -173 | +6 | 615 | ✓ agree (v1 pos #173, v2 pos #172) |
-| 448 | Devin Duvernay | WR | BAL | 13 |  | -179 | -184 | -5 | 636 | β says: moved CHI→BAL +8.94 · team pass rate -8.3 · RZ pass rate -7.45 |
-| 449 | Anthony Gould | WR | IND | 13 |  | -179 | -180 | -1 | 573 | β says: RZ pass rate -4.05 · team offense +2.88 · team pass rate +0.4 |
-| 450 | Nikko Remigio | WR | HOU | 8 |  | -180 | -166 | +14 | 498 | β says: moved KC→HOU +8.99 · QB EPA C.J. Stroud +4.42 · 1 dome playoff wks +1.5 |
-| 451 | Dillon Gabriel | QB | CLE | 11 |  | -181 | -181 | +0 | 604 | ✓ agree (v1 pos #47, v2 pos #46) |
-| 452 | Ke'Shawn Williams | WR | ARI | 14 |  | -181 | -155 | +26 | 636 | β says: team pass rate +9.1 · moved CIN→ARI +9.06 · RZ pass rate +7.1 |
-| 453 | Mitchell Trubisky | QB | TEN | 9 |  | -183 | -173 | +11 | 655 | β says: moved BUF→TEN +9.16 · 1 dome playoff wks +1.5 |
-| 454 | DeAndre Carter | WR | DET | 6 | O | -183 | -147 | +36 | 287 | β says: QB EPA Jared Goff +10 · Out +10 · moved CLE→DET +9.17 |
-| 455 | Laquon Treadwell | WR | IND | 13 |  | -183 | -184 | -1 | 674 | β says: RZ pass rate -4.05 · team offense +2.88 · team pass rate +0.4 |
-| 456 | Malik Turner | WR | SF | 8 |  | -183 | -175 | +9 | 443 | β says: QB EPA Brock Purdy +6.15 · team offense +3.52 · RZ pass rate -2.15 |
-| 457 | Mecole Hardman | WR | IND | 13 |  | -183 | -175 | +8 | 623 | β says: moved BUF→IND +9.17 · RZ pass rate -4.05 · team offense +2.88 |
-| 458 | Parris Campbell | WR | DAL | 14 |  | -183 | -165 | +19 | 999 | β says: QB EPA Dak Prescott +10 · team offense +3.92 · team pass rate +2.3 |
-| 459 | Chris Blair | WR | ATL | 11 |  | -183 | -190 | -6 | 635 | β says: RZ pass rate -2.85 · team pass rate -1.9 · team offense -0.84 |
-| 460 | Simi Fehoko | WR | ARI | 14 |  | -183 | -167 | +17 | 427 | β says: team pass rate +9.1 · RZ pass rate +7.1 · 1 dome playoff wks +1.5 |
-| 461 | Kaden Davis | WR | CHI | 10 |  | -183 | -174 | +10 | 646 | β says: moved CLE→CHI +9.17 · RZ pass rate -4.7 · QB EPA Caleb Williams +4.37 |
-| 462 | Jason Brownlee | WR | LV | 13 |  | -183 | -170 | +13 | 336 | β says: moved KC→LV +9.17 · team offense -6.4 · team pass rate +5.6 |
-| 463 | Charlie Jones | WR | NYG | 8 | O | -183 | -175 | +8 | 660 | β says: Out +10 · moved CIN→NYG +9.17 · QB EPA J.J. McCarthy -5.23 |
-| 464 | Justin Shorter | WR | PHI | 10 |  | -183 | -184 | -0 | 696 | β says: moved LV→PHI +9.17 · RZ pass rate -6.7 · team pass rate -3.5 |
-| 465 | Jalen Cropper | WR | NO | 8 |  | -183 | -179 | +4 | 700 | β says: moved DAL→NO +9.17 · team offense -3.52 · RZ pass rate -2.9 |
-| 466 | Malik Cunningham | WR | DET | 6 |  | -183 | -166 | +17 | 669 | β says: QB EPA Jared Goff +10 · team offense +3.28 · 2 dome playoff wks +3 |
-| 467 | Jeshaun Jones | WR | MIN | 6 | O | -183 | -171 | +13 | 496 | β says: Out +10 · team offense -4.6 · RZ pass rate +3.15 |
-| 468 | LaJohntay Wester | WR | NYG | 8 | O | -183 | -175 | +8 | 689 | β says: Out +10 · moved BAL→NYG +9.17 · QB EPA J.J. McCarthy -5.23 |
-| 469 | Dominic Lovett | WR | DET | 6 |  | -183 | -166 | +17 | 589 | β says: QB EPA Jared Goff +10 · team offense +3.28 · 2 dome playoff wks +3 |
-| 470 | Coleman Owen | WR | GB | 11 |  | -183 | -169 | +14 | 244 | β says: QB EPA Jordan Love +10 · moved IND→GB +9.17 · RZ pass rate -5 |
-| 471 | Dalen Cambre | WR | NYG | 8 |  | -183 | -194 | -11 | 596 | β says: QB EPA J.J. McCarthy -5.23 · RZ pass rate -4 · team pass rate -3.6 |
-| 472 | Myles Price | WR | MIN | 6 |  | -183 | -181 | +3 | 655 | β says: team offense -4.6 · RZ pass rate +3.15 · 2 dome playoff wks +3 |
-| 473 | Chris Oladokun | QB | KC | 5 | Q | -221 | -213 | +8 | 578 | ✓ agree (v1 pos #49, v2 pos #47) |
-| 474 | Aidan O'Connell | QB | LV | 13 |  | -226 | -223 | +3 | 596 | ✓ agree (v1 pos #50, v2 pos #50) |
-| 475 | Mason Rudolph | QB | PIT | 9 | O | -236 | -226 | +10 | 655 | ✓ agree (v1 pos #51, v2 pos #51) |
-| 476 | Joe Milton III | QB | PHI | 10 | Q | -238 | -220 | +17 | 503 | ✓ agree (v1 pos #52, v2 pos #49) |
-| 477 | Tanner McKee | QB | PHI | 10 |  | -240 | -240 | +0 | 677 | ✓ agree (v1 pos #53, v2 pos #53) |
-| 478 | Shane Buechele | QB | IND | 13 | O | -240 | -220 | +20 | 634 | β says: moved KC→IND +10 · Out +10 |
-| 479 | Andy Dalton | QB | ATL | 11 |  | -241 | -231 | +10 | 657 | ✓ agree (v1 pos #55, v2 pos #52) |
-| 480 | Cooper Rush | QB | TB | 10 |  | -257 | -247 | +10 | 682 | ✓ agree (v1 pos #56, v2 pos #54) |
-| 481 | Brandon Allen | QB | NE | 11 |  | -258 | -248 | +10 | 332 | ✓ agree (v1 pos #57, v2 pos #55) |
-| 482 | Kenny Pickett | QB | CAR | 5 |  | -268 | -258 | +10 | 666 | ✓ agree (v1 pos #58, v2 pos #56) |
-| 483 | Max Brosmer | QB | MIN | 6 | O | -272 | -259 | +13 | 499 | ✓ agree (v1 pos #59, v2 pos #57) |
-| 484 | Clayton Tune | QB | BUF | 7 |  | -273 | -263 | +10 | 613 | ✓ agree (v1 pos #60, v2 pos #58) |
-| 485 | Tyson Bagent | QB | CHI | 10 |  | -285 | -285 | +0 | 546 | ✓ agree (v1 pos #61, v2 pos #60) |
-| 486 | Teddy Bridgewater | QB | DET | 6 |  | -291 | -278 | +13 | 999 | ✓ agree (v1 pos #62, v2 pos #59) |
-| 487 | Joshua Dobbs | QB | DET | 6 |  | -298 | -285 | +13 | 687 | ✓ agree (v1 pos #63, v2 pos #61) |
-| 488 | Zach Wilson | QB | NO | 8 |  | -301 | -290 | +12 | 684 | ✓ agree (v1 pos #64, v2 pos #63) |
-| 489 | Jalen Milroe | QB | SEA | 11 |  | -305 | -305 | +0 | 497 | ✓ agree (v1 pos #65, v2 pos #68) |
-| 490 | Anthony Richardson | QB | IND | 13 |  | -305 | -305 | +0 | 473 | ✓ agree (v1 pos #66, v2 pos #69) |
-| 491 | Brett Rypien | QB | LV | 13 |  | -307 | -294 | +13 | 601 | ✓ agree (v1 pos #67, v2 pos #64) |
-| 492 | Nick Mullens | QB | SEA | 11 | O | -307 | -287 | +20 | 570 | β says: moved JAX→SEA +10 · Out +10 |
-| 493 | Kedon Slovis | QB | ARI | 14 | O | -308 | -296 | +12 | 591 | β says: Out +10 · 1 dome playoff wks +1.5 |
-| 494 | Jarrett Stidham | QB | DEN | 10 |  | -309 | -307 | +2 | 325 | ✓ agree (v1 pos #70, v2 pos #70) |
-| 495 | Adrian Martinez | QB | SEA | 11 |  | -309 | -299 | +10 | 632 | β says: moved SF→SEA +10 |
-| 496 | Kyle Allen | QB | BUF | 7 |  | -310 | -300 | +10 | 666 | β says: moved DET→BUF +10 |
+| 436 | Ko Kieft | TE | TB | 10 |  | -176 | -176 | -0 | 641 | ✓ agree (v1 pos #102, v2 pos #99) |
+| 437 | E.J. Jenkins | TE | ATL | 11 |  | -176 | -173 | +3 | 527 | β says: moved PHI→ATL +8.78 · RZ pass rate -2.85 · team pass rate -1.9 |
+| 438 | Cameron Latu | TE | NE | 11 |  | -176 | -167 | +9 | 336 | β says: moved PHI→NE +8.78 · team offense +6.36 · RZ pass rate -3.65 |
+| 439 | Brayden Willis | TE | SF | 8 |  | -176 | -167 | +9 | 592 | β says: QB EPA Brock Purdy +6.15 · team offense +3.52 · RZ pass rate -2.15 |
+| 440 | Hayden Rucci | TE | PHI | 10 |  | -176 | -176 | -1 | 510 | β says: moved MIA→PHI +8.78 · RZ pass rate -6.7 · team pass rate -3.5 |
+| 441 | Nick Kallerup | TE | SEA | 11 |  | -176 | -179 | -4 | 288 | β says: QB EPA Sam Darnold +7.27 · team pass rate -6.2 · RZ pass rate -5.9 |
+| 442 | Thomas Fidone II | TE | NYG | 8 |  | -176 | -186 | -11 | 645 | ✓ agree (v1 pos #108, v2 pos #106) |
+| 443 | Tai Felton | WR | MIN | 6 |  | -176 | -173 | +3 | 693 | ✓ agree (v1 pos #170, v2 pos #170) |
+| 444 | Xavier Gipson | WR | NYG | 8 |  | -176 | -178 | -2 | 531 | β says: moved PHI→NYG +8.81 · QB EPA J.J. McCarthy -5.23 · RZ pass rate -4 |
+| 445 | Alex Bachman | WR | LAR | 11 |  | -179 | -150 | +28 | 429 | β says: QB EPA Matthew Stafford +10 · moved LV→LAR +8.93 · team offense +5.8 |
+| 446 | Derius Davis | WR | LAC | 7 |  | -179 | -173 | +6 | 615 | ✓ agree (v1 pos #173, v2 pos #171) |
+| 447 | Devin Duvernay | WR | BAL | 13 |  | -179 | -184 | -5 | 636 | β says: moved CHI→BAL +8.94 · team pass rate -8.3 · RZ pass rate -7.45 |
+| 448 | Anthony Gould | WR | IND | 13 |  | -179 | -180 | -1 | 573 | β says: RZ pass rate -4.05 · team offense +2.88 · team pass rate +0.4 |
+| 449 | Nikko Remigio | WR | HOU | 8 |  | -180 | -166 | +14 | 498 | β says: moved KC→HOU +8.99 · QB EPA C.J. Stroud +4.42 · 1 dome playoff wks +1.5 |
+| 450 | Dillon Gabriel | QB | CLE | 11 |  | -181 | -181 | +0 | 604 | ✓ agree (v1 pos #47, v2 pos #46) |
+| 451 | Ke'Shawn Williams | WR | ARI | 14 |  | -181 | -155 | +26 | 636 | β says: team pass rate +9.1 · moved CIN→ARI +9.06 · RZ pass rate +7.1 |
+| 452 | Mitchell Trubisky | QB | TEN | 9 |  | -183 | -173 | +11 | 655 | β says: moved BUF→TEN +9.16 · 1 dome playoff wks +1.5 |
+| 453 | DeAndre Carter | WR | DET | 6 | Q | -183 | -152 | +32 | 287 | β says: QB EPA Jared Goff +10 · moved CLE→DET +9.17 · Questionable +5.5 |
+| 454 | Laquon Treadwell | WR | IND | 13 |  | -183 | -184 | -1 | 674 | β says: RZ pass rate -4.05 · team offense +2.88 · team pass rate +0.4 |
+| 455 | Malik Turner | WR | SF | 8 |  | -183 | -175 | +9 | 443 | β says: QB EPA Brock Purdy +6.15 · team offense +3.52 · RZ pass rate -2.15 |
+| 456 | Mecole Hardman | WR | IND | 13 |  | -183 | -175 | +8 | 623 | β says: moved BUF→IND +9.17 · RZ pass rate -4.05 · team offense +2.88 |
+| 457 | Parris Campbell | WR | DAL | 14 |  | -183 | -165 | +19 | 999 | β says: QB EPA Dak Prescott +10 · team offense +3.92 · team pass rate +2.3 |
+| 458 | Chris Blair | WR | ATL | 11 |  | -183 | -190 | -6 | 635 | β says: RZ pass rate -2.85 · team pass rate -1.9 · team offense -0.84 |
+| 459 | Simi Fehoko | WR | ARI | 14 |  | -183 | -167 | +17 | 427 | β says: team pass rate +9.1 · RZ pass rate +7.1 · 1 dome playoff wks +1.5 |
+| 460 | Kaden Davis | WR | CHI | 10 |  | -183 | -174 | +10 | 646 | β says: moved CLE→CHI +9.17 · RZ pass rate -4.7 · QB EPA Caleb Williams +4.37 |
+| 461 | Jason Brownlee | WR | LV | 13 |  | -183 | -170 | +13 | 336 | β says: moved KC→LV +9.17 · team offense -6.4 · team pass rate +5.6 |
+| 462 | Charlie Jones | WR | NYG | 8 | O | -183 | -175 | +8 | 660 | β says: Out +10 · moved CIN→NYG +9.17 · QB EPA J.J. McCarthy -5.23 |
+| 463 | Justin Shorter | WR | PHI | 10 |  | -183 | -184 | -0 | 696 | β says: moved LV→PHI +9.17 · RZ pass rate -6.7 · team pass rate -3.5 |
+| 464 | Jalen Cropper | WR | NO | 8 |  | -183 | -179 | +4 | 700 | β says: moved DAL→NO +9.17 · team offense -3.52 · RZ pass rate -2.9 |
+| 465 | Malik Cunningham | WR | DET | 6 |  | -183 | -166 | +17 | 669 | β says: QB EPA Jared Goff +10 · team offense +3.28 · 2 dome playoff wks +3 |
+| 466 | Jeshaun Jones | WR | MIN | 6 |  | -183 | -181 | +3 | 496 | β says: team offense -4.6 · RZ pass rate +3.15 · 2 dome playoff wks +3 |
+| 467 | LaJohntay Wester | WR | NYG | 8 | O | -183 | -175 | +8 | 689 | β says: Out +10 · moved BAL→NYG +9.17 · QB EPA J.J. McCarthy -5.23 |
+| 468 | Dominic Lovett | WR | DET | 6 |  | -183 | -166 | +17 | 589 | β says: QB EPA Jared Goff +10 · team offense +3.28 · 2 dome playoff wks +3 |
+| 469 | Coleman Owen | WR | GB | 11 |  | -183 | -169 | +14 | 244 | β says: QB EPA Jordan Love +10 · moved IND→GB +9.17 · RZ pass rate -5 |
+| 470 | Dalen Cambre | WR | NYG | 8 |  | -183 | -194 | -11 | 596 | β says: QB EPA J.J. McCarthy -5.23 · RZ pass rate -4 · team pass rate -3.6 |
+| 471 | Myles Price | WR | MIN | 6 |  | -183 | -181 | +3 | 655 | β says: team offense -4.6 · RZ pass rate +3.15 · 2 dome playoff wks +3 |
+| 472 | Chris Oladokun | QB | KC | 5 | Q | -221 | -213 | +8 | 578 | ✓ agree (v1 pos #49, v2 pos #47) |
+| 473 | Aidan O'Connell | QB | LV | 13 |  | -226 | -223 | +3 | 596 | ✓ agree (v1 pos #50, v2 pos #49) |
+| 474 | Mason Rudolph | QB | PIT | 9 | O | -236 | -226 | +10 | 655 | ✓ agree (v1 pos #51, v2 pos #50) |
+| 475 | Joe Milton III | QB | PHI | 10 | D | -238 | -218 | +20 | 503 | β says: moved DAL→PHI +10 · Doubtful +10 |
+| 476 | Tanner McKee | QB | PHI | 10 |  | -240 | -240 | +0 | 677 | ✓ agree (v1 pos #53, v2 pos #53) |
+| 477 | Shane Buechele | QB | IND | 13 |  | -240 | -230 | +10 | 634 | ✓ agree (v1 pos #54, v2 pos #51) |
+| 478 | Andy Dalton | QB | ATL | 11 |  | -241 | -231 | +10 | 657 | ✓ agree (v1 pos #55, v2 pos #52) |
+| 479 | Cooper Rush | QB | TB | 10 |  | -257 | -247 | +10 | 682 | ✓ agree (v1 pos #56, v2 pos #54) |
+| 480 | Brandon Allen | QB | NE | 11 |  | -258 | -248 | +10 | 332 | ✓ agree (v1 pos #57, v2 pos #55) |
+| 481 | Kenny Pickett | QB | CAR | 5 |  | -268 | -258 | +10 | 666 | ✓ agree (v1 pos #58, v2 pos #56) |
+| 482 | Max Brosmer | QB | MIN | 6 |  | -272 | -269 | +3 | 499 | ✓ agree (v1 pos #59, v2 pos #58) |
+| 483 | Clayton Tune | QB | BUF | 7 |  | -273 | -263 | +10 | 613 | ✓ agree (v1 pos #60, v2 pos #57) |
+| 484 | Tyson Bagent | QB | CHI | 10 |  | -285 | -285 | +0 | 546 | ✓ agree (v1 pos #61, v2 pos #60) |
+| 485 | Teddy Bridgewater | QB | DET | 6 |  | -291 | -278 | +13 | 999 | ✓ agree (v1 pos #62, v2 pos #59) |
+| 486 | Joshua Dobbs | QB | DET | 6 |  | -298 | -285 | +13 | 687 | ✓ agree (v1 pos #63, v2 pos #61) |
+| 487 | Zach Wilson | QB | NO | 8 |  | -301 | -290 | +12 | 684 | ✓ agree (v1 pos #64, v2 pos #62) |
+| 488 | Jalen Milroe | QB | SEA | 11 |  | -305 | -305 | +0 | 497 | ✓ agree (v1 pos #65, v2 pos #68) |
+| 489 | Anthony Richardson | QB | IND | 13 |  | -305 | -305 | +0 | 473 | ✓ agree (v1 pos #66, v2 pos #69) |
+| 490 | Brett Rypien | QB | LV | 13 |  | -307 | -294 | +13 | 601 | β says: moved CIN→LV +10 · 2 dome playoff wks +3 |
+| 491 | Nick Mullens | QB | SEA | 11 |  | -307 | -297 | +10 | 570 | ✓ agree (v1 pos #68, v2 pos #65) |
+| 492 | Kedon Slovis | QB | ARI | 14 | Q | -308 | -297 | +11 | 591 | β says: Questionable +9.23 · 1 dome playoff wks +1.5 |
+| 493 | Jarrett Stidham | QB | DEN | 10 |  | -309 | -307 | +2 | 325 | ✓ agree (v1 pos #70, v2 pos #70) |
+| 494 | Adrian Martinez | QB | SEA | 11 |  | -309 | -299 | +10 | 632 | β says: moved SF→SEA +10 |
+| 495 | Kyle Allen | QB | BUF | 7 |  | -310 | -300 | +10 | 666 | β says: moved DET→BUF +10 |

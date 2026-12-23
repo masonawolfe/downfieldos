@@ -4,10 +4,10 @@
 
 | | |
 |---|---|
-| This build | 2026-12-22T12:09:58.781Z |
+| This build | 2026-12-23T11:24:16.365Z |
 | Mode | AUTOMATIC (data-board.yml) |
-| Prior build | 2026-12-22T11:59:38.167Z |
-| Ranked rows this build | 496 |
+| Prior build | 2026-12-22T12:09:58.782Z |
+| Ranked rows this build | 495 |
 | Ranked rows prior build | 496 |
 
 ---
@@ -21,4 +21,6 @@ _None._
 _None._
 
 ## Dropped (in the prior build, not in this one; up to 20)
-_None._
+| Prior # | Player | Pos | Team | Prior VORP |
+|---:|---|:---:|:---:|---:|
+| 436 | Teagan Quitoriano | TE | ARI | -176 |

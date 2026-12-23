@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-22T11:59:38.640Z",
+  "generated_at": "2026-12-23T11:24:16.853Z",
   "generated_by": "scripts/build-team-changes.js",
-  "week_now": 15,
+  "week_now": 16,
   "note": "Starters the last build saw, per team. Read and rewritten by scripts/build-team-changes.js; never edited by hand.",
   "teams": {
     "ARI": {
@@ -83,9 +83,9 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0041113": {
+      "00-0033676": {
         "pos": "RT",
-        "name": "Jayden Williams",
+        "name": "Elijah Wilkinson",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -97,11 +97,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0034381": {
+      "00-0041564": {
         "pos": "EDGE",
-        "name": "Josh Sweat",
-        "since_week": null,
-        "replaced": null,
+        "name": "Riley Wilson",
+        "since_week": 14,
+        "replaced": "Josh Sweat",
         "left_week": null
       },
       "00-0040706": {
@@ -153,6 +153,20 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0041113": {
+        "pos": "RT",
+        "name": "Jayden Williams",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 16
+      },
+      "00-0034381": {
+        "pos": "EDGE",
+        "name": "Josh Sweat",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 16
+      },
       "00-0035258": {
         "pos": "C",
         "name": "Hjalte Froholdt",
@@ -165,13 +179,6 @@
         "name": "Kedon Slovis",
         "since_week": 14,
         "replaced": "Carson Beck",
-        "left_week": 15
-      },
-      "00-0041564": {
-        "pos": "EDGE",
-        "name": "Riley Wilson",
-        "since_week": 14,
-        "replaced": "Josh Sweat",
         "left_week": 15
       },
       "00-0038397": {
@@ -202,13 +209,6 @@
         "replaced": "Carson Beck",
         "left_week": 13
       },
-      "00-0033676": {
-        "pos": "RT",
-        "name": "Elijah Wilkinson",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 12
-      },
       "00-0039807": {
         "pos": "SCB",
         "name": "Max Melton",
@@ -232,9 +232,16 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036906": {
+      "00-0037746": {
         "pos": "RB",
-        "name": "Khalil Herbert",
+        "name": "Brian Robinson Jr.",
+        "since_week": 16,
+        "replaced": "Khalil Herbert",
+        "left_week": null
+      },
+      "00-0037238": {
+        "pos": "WR",
+        "name": "Drake London",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -246,17 +253,10 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036463": {
+      "00-0035208": {
         "pos": "WR",
-        "name": "Chris Blair",
-        "since_week": 13,
-        "replaced": "Jahan Dotson",
-        "left_week": null
-      },
-      "00-0041044": {
-        "pos": "WR",
-        "name": "Zachariah Branch",
-        "since_week": 15,
+        "name": "Olamide Zaccheaus",
+        "since_week": null,
         "replaced": null,
         "left_week": null
       },
@@ -365,19 +365,26 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0037238": {
-        "pos": "WR",
-        "name": "Drake London",
+      "00-0036906": {
+        "pos": "RB",
+        "name": "Khalil Herbert",
         "since_week": null,
         "replaced": null,
-        "left_week": 15
+        "left_week": 16
       },
-      "00-0035208": {
+      "00-0036463": {
         "pos": "WR",
-        "name": "Olamide Zaccheaus",
-        "since_week": null,
+        "name": "Chris Blair",
+        "since_week": 13,
+        "replaced": "Jahan Dotson",
+        "left_week": 16
+      },
+      "00-0041044": {
+        "pos": "WR",
+        "name": "Zachariah Branch",
+        "since_week": 15,
         "replaced": null,
-        "left_week": 15
+        "left_week": 16
       },
       "00-0039002": {
         "pos": "SCB",
@@ -423,16 +430,16 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036550": {
+      "00-0039064": {
         "pos": "WR",
-        "name": "Rashod Bateman",
+        "name": "Zay Flowers",
         "since_week": null,
         "replaced": null,
         "left_week": null
       },
-      "00-0039064": {
+      "00-0036550": {
         "pos": "WR",
-        "name": "Zay Flowers",
+        "name": "Rashod Bateman",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -521,18 +528,18 @@
         "replaced": "Trey Hendrickson",
         "left_week": null
       },
+      "00-0039232": {
+        "pos": "CB",
+        "name": "Nate Wiggins",
+        "since_week": null,
+        "replaced": null,
+        "left_week": null
+      },
       "00-0033281": {
         "pos": "CB",
         "name": "Marlon Humphrey",
         "since_week": null,
         "replaced": null,
-        "left_week": null
-      },
-      "00-0033548": {
-        "pos": "CB",
-        "name": "Chidobe Awuzie",
-        "since_week": 11,
-        "replaced": "Marlon Humphrey",
         "left_week": null
       },
       "00-0038038": {
@@ -556,16 +563,16 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0033548": {
+        "pos": "CB",
+        "name": "Chidobe Awuzie",
+        "since_week": 11,
+        "replaced": "Marlon Humphrey",
+        "left_week": 16
+      },
       "00-0033935": {
         "pos": "LB",
         "name": "Trey Hendrickson",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
-      },
-      "00-0039232": {
-        "pos": "CB",
-        "name": "Nate Wiggins",
         "since_week": null,
         "replaced": null,
         "left_week": 15
@@ -705,11 +712,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0035933": {
+      "00-0036914": {
         "pos": "LB",
-        "name": "Michael Hoecht",
-        "since_week": 14,
-        "replaced": "Greg Rousseau",
+        "name": "Greg Rousseau",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0041391": {
@@ -747,12 +754,12 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036914": {
+      "00-0035933": {
         "pos": "LB",
-        "name": "Greg Rousseau",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "name": "Michael Hoecht",
+        "since_week": 14,
+        "replaced": "Greg Rousseau",
+        "left_week": 16
       },
       "00-0041443": {
         "pos": "WR",
@@ -847,9 +854,9 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036417": {
+      "00-0036325": {
         "pos": "LG",
-        "name": "Damien Lewis",
+        "name": "Robert Hunt",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -861,9 +868,9 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036325": {
+      "00-0036417": {
         "pos": "RG",
-        "name": "Robert Hunt",
+        "name": "Damien Lewis",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -896,11 +903,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0040136": {
+      "00-0037007": {
         "pos": "LB",
-        "name": "Princely Umanmielen",
-        "since_week": 13,
-        "replaced": "Patrick Jones II",
+        "name": "Patrick Jones II",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0035277": {
@@ -931,12 +938,12 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0037007": {
+      "00-0040136": {
         "pos": "LB",
-        "name": "Patrick Jones II",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "name": "Princely Umanmielen",
+        "since_week": 13,
+        "replaced": "Patrick Jones II",
+        "left_week": 16
       },
       "00-0036884": {
         "pos": "CB",
@@ -1003,11 +1010,11 @@
         "replaced": "Jahdae Walker",
         "left_week": null
       },
-      "00-0041558": {
+      "00-0040126": {
         "pos": "TE",
-        "name": "Sam Roush",
-        "since_week": 13,
-        "replaced": "Colston Loveland",
+        "name": "Colston Loveland",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0039459": {
@@ -1074,7 +1081,7 @@
         "left_week": null
       },
       "00-0036292": {
-        "pos": "SCB",
+        "pos": "CB",
         "name": "Jaylon Johnson",
         "since_week": null,
         "replaced": null,
@@ -1087,11 +1094,18 @@
         "replaced": "Tyrique Stevenson",
         "left_week": null
       },
-      "00-0037096": {
+      "00-0038111": {
+        "pos": "SCB",
+        "name": "Kyler Gordon",
+        "since_week": null,
+        "replaced": null,
+        "left_week": null
+      },
+      "00-0035357": {
         "pos": "FS",
-        "name": "Elijah Hicks",
-        "since_week": 15,
-        "replaced": "Cam Lewis",
+        "name": "Cam Lewis",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0041538": {
@@ -1101,19 +1115,19 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0038111": {
-        "pos": "SCB",
-        "name": "Kyler Gordon",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+      "00-0041558": {
+        "pos": "TE",
+        "name": "Sam Roush",
+        "since_week": 13,
+        "replaced": "Colston Loveland",
+        "left_week": 16
       },
-      "00-0035357": {
+      "00-0037096": {
         "pos": "FS",
-        "name": "Cam Lewis",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "name": "Elijah Hicks",
+        "since_week": 15,
+        "replaced": "Cam Lewis",
+        "left_week": 16
       },
       "00-0036020": {
         "pos": "RB",
@@ -1156,13 +1170,6 @@
         "since_week": 12,
         "replaced": "Kyler Gordon",
         "left_week": 14
-      },
-      "00-0040126": {
-        "pos": "TE",
-        "name": "Colston Loveland",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 13
       }
     },
     "CIN": {
@@ -1278,11 +1285,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0039313": {
+      "00-0040723": {
         "pos": "LB",
-        "name": "Swayze Bozeman",
-        "since_week": 12,
-        "replaced": "Jack Kiser",
+        "name": "Jack Kiser",
+        "since_week": 11,
+        "replaced": "Oren Burks",
         "left_week": null
       },
       "00-0037743": {
@@ -1320,6 +1327,13 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0039313": {
+        "pos": "LB",
+        "name": "Swayze Bozeman",
+        "since_week": 12,
+        "replaced": "Jack Kiser",
+        "left_week": 16
+      },
       "00-0041069": {
         "pos": "WR",
         "name": "Colbie Young",
@@ -1341,13 +1355,6 @@
         "replaced": "Dalton Risner",
         "left_week": 12
       },
-      "00-0040723": {
-        "pos": "LB",
-        "name": "Jack Kiser",
-        "since_week": 11,
-        "replaced": "Oren Burks",
-        "left_week": 12
-      },
       "00-0034754": {
         "pos": "LB",
         "name": "Oren Burks",
@@ -1364,11 +1371,11 @@
         "replaced": "Deshaun Watson",
         "left_week": null
       },
-      "00-0040466": {
+      "00-0040784": {
         "pos": "RB",
-        "name": "Raheim Sanders",
-        "since_week": 14,
-        "replaced": "Quinshon Judkins",
+        "name": "Quinshon Judkins",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0040162": {
@@ -1504,12 +1511,12 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0040784": {
+      "00-0040466": {
         "pos": "RB",
-        "name": "Quinshon Judkins",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "name": "Raheim Sanders",
+        "since_week": 14,
+        "replaced": "Quinshon Judkins",
+        "left_week": 16
       },
       "00-0036630": {
         "pos": "WR",
@@ -1590,11 +1597,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0039530": {
+      "00-0038041": {
         "pos": "TE",
-        "name": "Brevyn Spann-Ford",
-        "since_week": null,
-        "replaced": null,
+        "name": "Jake Ferguson",
+        "since_week": 12,
+        "replaced": "Brevyn Spann-Ford",
         "left_week": null
       },
       "00-0039341": {
@@ -1702,12 +1709,12 @@
         "replaced": "Markquese Bell",
         "left_week": null
       },
-      "00-0038041": {
+      "00-0039530": {
         "pos": "TE",
-        "name": "Jake Ferguson",
-        "since_week": 12,
-        "replaced": "Brevyn Spann-Ford",
-        "left_week": 15
+        "name": "Brevyn Spann-Ford",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 16
       },
       "00-0038551": {
         "pos": "RB",
@@ -1844,11 +1851,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0037799": {
+      "00-0036952": {
         "pos": "LB",
-        "name": "Dondrea Tillman",
-        "since_week": 15,
-        "replaced": "Jonathon Cooper",
+        "name": "Jonathon Cooper",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0038552": {
@@ -1879,12 +1886,12 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036952": {
+      "00-0037799": {
         "pos": "LB",
-        "name": "Jonathon Cooper",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "name": "Dondrea Tillman",
+        "since_week": 15,
+        "replaced": "Jonathon Cooper",
+        "left_week": 16
       },
       "00-0039868": {
         "pos": "WR",
@@ -1951,16 +1958,23 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0038896": {
+      "00-0039364": {
         "pos": "RB",
-        "name": "Jacob Saylors",
-        "since_week": 14,
-        "replaced": "Jahmyr Gibbs",
+        "name": "Sione Vaki",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0037240": {
         "pos": "WR",
         "name": "Jameson Williams",
+        "since_week": null,
+        "replaced": null,
+        "left_week": null
+      },
+      "00-0036963": {
+        "pos": "WR",
+        "name": "Amon-Ra St. Brown",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -1972,13 +1986,6 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0037524": {
-        "pos": "WR",
-        "name": "Tay Martin",
-        "since_week": 15,
-        "replaced": "Amon-Ra St. Brown",
-        "left_week": null
-      },
       "00-0039065": {
         "pos": "TE",
         "name": "Sam LaPorta",
@@ -1986,11 +1993,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036905": {
+      "00-0029963": {
         "pos": "LT",
-        "name": "Larry Borom",
-        "since_week": 14,
-        "replaced": "Penei Sewell",
+        "name": "Chris Hubbard",
+        "since_week": 15,
+        "replaced": null,
         "left_week": null
       },
       "00-0039408": {
@@ -2014,11 +2021,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0029963": {
+      "00-0036905": {
         "pos": "RT",
-        "name": "Chris Hubbard",
-        "since_week": 15,
-        "replaced": null,
+        "name": "Larry Borom",
+        "since_week": 14,
+        "replaced": "Penei Sewell",
         "left_week": null
       },
       "00-0036964": {
@@ -2064,7 +2071,7 @@
         "left_week": null
       },
       "00-0039141": {
-        "pos": "SS",
+        "pos": "SCB",
         "name": "Brian Branch",
         "since_week": null,
         "replaced": null,
@@ -2077,19 +2084,26 @@
         "replaced": "Chuck Clark",
         "left_week": null
       },
-      "00-0036963": {
-        "pos": "WR",
-        "name": "Amon-Ra St. Brown",
+      "00-0033294": {
+        "pos": "SS",
+        "name": "Chuck Clark",
         "since_week": null,
         "replaced": null,
-        "left_week": 15
+        "left_week": null
       },
-      "00-0039364": {
+      "00-0038896": {
         "pos": "RB",
-        "name": "Sione Vaki",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "name": "Jacob Saylors",
+        "since_week": 14,
+        "replaced": "Jahmyr Gibbs",
+        "left_week": 16
+      },
+      "00-0037524": {
+        "pos": "WR",
+        "name": "Tay Martin",
+        "since_week": 15,
+        "replaced": "Amon-Ra St. Brown",
+        "left_week": 16
       },
       "00-0037197": {
         "pos": "RB",
@@ -2104,13 +2118,6 @@
         "since_week": 13,
         "replaced": "Blake Miller",
         "left_week": 15
-      },
-      "00-0033294": {
-        "pos": "FS",
-        "name": "Chuck Clark",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 14
       },
       "00-0036880": {
         "pos": "LT",
@@ -2410,11 +2417,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0039849": {
+      "00-0038608": {
         "pos": "WR",
-        "name": "Marvin Harrison Jr.",
-        "since_week": 15,
-        "replaced": "Kayshon Boutte",
+        "name": "Kayshon Boutte",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0034383": {
@@ -2452,11 +2459,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0032071": {
+      "00-0034836": {
         "pos": "RT",
-        "name": "Trent Brown",
-        "since_week": null,
-        "replaced": null,
+        "name": "Braden Smith",
+        "since_week": 13,
+        "replaced": "Trent Brown",
         "left_week": null
       },
       "00-0038599": {
@@ -2473,11 +2480,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0032759": {
+      "00-0038127": {
         "pos": "DT",
-        "name": "Sheldon Rankins",
-        "since_week": 15,
-        "replaced": "Logan Hall",
+        "name": "Logan Hall",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0041465": {
@@ -2522,19 +2529,26 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0038608": {
+      "00-0039849": {
         "pos": "WR",
-        "name": "Kayshon Boutte",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "name": "Marvin Harrison Jr.",
+        "since_week": 15,
+        "replaced": "Kayshon Boutte",
+        "left_week": 16
       },
-      "00-0038127": {
-        "pos": "DT",
-        "name": "Logan Hall",
+      "00-0032071": {
+        "pos": "RT",
+        "name": "Trent Brown",
         "since_week": null,
         "replaced": null,
-        "left_week": 15
+        "left_week": 16
+      },
+      "00-0032759": {
+        "pos": "DT",
+        "name": "Sheldon Rankins",
+        "since_week": 15,
+        "replaced": "Logan Hall",
+        "left_week": 16
       },
       "00-0036981": {
         "pos": "DT",
@@ -2548,13 +2562,6 @@
         "name": "Tank Dell",
         "since_week": 13,
         "replaced": "Kayshon Boutte",
-        "left_week": 15
-      },
-      "00-0034836": {
-        "pos": "RT",
-        "name": "Braden Smith",
-        "since_week": 13,
-        "replaced": "Trent Brown",
         "left_week": 15
       },
       "00-0035685": {
@@ -2608,11 +2615,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0035021": {
+      "00-0039816": {
         "pos": "WR",
-        "name": "Ashton Dulin",
-        "since_week": null,
-        "replaced": null,
+        "name": "Anthony Gould",
+        "since_week": 16,
+        "replaced": "Ashton Dulin",
         "left_week": null
       },
       "00-0040128": {
@@ -2664,25 +2671,18 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0041111": {
+      "00-0034825": {
         "pos": "EDGE",
-        "name": "Caden Curry",
-        "since_week": 14,
-        "replaced": "Arden Key",
+        "name": "Arden Key",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
-      "00-0033952": {
+      "00-0039031": {
         "pos": "DT",
-        "name": "Grover Stewart",
-        "since_week": null,
-        "replaced": null,
-        "left_week": null
-      },
-      "00-0041039": {
-        "pos": "LB",
-        "name": "CJ Allen",
-        "since_week": null,
-        "replaced": null,
+        "name": "Adetomiwa Adebawore",
+        "since_week": 16,
+        "replaced": "Grover Stewart",
         "left_week": null
       },
       "00-0041518": {
@@ -2690,6 +2690,13 @@
         "name": "Bryce Boettcher",
         "since_week": null,
         "replaced": null,
+        "left_week": null
+      },
+      "00-0039178": {
+        "pos": "LB",
+        "name": "Austin Ajiake",
+        "since_week": 16,
+        "replaced": "CJ Allen",
         "left_week": null
       },
       "00-0034573": {
@@ -2720,12 +2727,33 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0034825": {
-        "pos": "EDGE",
-        "name": "Arden Key",
+      "00-0035021": {
+        "pos": "WR",
+        "name": "Ashton Dulin",
         "since_week": null,
         "replaced": null,
-        "left_week": 15
+        "left_week": 16
+      },
+      "00-0041111": {
+        "pos": "EDGE",
+        "name": "Caden Curry",
+        "since_week": 14,
+        "replaced": "Arden Key",
+        "left_week": 16
+      },
+      "00-0033952": {
+        "pos": "DT",
+        "name": "Grover Stewart",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 16
+      },
+      "00-0041039": {
+        "pos": "LB",
+        "name": "CJ Allen",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 16
       },
       "00-0040179": {
         "pos": "RB",
@@ -2764,11 +2792,11 @@
       }
     },
     "JAX": {
-      "00-0040234": {
+      "00-0036971": {
         "pos": "QB",
-        "name": "Quinn Ewers",
-        "since_week": 15,
-        "replaced": "Trevor Lawrence",
+        "name": "Trevor Lawrence",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0040719": {
@@ -2782,6 +2810,13 @@
         "pos": "RB",
         "name": "J.K. Dobbins",
         "since_week": 14,
+        "replaced": null,
+        "left_week": null
+      },
+      "00-0041106": {
+        "pos": "WR",
+        "name": "CJ Williams",
+        "since_week": null,
         "replaced": null,
         "left_week": null
       },
@@ -2799,13 +2834,6 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0041100": {
-        "pos": "WR",
-        "name": "Josh Cameron",
-        "since_week": 11,
-        "replaced": "CJ Williams",
-        "left_week": null
-      },
       "00-0038935": {
         "pos": "TE",
         "name": "Brenton Strange",
@@ -2813,10 +2841,10 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036655": {
+      "00-0040146": {
         "pos": "LT",
-        "name": "Cole Van Lanen",
-        "since_week": null,
+        "name": "Wyatt Milum",
+        "since_week": 13,
         "replaced": null,
         "left_week": null
       },
@@ -2876,11 +2904,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0034413": {
+      "00-0040209": {
         "pos": "LB",
-        "name": "Foyesade Oluokun",
-        "since_week": 15,
-        "replaced": "Jalen McLeod",
+        "name": "Jalen McLeod",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0040718": {
@@ -2918,38 +2946,38 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0041106": {
-        "pos": "WR",
-        "name": "CJ Williams",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
-      },
-      "00-0036971": {
+      "00-0040234": {
         "pos": "QB",
-        "name": "Trevor Lawrence",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "name": "Quinn Ewers",
+        "since_week": 15,
+        "replaced": "Trevor Lawrence",
+        "left_week": 16
       },
-      "00-0040209": {
-        "pos": "LB",
-        "name": "Jalen McLeod",
+      "00-0041100": {
+        "pos": "WR",
+        "name": "Josh Cameron",
+        "since_week": 11,
+        "replaced": "CJ Williams",
+        "left_week": 16
+      },
+      "00-0036655": {
+        "pos": "LT",
+        "name": "Cole Van Lanen",
         "since_week": null,
         "replaced": null,
-        "left_week": 15
+        "left_week": 16
+      },
+      "00-0034413": {
+        "pos": "LB",
+        "name": "Foyesade Oluokun",
+        "since_week": 15,
+        "replaced": "Jalen McLeod",
+        "left_week": 16
       },
       "00-0036985": {
         "pos": "C",
         "name": "Robert Hainsey",
         "since_week": null,
-        "replaced": null,
-        "left_week": 15
-      },
-      "00-0040146": {
-        "pos": "RT",
-        "name": "Wyatt Milum",
-        "since_week": 13,
         "replaced": null,
         "left_week": 15
       },
@@ -3102,13 +3130,6 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0039324": {
-        "pos": "CB",
-        "name": "Chris Roland-Wallace",
-        "since_week": null,
-        "replaced": null,
-        "left_week": null
-      },
       "00-0040670": {
         "pos": "CB",
         "name": "Nohl Williams",
@@ -3116,11 +3137,18 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0041497": {
+      "00-0041543": {
+        "pos": "CB",
+        "name": "Mansoor Delane",
+        "since_week": 16,
+        "replaced": "Chris Roland-Wallace",
+        "left_week": null
+      },
+      "00-0036374": {
         "pos": "SCB",
-        "name": "Jadon Canady",
-        "since_week": null,
-        "replaced": null,
+        "name": "L'Jarius Sneed",
+        "since_week": 16,
+        "replaced": "Jadon Canady",
         "left_week": null
       },
       "00-0036380": {
@@ -3136,6 +3164,20 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0039324": {
+        "pos": "CB",
+        "name": "Chris Roland-Wallace",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 16
+      },
+      "00-0041497": {
+        "pos": "SCB",
+        "name": "Jadon Canady",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 16
       },
       "00-0040298": {
         "pos": "WR",
@@ -3209,25 +3251,18 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0040727": {
+        "pos": "WR",
+        "name": "Tre Harris",
+        "since_week": null,
+        "replaced": null,
+        "left_week": null
+      },
       "00-0038544": {
         "pos": "WR",
         "name": "Quentin Johnston",
         "since_week": null,
         "replaced": null,
-        "left_week": null
-      },
-      "00-0039915": {
-        "pos": "WR",
-        "name": "Ladd McConkey",
-        "since_week": 14,
-        "replaced": "Tre Harris",
-        "left_week": null
-      },
-      "00-0040184": {
-        "pos": "WR",
-        "name": "KeAndre Lambert-Smith",
-        "since_week": 14,
-        "replaced": "Tre Harris",
         "left_week": null
       },
       "00-0033885": {
@@ -3328,6 +3363,20 @@
         "replaced": "Tony Jefferson",
         "left_week": null
       },
+      "00-0039915": {
+        "pos": "WR",
+        "name": "Ladd McConkey",
+        "since_week": 14,
+        "replaced": "Tre Harris",
+        "left_week": 16
+      },
+      "00-0040184": {
+        "pos": "WR",
+        "name": "KeAndre Lambert-Smith",
+        "since_week": 14,
+        "replaced": "Tre Harris",
+        "left_week": 16
+      },
       "00-0038103": {
         "pos": "LG",
         "name": "Cole Strange",
@@ -3338,13 +3387,6 @@
       "00-0030294": {
         "pos": "SS",
         "name": "Tony Jefferson",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
-      },
-      "00-0040727": {
-        "pos": "WR",
-        "name": "Tre Harris",
         "since_week": null,
         "replaced": null,
         "left_week": 15
@@ -3428,11 +3470,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0033110": {
+      "00-0036244": {
         "pos": "TE",
-        "name": "Tyler Higbee",
-        "since_week": null,
-        "replaced": null,
+        "name": "Colby Parkinson",
+        "since_week": 12,
+        "replaced": "Tyler Higbee",
         "left_week": null
       },
       "00-0036603": {
@@ -3540,6 +3582,13 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0033110": {
+        "pos": "TE",
+        "name": "Tyler Higbee",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 16
+      },
       "00-0037191": {
         "pos": "CB",
         "name": "Trent McDuffie",
@@ -3567,13 +3616,6 @@
         "since_week": 11,
         "replaced": "Coleman Shelton",
         "left_week": 14
-      },
-      "00-0036244": {
-        "pos": "TE",
-        "name": "Colby Parkinson",
-        "since_week": 12,
-        "replaced": "Tyler Higbee",
-        "left_week": 13
       },
       "00-0036093": {
         "pos": "LG",
@@ -3619,11 +3661,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0037093": {
+      "00-0040729": {
         "pos": "WR",
-        "name": "Dareke Young",
-        "since_week": 15,
-        "replaced": "Jack Bech",
+        "name": "Jack Bech",
+        "since_week": 12,
+        "replaced": "Cody White",
         "left_week": null
       },
       "00-0039338": {
@@ -3731,12 +3773,12 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0040729": {
+      "00-0037093": {
         "pos": "WR",
-        "name": "Jack Bech",
-        "since_week": 12,
-        "replaced": "Cody White",
-        "left_week": 15
+        "name": "Dareke Young",
+        "since_week": 15,
+        "replaced": "Jack Bech",
+        "left_week": 16
       },
       "00-0039066": {
         "pos": "TE",
@@ -3761,9 +3803,16 @@
       }
     },
     "MIA": {
-      "00-0040014": {
+      "00-0038128": {
         "pos": "QB",
-        "name": "Kyle McCord",
+        "name": "Malik Willis",
+        "since_week": 16,
+        "replaced": "Kyle McCord",
+        "left_week": null
+      },
+      "00-0040198": {
+        "pos": "RB",
+        "name": "Ollie Gordon II",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -3773,13 +3822,6 @@
         "name": "Jaylen Wright",
         "since_week": null,
         "replaced": null,
-        "left_week": null
-      },
-      "00-0041096": {
-        "pos": "RB",
-        "name": "Kaytron Allen",
-        "since_week": 14,
-        "replaced": "Ollie Gordon II",
         "left_week": null
       },
       "00-0041525": {
@@ -3901,26 +3943,33 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036677": {
-        "pos": "SS",
-        "name": "Zayne Anderson",
-        "since_week": 15,
-        "replaced": "Dante Trader Jr.",
-        "left_week": null
-      },
-      "00-0040198": {
-        "pos": "RB",
-        "name": "Ollie Gordon II",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
-      },
       "00-0040182": {
         "pos": "SS",
         "name": "Dante Trader Jr.",
         "since_week": null,
         "replaced": null,
-        "left_week": 15
+        "left_week": null
+      },
+      "00-0040014": {
+        "pos": "QB",
+        "name": "Kyle McCord",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 16
+      },
+      "00-0041096": {
+        "pos": "RB",
+        "name": "Kaytron Allen",
+        "since_week": 14,
+        "replaced": "Ollie Gordon II",
+        "left_week": 16
+      },
+      "00-0036677": {
+        "pos": "SS",
+        "name": "Zayne Anderson",
+        "since_week": 15,
+        "replaced": "Dante Trader Jr.",
+        "left_week": 16
       },
       "00-0037549": {
         "pos": "SCB",
@@ -4078,11 +4127,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0035795": {
+      "00-0036222": {
         "pos": "CB",
-        "name": "James Pierre",
-        "since_week": 11,
-        "replaced": "Isaiah Rodgers",
+        "name": "Isaiah Rodgers",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0029606": {
@@ -4099,12 +4148,12 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036222": {
+      "00-0035795": {
         "pos": "CB",
-        "name": "Isaiah Rodgers",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 14
+        "name": "James Pierre",
+        "since_week": 11,
+        "replaced": "Isaiah Rodgers",
+        "left_week": 16
       },
       "00-0035272": {
         "pos": "LB",
@@ -4164,11 +4213,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0040131": {
+      "00-0037816": {
         "pos": "WR",
-        "name": "Kyle Williams",
-        "since_week": 13,
-        "replaced": "Efton Chism III",
+        "name": "Romeo Doubs",
+        "since_week": 16,
+        "replaced": "Kyle Williams",
         "left_week": null
       },
       "00-0033090": {
@@ -4269,6 +4318,13 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0040131": {
+        "pos": "WR",
+        "name": "Kyle Williams",
+        "since_week": 13,
+        "replaced": "Efton Chism III",
+        "left_week": 16
+      },
       "00-0040563": {
         "pos": "WR",
         "name": "Efton Chism III",
@@ -4334,11 +4390,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0041029": {
+      "00-0041067": {
         "pos": "WR",
-        "name": "Jordyn Tyson",
-        "since_week": 14,
-        "replaced": "Bryce Lance",
+        "name": "Bryce Lance",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0036040": {
@@ -4411,18 +4467,18 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0037250": {
+        "pos": "CB",
+        "name": "Martin Emerson Jr.",
+        "since_week": null,
+        "replaced": null,
+        "left_week": null
+      },
       "00-0040293": {
         "pos": "CB",
         "name": "Michael Reid",
         "since_week": null,
         "replaced": null,
-        "left_week": null
-      },
-      "00-0039860": {
-        "pos": "CB",
-        "name": "Kool-Aid McKinstry",
-        "since_week": 11,
-        "replaced": "Martin Emerson Jr.",
         "left_week": null
       },
       "00-0040643": {
@@ -4446,19 +4502,19 @@
         "replaced": "Justin Reid",
         "left_week": null
       },
-      "00-0041067": {
+      "00-0041029": {
         "pos": "WR",
-        "name": "Bryce Lance",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "name": "Jordyn Tyson",
+        "since_week": 14,
+        "replaced": "Bryce Lance",
+        "left_week": 16
       },
-      "00-0037250": {
+      "00-0039860": {
         "pos": "CB",
-        "name": "Martin Emerson Jr.",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "name": "Kool-Aid McKinstry",
+        "since_week": 11,
+        "replaced": "Martin Emerson Jr.",
+        "left_week": 16
       },
       "00-0038616": {
         "pos": "CB",
@@ -4553,11 +4609,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0038938": {
+      "00-0036309": {
         "pos": "WR",
-        "name": "Jalin Hyatt",
-        "since_week": 15,
-        "replaced": "Darnell Mooney",
+        "name": "Darnell Mooney",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0037838": {
@@ -4665,16 +4721,16 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0038938": {
+        "pos": "WR",
+        "name": "Jalin Hyatt",
+        "since_week": 15,
+        "replaced": "Darnell Mooney",
+        "left_week": 16
+      },
       "00-0039446": {
         "pos": "C",
         "name": "Bryan Hudson",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
-      },
-      "00-0036309": {
-        "pos": "WR",
-        "name": "Darnell Mooney",
         "since_week": null,
         "replaced": null,
         "left_week": 15
@@ -4835,16 +4891,16 @@
         "replaced": "Jowon Briggs",
         "left_week": null
       },
-      "00-0029607": {
+      "00-0036500": {
         "pos": "LB",
-        "name": "Demario Davis",
+        "name": "Jamien Sherwood",
         "since_week": null,
         "replaced": null,
         "left_week": null
       },
-      "00-0036500": {
+      "00-0029607": {
         "pos": "LB",
-        "name": "Jamien Sherwood",
+        "name": "Demario Davis",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -4914,11 +4970,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0038555": {
+      "00-0034844": {
         "pos": "RB",
-        "name": "Tank Bigsby",
-        "since_week": 15,
-        "replaced": "Will Shipley",
+        "name": "Saquon Barkley",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0039746": {
@@ -4935,6 +4991,13 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0040024": {
+        "pos": "WR",
+        "name": "Darius Cooper",
+        "since_week": null,
+        "replaced": null,
+        "left_week": null
+      },
       "00-0036912": {
         "pos": "WR",
         "name": "DeVonta Smith",
@@ -4942,18 +5005,11 @@
         "replaced": "Dontayvion Wicks",
         "left_week": null
       },
-      "00-0036980": {
-        "pos": "WR",
-        "name": "Elijah Moore",
-        "since_week": 15,
-        "replaced": "Darius Cooper",
-        "left_week": null
-      },
-      "00-0030061": {
+      "00-0034351": {
         "pos": "TE",
-        "name": "Zach Ertz",
-        "since_week": 15,
-        "replaced": "Dallas Goedert",
+        "name": "Dallas Goedert",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0034429": {
@@ -4970,11 +5026,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0040587": {
+      "00-0040631": {
         "pos": "C",
-        "name": "Drew Kendall",
-        "since_week": null,
-        "replaced": null,
+        "name": "Willie Lampkin",
+        "since_week": 16,
+        "replaced": "Drew Kendall",
         "left_week": null
       },
       "00-0039001": {
@@ -5047,26 +5103,33 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0034844": {
+      "00-0038555": {
         "pos": "RB",
-        "name": "Saquon Barkley",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "name": "Tank Bigsby",
+        "since_week": 15,
+        "replaced": "Will Shipley",
+        "left_week": 16
       },
-      "00-0040024": {
+      "00-0036980": {
         "pos": "WR",
-        "name": "Darius Cooper",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "name": "Elijah Moore",
+        "since_week": 15,
+        "replaced": "Darius Cooper",
+        "left_week": 16
       },
-      "00-0034351": {
+      "00-0030061": {
         "pos": "TE",
-        "name": "Dallas Goedert",
+        "name": "Zach Ertz",
+        "since_week": 15,
+        "replaced": "Dallas Goedert",
+        "left_week": 16
+      },
+      "00-0040587": {
+        "pos": "C",
+        "name": "Drew Kendall",
         "since_week": null,
         "replaced": null,
-        "left_week": 15
+        "left_week": 16
       },
       "00-0041483": {
         "pos": "TE",
@@ -5345,18 +5408,18 @@
         "replaced": "Drew Lock",
         "left_week": null
       },
+      "00-0039165": {
+        "pos": "RB",
+        "name": "Zach Charbonnet",
+        "since_week": null,
+        "replaced": null,
+        "left_week": null
+      },
       "00-0038797": {
         "pos": "RB",
         "name": "Emanuel Wilson",
         "since_week": 14,
         "replaced": "Jadarian Price",
-        "left_week": null
-      },
-      "00-0037745": {
-        "pos": "RB",
-        "name": "Velus Jones Jr.",
-        "since_week": 15,
-        "replaced": "Zach Charbonnet",
         "left_week": null
       },
       "00-0037156": {
@@ -5436,6 +5499,13 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0031411": {
+        "pos": "LB",
+        "name": "DeMarcus Lawrence",
+        "since_week": null,
+        "replaced": null,
+        "left_week": null
+      },
       "00-0034350": {
         "pos": "LB",
         "name": "Uchenna Nwosu",
@@ -5443,23 +5513,16 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036994": {
-        "pos": "LB",
-        "name": "Ernest Jones IV",
-        "since_week": 15,
-        "replaced": "DeMarcus Lawrence",
+      "00-0039169": {
+        "pos": "CB",
+        "name": "Devon Witherspoon",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0037137": {
         "pos": "CB",
         "name": "Josh Jobe",
-        "since_week": null,
-        "replaced": null,
-        "left_week": null
-      },
-      "00-0039169": {
-        "pos": "CB",
-        "name": "Devon Witherspoon",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -5478,26 +5541,33 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0038765": {
+        "pos": "SS",
+        "name": "Ty Okada",
+        "since_week": null,
+        "replaced": null,
+        "left_week": null
+      },
+      "00-0037745": {
+        "pos": "RB",
+        "name": "Velus Jones Jr.",
+        "since_week": 15,
+        "replaced": "Zach Charbonnet",
+        "left_week": 16
+      },
+      "00-0036994": {
+        "pos": "LB",
+        "name": "Ernest Jones IV",
+        "since_week": 15,
+        "replaced": "DeMarcus Lawrence",
+        "left_week": 16
+      },
       "00-0037323": {
         "pos": "SS",
         "name": "Rodney Thomas II",
         "since_week": 15,
         "replaced": "Bud Clark",
-        "left_week": null
-      },
-      "00-0039165": {
-        "pos": "RB",
-        "name": "Zach Charbonnet",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
-      },
-      "00-0031411": {
-        "pos": "LB",
-        "name": "DeMarcus Lawrence",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "left_week": 16
       },
       "00-0041463": {
         "pos": "SS",
@@ -5509,13 +5579,6 @@
       "00-0040647": {
         "pos": "EDGE",
         "name": "Rylie Mills",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
-      },
-      "00-0038765": {
-        "pos": "SS",
-        "name": "Ty Okada",
         "since_week": null,
         "replaced": null,
         "left_week": 15
@@ -5571,18 +5634,18 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0031408": {
+        "pos": "WR",
+        "name": "Mike Evans",
+        "since_week": null,
+        "replaced": null,
+        "left_week": null
+      },
       "00-0040172": {
         "pos": "WR",
         "name": "Jordan Watkins",
         "since_week": null,
         "replaced": null,
-        "left_week": null
-      },
-      "00-0030279": {
-        "pos": "WR",
-        "name": "Keenan Allen",
-        "since_week": 15,
-        "replaced": "Mike Evans",
         "left_week": null
       },
       "00-0033288": {
@@ -5662,6 +5725,13 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0036563": {
+        "pos": "CB",
+        "name": "Deommodore Lenoir",
+        "since_week": null,
+        "replaced": null,
+        "left_week": null
+      },
       "00-0040152": {
         "pos": "SCB",
         "name": "Upton Stout",
@@ -5683,19 +5753,12 @@
         "replaced": "Malik Mustapha",
         "left_week": null
       },
-      "00-0031408": {
+      "00-0030279": {
         "pos": "WR",
-        "name": "Mike Evans",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
-      },
-      "00-0036563": {
-        "pos": "CB",
-        "name": "Deommodore Lenoir",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
+        "name": "Keenan Allen",
+        "since_week": 15,
+        "replaced": "Mike Evans",
+        "left_week": 16
       },
       "00-0039365": {
         "pos": "WR",
@@ -5748,18 +5811,18 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0039361": {
+        "pos": "RB",
+        "name": "Bucky Irving",
+        "since_week": null,
+        "replaced": null,
+        "left_week": null
+      },
       "00-0038951": {
         "pos": "RB",
         "name": "Sean Tucker",
         "since_week": 13,
         "replaced": "Kenny Gainwell",
-        "left_week": null
-      },
-      "00-0040429": {
-        "pos": "RB",
-        "name": "Josh Williams",
-        "since_week": 14,
-        "replaced": "Sean Tucker",
         "left_week": null
       },
       "00-0040129": {
@@ -5881,11 +5944,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036993": {
+      "00-0036411": {
         "pos": "FS",
-        "name": "Ifeatu Melifonwu",
-        "since_week": 11,
-        "replaced": "Antoine Winfield Jr.",
+        "name": "Antoine Winfield Jr.",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0039846": {
@@ -5895,25 +5958,25 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0040429": {
+        "pos": "RB",
+        "name": "Josh Williams",
+        "since_week": 14,
+        "replaced": "Sean Tucker",
+        "left_week": 16
+      },
+      "00-0036993": {
+        "pos": "FS",
+        "name": "Ifeatu Melifonwu",
+        "since_week": 11,
+        "replaced": "Antoine Winfield Jr.",
+        "left_week": 16
+      },
       "00-0032889": {
         "pos": "EDGE",
         "name": "A'Shawn Robinson",
         "since_week": 11,
         "replaced": "DeMonte Capehart",
-        "left_week": 15
-      },
-      "00-0039361": {
-        "pos": "RB",
-        "name": "Bucky Irving",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 15
-      },
-      "00-0036411": {
-        "pos": "FS",
-        "name": "Antoine Winfield Jr.",
-        "since_week": null,
-        "replaced": null,
         "left_week": 15
       },
       "00-0041079": {
@@ -5967,18 +6030,18 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0041438": {
+        "pos": "WR",
+        "name": "Carnell Tate",
+        "since_week": null,
+        "replaced": null,
+        "left_week": null
+      },
       "00-0034837": {
         "pos": "WR",
         "name": "Calvin Ridley",
         "since_week": null,
         "replaced": null,
-        "left_week": null
-      },
-      "00-0040522": {
-        "pos": "WR",
-        "name": "Xavier Restrepo",
-        "since_week": 15,
-        "replaced": "Carnell Tate",
         "left_week": null
       },
       "00-0040584": {
@@ -5995,11 +6058,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0038536": {
+      "00-0039034": {
         "pos": "LG",
-        "name": "Chandler Zavala",
-        "since_week": null,
-        "replaced": null,
+        "name": "Peter Skoronski",
+        "since_week": 16,
+        "replaced": "Chandler Zavala",
         "left_week": null
       },
       "00-0034112": {
@@ -6023,16 +6086,16 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0037663": {
-        "pos": "EDGE",
-        "name": "Jermaine Johnson II",
+      "00-0039858": {
+        "pos": "LB",
+        "name": "Cedric Gray",
         "since_week": null,
         "replaced": null,
         "left_week": null
       },
-      "00-0039858": {
-        "pos": "LB",
-        "name": "Cedric Gray",
+      "00-0037663": {
+        "pos": "EDGE",
+        "name": "Jermaine Johnson II",
         "since_week": null,
         "replaced": null,
         "left_week": null
@@ -6079,12 +6142,19 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0041438": {
+      "00-0040522": {
         "pos": "WR",
-        "name": "Carnell Tate",
+        "name": "Xavier Restrepo",
+        "since_week": 15,
+        "replaced": "Carnell Tate",
+        "left_week": 16
+      },
+      "00-0038536": {
+        "pos": "LG",
+        "name": "Chandler Zavala",
         "since_week": null,
         "replaced": null,
-        "left_week": 15
+        "left_week": 16
       },
       "00-0040881": {
         "pos": "RG",
