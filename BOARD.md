@@ -4,14 +4,14 @@
 
 | | |
 |---|---|
-| Generated | 2026-12-23T11:24:16.356Z |
+| Generated | 2026-12-23T11:46:11.337Z |
 | Mode | AUTOMATIC (data-board.yml) |
-| Commit | `8af28d1` |
+| Commit | `01b3822` |
 | Rows in board | 1032 |
 | Draftable skill rows (ranked below) | 495 |
 | Verifier | 21/21 checks passed |
 | Schema version | 3 |
-| Board generated | 2026-12-23T11:24:13.809Z |
+| Board generated | 2026-12-23T11:46:07.601Z |
 | Availability generated | 2026-12-23T11:22:07.365Z |
 
 **Recommendation column** — v1 (VORP) and v2 (β total_score_beta) agreement per row. 
