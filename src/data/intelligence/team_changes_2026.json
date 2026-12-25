@@ -2,7 +2,7 @@
   "meta": {
     "season": 2026,
     "source_season": 2026,
-    "generated_at": "2026-12-25T11:29:08.406Z",
+    "generated_at": "2026-12-25T11:44:49.227Z",
     "generated_by": "scripts/build-team-changes.js",
     "label": "Updated December 25, 2026",
     "label_basis": "the build's own time (generated_at) as a calendar date in US Eastern time, the date a reader sees on the card",
@@ -13,7 +13,7 @@
       "latest_transactions_week": 16,
       "latest_report_week": 15
     },
-    "total_items": 153,
+    "total_items": 154,
     "first_build": false,
     "state_reset": null,
     "injury_report_weeks_behind": {},
@@ -42,7 +42,7 @@
       },
       {
         "file": "src/data/rosters2026.js",
-        "generated": "2026-12-25T11:29:04.162Z"
+        "generated": "2026-12-25T11:44:45.344Z"
       },
       {
         "file": "src/data/intelligence/weekly_actuals_2026.json",
@@ -50,7 +50,7 @@
       },
       {
         "file": "data/team_changes_starters.json",
-        "generated": "2026-12-24T11:52:58.101Z"
+        "generated": "2026-12-25T11:29:08.406Z"
       },
       {
         "file": "data/team_changes_weights.json",
@@ -212,11 +212,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -232,11 +232,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -564,11 +564,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -814,6 +814,26 @@
         "matters": true
       },
       {
+        "gsis_id": "00-0037799",
+        "name": "Dondrea Tillman",
+        "position": "LB",
+        "week": 15,
+        "kind": "role",
+        "detail": "new_starter",
+        "sentence": "Dondrea Tillman moved into the starting lineup at linebacker on the depth chart before week 15, in place of Jonathon Cooper.",
+        "sources": [
+          {
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-25T11:44:45.344Z"
+          },
+          {
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-25T11:29:08.406Z"
+          }
+        ],
+        "matters": true
+      },
+      {
         "gsis_id": "00-0040134",
         "name": "Pat Bryant",
         "position": "WR",
@@ -824,11 +844,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -1180,11 +1200,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -1270,11 +1290,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -1340,11 +1360,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -1360,11 +1380,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -1512,11 +1532,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -1532,11 +1552,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -1774,11 +1794,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -1860,11 +1880,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -2028,11 +2048,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -2048,11 +2068,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true
@@ -2250,11 +2270,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:29:04.162Z"
+            "generated": "2026-12-25T11:44:45.344Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-24T11:52:58.101Z"
+            "generated": "2026-12-25T11:29:08.406Z"
           }
         ],
         "matters": true

@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| This build | 2026-12-25T11:29:07.948Z |
+| This build | 2026-12-25T11:44:48.870Z |
 | Mode | AUTOMATIC (data-board.yml) |
-| Prior build | 2026-12-24T11:52:57.694Z |
+| Prior build | 2026-12-25T11:29:07.949Z |
 | Ranked rows this build | 492 |
-| Ranked rows prior build | 491 |
+| Ranked rows prior build | 492 |
 
 ---
 ## Risers (moved up ≥3 ranks)
@@ -18,9 +18,7 @@ _None._
 _None._
 
 ## New entrants (in this build, not in the prior one; up to 20)
-| # | Player | Pos | Team | VORP |
-|---:|---|:---:|:---:|---:|
-| 170 | Jeremiyah Love | RB | ARI | -61 |
+_None._
 
 ## Dropped (in the prior build, not in this one; up to 20)
 _None._
