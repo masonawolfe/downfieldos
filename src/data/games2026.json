@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:44:49.112Z",
+  "generated_at": "2026-12-26T10:56:23.077Z",
   "source_season": 2026,
   "sources": [
     "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
@@ -4310,16 +4310,16 @@
       "gametime": "13:00",
       "home": "CHI",
       "away": "GB",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
+      "home_score": 21,
+      "away_score": 19,
+      "total": 40,
       "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
+      "winner": "CHI",
+      "margin": 2,
+      "played": true,
       "home_stats": null,
       "away_stats": null,
-      "narrative": "GB at CHI. Kickoff Friday 13:00 ET."
+      "narrative": "CHI 21, GB 19. nail-biter."
     },
     {
       "gameId": "2026_16_BUF_DEN",
@@ -4329,16 +4329,16 @@
       "gametime": "16:30",
       "home": "DEN",
       "away": "BUF",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
+      "home_score": 20,
+      "away_score": 24,
+      "total": 44,
       "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
+      "winner": "BUF",
+      "margin": 4,
+      "played": true,
       "home_stats": null,
       "away_stats": null,
-      "narrative": "BUF at DEN. Kickoff Friday 16:30 ET."
+      "narrative": "BUF 24, DEN 20. tight one-score win."
     },
     {
       "gameId": "2026_16_LA_SEA",
@@ -4348,16 +4348,16 @@
       "gametime": "20:15",
       "home": "SEA",
       "away": "LAR",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
+      "home_score": 20,
+      "away_score": 13,
+      "total": 33,
       "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
+      "winner": "SEA",
+      "margin": 7,
+      "played": true,
       "home_stats": null,
       "away_stats": null,
-      "narrative": "LAR at SEA. Kickoff Friday 20:15 ET."
+      "narrative": "SEA 20, LAR 13. tight one-score win."
     },
     {
       "gameId": "2026_16_CIN_IND",

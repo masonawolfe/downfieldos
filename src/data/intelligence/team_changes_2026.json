@@ -2,18 +2,18 @@
   "meta": {
     "season": 2026,
     "source_season": 2026,
-    "generated_at": "2026-12-25T11:44:49.227Z",
+    "generated_at": "2026-12-26T10:56:23.246Z",
     "generated_by": "scripts/build-team-changes.js",
-    "label": "Updated December 25, 2026",
+    "label": "Updated December 26, 2026",
     "label_basis": "the build's own time (generated_at) as a calendar date in US Eastern time, the date a reader sees on the card",
     "graded_week": 15,
     "week_now": 16,
     "week_now_basis": {
       "graded_plus_one": 16,
       "latest_transactions_week": 16,
-      "latest_report_week": 15
+      "latest_report_week": 16
     },
-    "total_items": 154,
+    "total_items": 160,
     "first_build": false,
     "state_reset": null,
     "injury_report_weeks_behind": {},
@@ -30,11 +30,11 @@
     "sources": [
       {
         "file": "src/data/intelligence/injuries_2026.json",
-        "generated": "2026-12-23T12:11:25.443Z"
+        "generated": "2026-12-25T12:01:33.424Z"
       },
       {
         "file": "src/data/intelligence/availability_2026.json",
-        "generated": "2026-12-25T11:27:27.148Z"
+        "generated": "2026-12-26T10:54:37.700Z"
       },
       {
         "file": "src/data/intelligence/weekly_transactions_2026.json",
@@ -42,7 +42,7 @@
       },
       {
         "file": "src/data/rosters2026.js",
-        "generated": "2026-12-25T11:44:45.344Z"
+        "generated": "2026-12-26T10:56:17.156Z"
       },
       {
         "file": "src/data/intelligence/weekly_actuals_2026.json",
@@ -50,7 +50,7 @@
       },
       {
         "file": "data/team_changes_starters.json",
-        "generated": "2026-12-25T11:29:08.406Z"
+        "generated": "2026-12-25T11:44:49.227Z"
       },
       {
         "file": "data/team_changes_weights.json",
@@ -91,7 +91,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -123,11 +123,11 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -143,7 +143,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -159,7 +159,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -193,7 +193,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -212,11 +212,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-26T10:56:17.156Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
         "matters": true
@@ -232,11 +232,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-26T10:56:17.156Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
         "matters": true
@@ -271,7 +271,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -291,7 +291,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -307,7 +307,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -323,7 +323,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -332,23 +332,43 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0040636",
-        "name": "Keyon Martin",
-        "position": "CB",
-        "week": 15,
+        "gsis_id": "00-0040978",
+        "name": "Ethan Burke",
+        "position": "LB",
+        "week": 16,
+        "kind": "role",
+        "detail": "new_starter",
+        "sentence": "Ethan Burke moved into the starting lineup at linebacker on the depth chart before week 16, in place of Mike Green.",
         "sources": [
           {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-26T10:56:17.156Z"
+          },
+          {
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Cornerback Keyon Martin was listed out on the week 15 injury report.",
-        "matters": false
+        "matters": true
       }
     ],
     "BUF": [
+      {
+        "gsis_id": "00-0036914",
+        "name": "Greg Rousseau",
+        "position": "LB",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Linebacker Greg Rousseau is listed questionable on the week 16 injury report.",
+        "matters": true
+      },
       {
         "gsis_id": "00-0037034",
         "name": "Dee Alford",
@@ -361,7 +381,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -370,35 +390,51 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0036914",
-        "name": "Greg Rousseau",
-        "position": "LB",
-        "week": 15,
+        "gsis_id": "00-0035667",
+        "name": "Greg Gaines",
+        "position": "DT",
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Linebacker Greg Rousseau was listed questionable on the week 15 injury report.",
-        "matters": true
+        "detail": "out",
+        "sentence": "Defensive tackle Greg Gaines is listed out on the week 16 injury report.",
+        "matters": false
       },
       {
         "gsis_id": "00-0040363",
         "name": "Keleki Latu",
         "position": "TE",
-        "week": 15,
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Tight end Keleki Latu was listed out on the week 15 injury report.",
+        "sentence": "Tight end Keleki Latu is listed out on the week 16 injury report.",
+        "matters": false
+      },
+      {
+        "gsis_id": "00-0040132",
+        "name": "Landon Jackson",
+        "position": "DE",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Defensive end Landon Jackson is listed out on the week 16 injury report.",
         "matters": false
       }
     ],
@@ -411,7 +447,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -427,7 +463,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -447,7 +483,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -463,7 +499,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -479,7 +515,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -490,121 +526,157 @@
     ],
     "CHI": [
       {
-        "gsis_id": "00-0035357",
-        "name": "Cam Lewis",
-        "position": "S",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Safety Cam Lewis was listed out on the week 15 injury report.",
-        "matters": true
-      },
-      {
         "gsis_id": "00-0038568",
         "name": "Clark Phillips III",
         "position": "CB",
-        "week": 15,
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Cornerback Clark Phillips III was listed out on the week 15 injury report.",
+        "sentence": "Cornerback Clark Phillips III is listed out on the week 16 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0037096",
+        "name": "Elijah Hicks",
+        "position": "S",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Safety Elijah Hicks is listed out on the week 16 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0038111",
+        "name": "Kyler Gordon",
+        "position": "CB",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Cornerback Kyler Gordon is listed out on the week 16 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0035357",
+        "name": "Cam Lewis",
+        "position": "S",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-26T10:54:37.700Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "back",
+        "sentence": "Safety Cam Lewis was listed out for week 15 and is not listed out for week 16.",
         "matters": true
       },
       {
         "gsis_id": "00-0040126",
         "name": "Colston Loveland",
         "position": "TE",
-        "week": 15,
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Tight end Colston Loveland was listed out on the week 15 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0039840",
-        "name": "Austin Booker",
-        "position": "DE",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Defensive end Austin Booker was listed questionable on the week 15 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0035647",
-        "name": "Montez Sweat",
-        "position": "EDGE",
-        "week": 15,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Montez Sweat moved into the starting lineup at edge rusher on the depth chart before week 15, in place of Austin Booker.",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           },
           {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
+        "kind": "out_or_back",
+        "detail": "back",
+        "sentence": "Tight end Colston Loveland was listed out for week 15 and is not listed out for week 16.",
         "matters": true
       }
     ],
     "CIN": [
       {
-        "gsis_id": "00-0034754",
-        "name": "Oren Burks",
+        "gsis_id": "00-0039313",
+        "name": "Swayze Bozeman",
         "position": "LB",
-        "week": 15,
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "doubtful",
-        "sentence": "Linebacker Oren Burks was listed doubtful on the week 15 injury report.",
+        "detail": "out",
+        "sentence": "Linebacker Swayze Bozeman is listed out on the week 16 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0033526",
-        "name": "Samaje Perine",
+        "gsis_id": "00-0038597",
+        "name": "Chase Brown",
         "position": "RB",
-        "week": 15,
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Running back Samaje Perine was listed questionable on the week 15 injury report.",
+        "sentence": "Running back Chase Brown is listed questionable on the week 16 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0041069",
+        "name": "Colbie Young",
+        "position": "WR",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Wide receiver Colbie Young is listed questionable on the week 16 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0034754",
+        "name": "Oren Burks",
+        "position": "LB",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Linebacker Oren Burks is listed questionable on the week 16 injury report.",
         "matters": true
       },
       {
@@ -633,7 +705,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -649,7 +721,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -681,7 +753,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -719,7 +791,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -751,11 +823,11 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -771,7 +843,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -801,16 +873,48 @@
         "gsis_id": "00-0036952",
         "name": "Jonathon Cooper",
         "position": "LB",
-        "week": 15,
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Linebacker Jonathon Cooper was listed out on the week 15 injury report.",
+        "sentence": "Linebacker Jonathon Cooper is listed out on the week 16 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0035763",
+        "name": "Malcolm Roach",
+        "position": "DT",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Defensive tackle Malcolm Roach is listed questionable on the week 16 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0034847",
+        "name": "Mike McGlinchey",
+        "position": "T",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Tackle Mike McGlinchey is listed questionable on the week 16 injury report.",
         "matters": true
       },
       {
@@ -824,11 +928,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-26T10:56:17.156Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
         "matters": true
@@ -844,11 +948,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-26T10:56:17.156Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
         "matters": true
@@ -879,7 +983,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -895,7 +999,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -911,7 +1015,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -927,7 +1031,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -937,6 +1041,38 @@
       }
     ],
     "GB": [
+      {
+        "gsis_id": "00-0041470",
+        "name": "Brandon Cisse",
+        "position": "CB",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Cornerback Brandon Cisse is listed out on the week 16 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0040016",
+        "name": "Warren Brinson",
+        "position": "DT",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Defensive tackle Warren Brinson is listed questionable on the week 16 injury report.",
+        "matters": true
+      },
       {
         "gsis_id": "00-0038398",
         "name": "Karl Brooks",
@@ -949,7 +1085,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -969,7 +1105,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -978,51 +1114,23 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0041470",
-        "name": "Brandon Cisse",
-        "position": "CB",
+        "gsis_id": "00-0033858",
+        "name": "Jonnu Smith",
+        "position": "TE",
         "week": 15,
+        "kind": "role",
+        "detail": "new_starter",
+        "sentence": "Jonnu Smith moved into the starting lineup at tight end on the depth chart before week 15, in place of Mark Redman.",
         "sources": [
           {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Cornerback Brandon Cisse was listed out on the week 15 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0040016",
-        "name": "Warren Brinson",
-        "position": "DT",
-        "week": 15,
-        "sources": [
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-26T10:56:17.156Z"
+          },
           {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Defensive tackle Warren Brinson was listed out on the week 15 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0036551",
-        "name": "Aaron Banks",
-        "position": "G",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Guard Aaron Banks was listed questionable on the week 15 injury report.",
         "matters": true
       }
     ],
@@ -1047,68 +1155,64 @@
         "gsis_id": "00-0038131",
         "name": "Ed Ingram",
         "position": "G",
-        "week": 15,
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Guard Ed Ingram was listed out on the week 15 injury report.",
+        "sentence": "Guard Ed Ingram is listed out on the week 16 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0038599",
+        "name": "Henry To'oTo'o",
+        "position": "LB",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Linebacker Henry To'oTo'o is listed out on the week 16 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0041472",
         "name": "Marlin Klein",
         "position": "TE",
-        "week": 15,
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Tight end Marlin Klein was listed out on the week 15 injury report.",
+        "sentence": "Tight end Marlin Klein is listed out on the week 16 injury report.",
         "matters": true
       },
       {
-        "gsis_id": "00-0038608",
-        "name": "Kayshon Boutte",
+        "gsis_id": "00-0038977",
+        "name": "Tank Dell",
         "position": "WR",
-        "week": 15,
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          },
-          {
-            "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "back",
-        "sentence": "Wide receiver Kayshon Boutte was listed out for week 14 and was not listed out for week 15.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0040745",
-        "name": "Aireontae Ersery",
-        "position": "T",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
-        "sentence": "Tackle Aireontae Ersery was listed questionable on the week 15 injury report.",
+        "sentence": "Wide receiver Tank Dell is listed questionable on the week 16 injury report.",
         "matters": true
       }
     ],
@@ -1125,7 +1229,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -1145,7 +1249,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -1154,59 +1258,55 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0037190",
-        "name": "Sauce Gardner",
-        "position": "DB",
-        "week": 15,
+        "gsis_id": "00-0040139",
+        "name": "Justin Walley",
+        "position": "CB",
+        "week": 16,
         "sources": [
           {
-            "file": "src/data/intelligence/weekly_transactions_2026.json",
-            "generated": "2026-12-24T12:49:57.683Z"
-          },
-          {
-            "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "reserve",
-        "sentence": "Defensive back Sauce Gardner moved to injured reserve before week 15.",
+        "detail": "out",
+        "sentence": "Cornerback Justin Walley is listed out on the week 16 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0034825",
         "name": "Arden Key",
         "position": "DE",
-        "week": 15,
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Defensive end Arden Key was listed out on the week 15 injury report.",
+        "detail": "back",
+        "sentence": "Defensive end Arden Key was listed out for week 15 and is not listed out for week 16.",
         "matters": true
       },
       {
-        "gsis_id": "00-0039031",
-        "name": "Adetomiwa Adebawore",
-        "position": "DT",
+        "gsis_id": "00-0036298",
+        "name": "Akeem Davis-Gaither",
+        "position": "LB",
         "week": 16,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "Adetomiwa Adebawore moved into the starting lineup at defensive tackle on the depth chart before week 16, in place of Grover Stewart.",
         "sources": [
           {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Linebacker Akeem Davis-Gaither is listed questionable on the week 16 injury report.",
         "matters": true
       }
     ],
@@ -1235,7 +1335,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1251,7 +1351,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1267,11 +1367,11 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -1290,11 +1390,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-26T10:56:17.156Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
         "matters": true
@@ -1325,7 +1425,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1341,7 +1441,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1360,11 +1460,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-26T10:56:17.156Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
         "matters": true
@@ -1380,11 +1480,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-26T10:56:17.156Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
         "matters": true
@@ -1399,7 +1499,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1431,7 +1531,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1447,7 +1547,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1474,6 +1574,58 @@
     ],
     "LAR": [
       {
+        "gsis_id": "00-0031381",
+        "name": "Davante Adams",
+        "position": "WR",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Wide receiver Davante Adams is listed out on the week 16 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0039772",
+        "name": "Josh Wallace",
+        "position": "CB",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-26T10:54:37.700Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "back",
+        "sentence": "Cornerback Josh Wallace was listed out for week 15 and is not listed out for week 16.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0033868",
+        "name": "Myles Garrett",
+        "position": "LB",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Linebacker Myles Garrett is listed questionable on the week 16 injury report.",
+        "matters": true
+      },
+      {
         "gsis_id": "00-0039077",
         "name": "Warren McClendon Jr.",
         "position": "OL",
@@ -1490,38 +1642,6 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0039772",
-        "name": "Josh Wallace",
-        "position": "CB",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Cornerback Josh Wallace was listed out on the week 15 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0033868",
-        "name": "Myles Garrett",
-        "position": "LB",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Linebacker Myles Garrett was listed questionable on the week 15 injury report.",
-        "matters": true
-      },
-      {
         "gsis_id": "00-0037984",
         "name": "Damarion Williams",
         "position": "CB",
@@ -1532,31 +1652,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-26T10:56:17.156Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
-          }
-        ],
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0030097",
-        "name": "David Quessenberry",
-        "position": "RT",
-        "week": 15,
-        "kind": "role",
-        "detail": "new_starter",
-        "sentence": "David Quessenberry moved into the starting lineup at right tackle on the depth chart before week 15, in place of Warren McClendon Jr..",
-        "sources": [
-          {
-            "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
-          },
-          {
-            "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
         "matters": true
@@ -1571,7 +1671,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1587,12 +1687,32 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "questionable",
         "sentence": "Center Trey Zuhn III was listed questionable on the week 15 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0040883",
+        "name": "Dalton Johnson",
+        "position": "SS",
+        "week": 16,
+        "kind": "role",
+        "detail": "new_starter",
+        "sentence": "Dalton Johnson moved into the starting lineup at strong safety on the depth chart before week 16, in place of Jeremy Chinn.",
+        "sources": [
+          {
+            "file": "src/data/rosters2026.js",
+            "generated": "2026-12-26T10:56:17.156Z"
+          },
+          {
+            "file": "data/team_changes_starters.json",
+            "generated": "2026-12-25T11:44:49.227Z"
+          }
+        ],
         "matters": true
       },
       {
@@ -1626,22 +1746,6 @@
         "detail": "role_down",
         "sentence": "Wide receiver Tre Tucker drew 2 targets in week 15, down from an average of 6.3 over the previous 3 games.",
         "matters": true
-      },
-      {
-        "gsis_id": "00-0038594",
-        "name": "Darrell Luter Jr.",
-        "position": "CB",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Cornerback Darrell Luter Jr. was listed questionable on the week 15 injury report.",
-        "matters": false
       }
     ],
     "MIA": [
@@ -1653,7 +1757,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1685,7 +1789,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1701,7 +1805,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1728,6 +1832,38 @@
     ],
     "MIN": [
       {
+        "gsis_id": "00-0031360",
+        "name": "Kyle Van Noy",
+        "position": "LB",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Linebacker Kyle Van Noy is listed out on the week 16 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0035795",
+        "name": "James Pierre",
+        "position": "CB",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "questionable",
+        "sentence": "Cornerback James Pierre is listed questionable on the week 16 injury report.",
+        "matters": true
+      },
+      {
         "gsis_id": "00-0035272",
         "name": "Andrew Van Ginkel",
         "position": "LB",
@@ -1739,48 +1875,12 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "reserve",
         "sentence": "Linebacker Andrew Van Ginkel moved to injured reserve before week 15.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0036222",
-        "name": "Isaiah Rodgers",
-        "position": "CB",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          },
-          {
-            "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "back",
-        "sentence": "Cornerback Isaiah Rodgers was listed out for week 14 and was not listed out for week 15.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0035229",
-        "name": "T.J. Hockenson",
-        "position": "TE",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Tight end T.J. Hockenson was listed questionable on the week 15 injury report.",
         "matters": true
       },
       {
@@ -1794,11 +1894,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-26T10:56:17.156Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
         "matters": true
@@ -1845,7 +1945,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1861,7 +1961,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1880,11 +1980,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-26T10:56:17.156Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
         "matters": true
@@ -1915,7 +2015,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1931,7 +2031,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1963,7 +2063,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -1979,7 +2079,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -2013,7 +2113,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -2029,7 +2129,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -2048,11 +2148,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-26T10:56:17.156Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
         "matters": true
@@ -2068,11 +2168,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-26T10:56:17.156Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
         "matters": true
@@ -2103,7 +2203,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -2119,7 +2219,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -2173,7 +2273,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -2193,7 +2293,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -2213,7 +2313,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -2222,39 +2322,35 @@
         "matters": true
       },
       {
-        "gsis_id": "00-0036224",
-        "name": "Jonathan Greenard",
-        "position": "LB",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/weekly_transactions_2026.json",
-            "generated": "2026-12-24T12:49:57.683Z"
-          },
-          {
-            "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "reserve",
-        "sentence": "Linebacker Jonathan Greenard moved to injured reserve before week 15.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0034351",
-        "name": "Dallas Goedert",
-        "position": "TE",
-        "week": 15,
+        "gsis_id": "00-0040024",
+        "name": "Darius Cooper",
+        "position": "WR",
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Tight end Dallas Goedert was listed out on the week 15 injury report.",
+        "sentence": "Wide receiver Darius Cooper is listed out on the week 16 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0039746",
+        "name": "Will Shipley",
+        "position": "RB",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Running back Will Shipley is listed out on the week 16 injury report.",
         "matters": true
       }
     ],
@@ -2270,11 +2366,11 @@
         "sources": [
           {
             "file": "src/data/rosters2026.js",
-            "generated": "2026-12-25T11:44:45.344Z"
+            "generated": "2026-12-26T10:56:17.156Z"
           },
           {
             "file": "data/team_changes_starters.json",
-            "generated": "2026-12-25T11:29:08.406Z"
+            "generated": "2026-12-25T11:44:49.227Z"
           }
         ],
         "matters": true
@@ -2307,7 +2403,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -2327,7 +2423,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -2343,7 +2439,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -2354,83 +2450,95 @@
     ],
     "SEA": [
       {
-        "gsis_id": "00-0031411",
-        "name": "DeMarcus Lawrence",
-        "position": "LB",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Linebacker DeMarcus Lawrence was listed out on the week 15 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0039795",
-        "name": "Nehemiah Pritchett",
+        "gsis_id": "00-0037137",
+        "name": "Josh Jobe",
         "position": "CB",
-        "week": 15,
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "out",
-        "sentence": "Cornerback Nehemiah Pritchett was listed out on the week 15 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0038765",
-        "name": "Ty Okada",
-        "position": "S",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "out",
-        "sentence": "Safety Ty Okada was listed out on the week 15 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0032387",
-        "name": "Jarran Reed",
-        "position": "DT",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Defensive tackle Jarran Reed was listed questionable on the week 15 injury report.",
+        "sentence": "Cornerback Josh Jobe is listed out on the week 16 injury report.",
         "matters": true
       },
       {
         "gsis_id": "00-0039165",
         "name": "Zach Charbonnet",
         "position": "RB",
-        "week": 15,
+        "week": 16,
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Running back Zach Charbonnet was listed questionable on the week 15 injury report.",
+        "detail": "out",
+        "sentence": "Running back Zach Charbonnet is listed out on the week 16 injury report.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0031411",
+        "name": "DeMarcus Lawrence",
+        "position": "LB",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-26T10:54:37.700Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "back",
+        "sentence": "Linebacker DeMarcus Lawrence was listed out for week 15 and is not listed out for week 16.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0039795",
+        "name": "Nehemiah Pritchett",
+        "position": "CB",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-26T10:54:37.700Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "back",
+        "sentence": "Cornerback Nehemiah Pritchett was listed out for week 15 and is not listed out for week 16.",
+        "matters": true
+      },
+      {
+        "gsis_id": "00-0038765",
+        "name": "Ty Okada",
+        "position": "S",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          },
+          {
+            "file": "src/data/intelligence/availability_2026.json",
+            "generated": "2026-12-26T10:54:37.700Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "back",
+        "sentence": "Safety Ty Okada was listed out for week 15 and is not listed out for week 16.",
         "matters": true
       }
     ],
@@ -2443,7 +2551,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -2459,7 +2567,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -2475,7 +2583,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -2491,7 +2599,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -2507,7 +2615,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -2545,7 +2653,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -2581,7 +2689,7 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
@@ -2597,7 +2705,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -2647,7 +2755,7 @@
         "sources": [
           {
             "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
+            "generated": "2026-12-25T12:01:33.424Z"
           }
         ],
         "kind": "out_or_back",
@@ -2690,6 +2798,22 @@
     ],
     "WAS": [
       {
+        "gsis_id": "00-0037742",
+        "name": "Treylon Burks",
+        "position": "WR",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Wide receiver Treylon Burks is listed out on the week 16 injury report.",
+        "matters": true
+      },
+      {
         "gsis_id": "00-0036626",
         "name": "Dyami Brown",
         "position": "WR",
@@ -2701,44 +2825,12 @@
           },
           {
             "file": "src/data/intelligence/availability_2026.json",
-            "generated": "2026-12-25T11:27:27.148Z"
+            "generated": "2026-12-26T10:54:37.700Z"
           }
         ],
         "kind": "out_or_back",
         "detail": "reserve",
         "sentence": "Wide receiver Dyami Brown moved to injured reserve before week 15.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0041040",
-        "name": "Antonio Williams",
-        "position": "WR",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Wide receiver Antonio Williams was listed questionable on the week 15 injury report.",
-        "matters": true
-      },
-      {
-        "gsis_id": "00-0036618",
-        "name": "Sam Cosmi",
-        "position": "G",
-        "week": 15,
-        "sources": [
-          {
-            "file": "src/data/intelligence/injuries_2026.json",
-            "generated": "2026-12-23T12:11:25.443Z"
-          }
-        ],
-        "kind": "out_or_back",
-        "detail": "questionable",
-        "sentence": "Guard Sam Cosmi was listed questionable on the week 15 injury report.",
         "matters": true
       },
       {
@@ -2771,6 +2863,22 @@
         "kind": "out_or_back",
         "detail": "reserve",
         "sentence": "Kicker Drew Stevens moved to a reserve list before week 16.",
+        "matters": false
+      },
+      {
+        "gsis_id": "00-0035279",
+        "name": "Charles Omenihu",
+        "position": "DE",
+        "week": 16,
+        "sources": [
+          {
+            "file": "src/data/intelligence/injuries_2026.json",
+            "generated": "2026-12-25T12:01:33.424Z"
+          }
+        ],
+        "kind": "out_or_back",
+        "detail": "out",
+        "sentence": "Defensive end Charles Omenihu is listed out on the week 16 injury report.",
         "matters": false
       }
     ]
