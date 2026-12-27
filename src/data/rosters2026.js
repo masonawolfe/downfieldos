@@ -3,9 +3,13 @@
 // modifier), not a player evaluation. See rating_source on each row. UI
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
-// Generated: 2026-12-26T11:50:22.875Z
+// Generated: 2026-12-26T11:50:22.874Z
+// Reconciled: 2026-12-27T11:06:28.786Z against availability_2026.json
+//             (generated 2026-12-27T11:04:35.297Z) — 11 swap(s),
+//             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
+//                   or:            node scripts/reconcile-rosters-availability.mjs
 // E-044 (2026-09-20): each starter row carries a `candidates` array
 // (pos_rank 1-3 pool) so the board build can re-pick against today's
 // availability at ship time. ROSTERS_META.availability_stamp names the
@@ -4506,7 +4510,7 @@ export const ROSTERS_2026 = {
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Mike Green (Out)",
+        "starter_reason": "promoted after: Mike Green (IR)",
         "candidates": [
           {
             "gsis_id": "00-0040722",
@@ -4702,8 +4706,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB1",
-        "gsis_id": "00-0039232",
-        "name": "Nate Wiggins",
+        "gsis_id": "00-0033281",
+        "name": "Marlon Humphrey",
         "grade": "Above Avg",
         "rating": 86,
         "rating_source": "snap_share_v1",
@@ -4774,12 +4778,13 @@ export const ROSTERS_2026 = {
             "posAbb": "CB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Nate Wiggins (Out)"
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0033281",
-        "name": "Marlon Humphrey",
+        "gsis_id": "00-0039234",
+        "name": "T.J. Tampa",
         "grade": "Above Avg",
         "rating": 79,
         "rating_source": "snap_share_v1",
@@ -4988,8 +4993,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "SS",
-        "gsis_id": "00-0036302",
-        "name": "Jaylinn Hawkins",
+        "gsis_id": "00-0040104",
+        "name": "Keondre Jackson",
         "grade": "Above Avg",
         "rating": 82,
         "rating_source": "snap_share_v1",
@@ -5036,7 +5041,8 @@ export const ROSTERS_2026 = {
             "posAbb": "SS",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Jaylinn Hawkins (Out)"
       }
     ]
   },
@@ -9954,8 +9960,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB1",
-        "gsis_id": "00-0038597",
-        "name": "Chase Brown",
+        "gsis_id": "00-0033526",
+        "name": "Samaje Perine",
         "grade": "Average",
         "rating": 77,
         "rating_source": "snap_share_v1",
@@ -9996,12 +10002,13 @@ export const ROSTERS_2026 = {
             "posAbb": "RB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Chase Brown (Out)"
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0033526",
-        "name": "Samaje Perine",
+        "gsis_id": "00-0040208",
+        "name": "Tahj Brooks",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -13022,12 +13029,11 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RB2",
-        "gsis_id": "00-0038738",
-        "name": "Hunter Luepke",
+        "gsis_id": "00-0037120",
+        "name": "Tyler Goodson",
         "grade": "Below Avg",
         "rating": 69,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Tyler Goodson (IR), Malik Davis (IR)",
         "candidates": [
           {
             "gsis_id": "00-0036997",
@@ -36979,7 +36985,7 @@ export const ROSTERS_2026 = {
         "grade": "Below Avg",
         "rating": 67,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Martin Emerson Jr. (Out)",
+        "starter_reason": "promoted after: Martin Emerson Jr. (IR)",
         "candidates": [
           {
             "gsis_id": "00-0037250",
@@ -37619,8 +37625,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0036309",
-        "name": "Darnell Mooney",
+        "gsis_id": "00-0038938",
+        "name": "Jalin Hyatt",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
@@ -37703,7 +37709,8 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Darnell Mooney (Out)"
       },
       {
         "pos": "TE",
@@ -38509,8 +38516,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB1",
-        "gsis_id": "00-0039000",
-        "name": "Deonte Banks",
+        "gsis_id": "00-0039821",
+        "name": "Andru Phillips",
         "grade": "Above Avg",
         "rating": 86,
         "rating_source": "snap_share_v1",
@@ -38605,12 +38612,13 @@ export const ROSTERS_2026 = {
             "posAbb": "CB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Deonte Banks (Out)"
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0039821",
-        "name": "Andru Phillips",
+        "gsis_id": "00-0041462",
+        "name": "Colton Hood",
         "grade": "Average",
         "rating": 77,
         "rating_source": "snap_share_v1",
@@ -38705,7 +38713,8 @@ export const ROSTERS_2026 = {
             "posAbb": "CB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Greg Newsome II (IR), Paulson Adebo (Out)"
       },
       {
         "pos": "SCB",
@@ -42535,8 +42544,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "TE",
-        "gsis_id": "00-0036894",
-        "name": "Pat Freiermuth",
+        "gsis_id": "00-0038558",
+        "name": "Darnell Washington",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
@@ -42571,7 +42580,8 @@ export const ROSTERS_2026 = {
             "posAbb": "TE",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Pat Freiermuth (Out)"
       },
       {
         "pos": "LT",
@@ -51057,8 +51067,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "EDGE2",
-        "gsis_id": "00-0033947",
-        "name": "Deatrich Wise Jr.",
+        "gsis_id": "00-0039906",
+        "name": "Jer'Zhan Newton",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -51153,7 +51163,8 @@ export const ROSTERS_2026 = {
             "posAbb": "ROLB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Deatrich Wise Jr. (Out)"
       },
       {
         "pos": "DT",
@@ -51703,8 +51714,11 @@ export const ROSTERS_2026 = {
 
 export const ROSTERS_META = {
   "generated": "2026-12-26T11:50:22.874Z",
-  "availability_stamp": "2026-12-26T10:54:37.700Z",
-  "reconciled_by": "fetch-nflverse-roster-base.js",
+  "availability_stamp": "2026-12-27T11:04:35.297Z",
+  "reconciled_by": "reconcile-rosters-availability.mjs",
+  "reconciled_at": "2026-12-27T11:06:28.786Z",
+  "swaps_this_run": 11,
+  "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",
     "snap_counts_2026.csv",

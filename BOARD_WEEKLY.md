@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| This build | 2026-12-26T11:14:02.706Z |
+| This build | 2026-12-27T11:06:33.003Z |
 | Mode | AUTOMATIC (data-board.yml) |
-| Prior build | 2026-12-26T10:56:22.712Z |
+| Prior build | 2026-12-26T11:14:02.706Z |
 | Ranked rows this build | 492 |
 | Ranked rows prior build | 492 |
 
@@ -18,7 +18,11 @@ _None._
 _None._
 
 ## New entrants (in this build, not in the prior one; up to 20)
-_None._
+| # | Player | Pos | Team | VORP |
+|---:|---|:---:|:---:|---:|
+| 376 | Tyler Goodson | RB | DAL | -153 |
 
 ## Dropped (in the prior build, not in this one; up to 20)
-_None._
+| Prior # | Player | Pos | Team | Prior VORP |
+|---:|---|:---:|:---:|---:|
+| 378 | Reggie Gilliam | RB | NE | -154 |

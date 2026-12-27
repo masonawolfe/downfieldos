@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:14:03.053Z",
+  "generated_at": "2026-12-27T11:06:33.375Z",
   "source_season": 2026,
   "sources": [
     "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
@@ -4367,16 +4367,16 @@
       "gametime": "16:30",
       "home": "IND",
       "away": "CIN",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
+      "home_score": 23,
+      "away_score": 41,
+      "total": 64,
       "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
+      "winner": "CIN",
+      "margin": 18,
+      "played": true,
       "home_stats": null,
       "away_stats": null,
-      "narrative": "CIN at IND. Kickoff Saturday 16:30 ET."
+      "narrative": "CIN 41, IND 23. double-digit win."
     },
     {
       "gameId": "2026_16_WAS_MIN",
@@ -4386,16 +4386,16 @@
       "gametime": "20:00",
       "home": "MIN",
       "away": "WAS",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
+      "home_score": 10,
+      "away_score": 17,
+      "total": 27,
       "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
+      "winner": "WAS",
+      "margin": 7,
+      "played": true,
       "home_stats": null,
       "away_stats": null,
-      "narrative": "WAS at MIN. Kickoff Saturday 20:00 ET."
+      "narrative": "WAS 17, MIN 10. tight one-score win."
     },
     {
       "gameId": "2026_16_TB_ATL",
