@@ -4,8 +4,8 @@
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
 // Generated: 2026-12-26T11:50:22.874Z
-// Reconciled: 2026-12-27T11:06:28.786Z against availability_2026.json
-//             (generated 2026-12-27T11:04:35.297Z) — 11 swap(s),
+// Reconciled: 2026-12-27T11:23:36.740Z against availability_2026.json
+//             (generated 2026-12-27T11:04:35.297Z) — 0 swap(s),
 //             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
@@ -51716,8 +51716,8 @@ export const ROSTERS_META = {
   "generated": "2026-12-26T11:50:22.874Z",
   "availability_stamp": "2026-12-27T11:04:35.297Z",
   "reconciled_by": "reconcile-rosters-availability.mjs",
-  "reconciled_at": "2026-12-27T11:06:28.786Z",
-  "swaps_this_run": 11,
+  "reconciled_at": "2026-12-27T11:23:36.740Z",
+  "swaps_this_run": 0,
   "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",
