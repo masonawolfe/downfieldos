@@ -6,20 +6,20 @@ All times are Coordinated Universal Time (UTC). Positions: quarterback (QB), run
 
 | | |
 |---|---|
-| Generated | 2026-12-29T12:58:46.890Z |
-| Weekly board generated | 2026-12-29T12:20:58.473Z |
-| Player board generated | 2026-12-29T12:58:45.807Z |
+| Generated | 2026-12-29T13:09:02.545Z |
+| Weekly board generated | 2026-12-29T13:09:01.303Z |
+| Player board generated | 2026-12-29T13:09:00.724Z |
 | Actuals source | `https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz` |
-| Actuals generated | 2026-12-24T14:15:11.834Z |
-| Weeks covered | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
-| Headline weeks (snapshot written before kickoff) | 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| Actuals generated | 2026-12-29T13:08:39.704Z |
+| Weeks covered | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 |
+| Headline weeks (snapshot written before kickoff) | 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 |
 | Weeks written after kickoff (shown apart) | 1, 2 |
 | Weeks partial (not graded) | none |
 | Projections graded | frozen pre-kickoff snapshots, `src/data/intelligence/weekly_projections/` (E-052) |
 | Actual points | `fantasy_points_graded`, scored under the board's own rules (`full_ppr`) |
-| Matched pairs | 4305 (headline 3667, written after kickoff 638) |
+| Matched pairs | 4595 (headline 3957, written after kickoff 638) |
 
-Emitted by `scripts/build-calibration.js` (E-032, 2026-09-17; E-052, 2026-10-10; scoring and headline change 2026-11-07). `projected` is the week's frozen pre-kickoff snapshot `weekly_value`, graded with the model named in that snapshot's header (weeks 1 to 7: E-004 v1 (pre-2026-10-10), the board generated 2026-09-18; week 8: E-034 v2 (2026-10-10), the board generated 2026-10-27; week 9: E-034 v2 (2026-10-10), the board generated 2026-11-03; week 10: E-034 v2 (2026-10-10), the board generated 2026-11-10; week 11: E-034 v2 (2026-10-10), the board generated 2026-11-17; week 12: E-034 v2 + availability (2026-11-22), the board generated 2026-11-24; week 13: E-034 v2 + availability (2026-11-22), the board generated 2026-12-01; week 14: E-034 v2 + availability (2026-11-22), the board generated 2026-12-08; week 15: E-034 v2 + availability (2026-11-22), the board generated 2026-12-15; week 16: E-034 v2 + availability (2026-11-22), the board generated 2026-12-22; the first pre-kickoff freeze from E-034 v2 (base + env, no matchup term, floored at 0) is week 8). `actual` is `fantasy_points_graded`: the nflverse box score scored under the rules the projection is built under, with no interception, fumble, two-point or return term. `error` is actual minus projected, so a positive error means the board under-projected. Only complete weeks are graded. The headline tables below use only weeks whose snapshot was written before kickoff.
+Emitted by `scripts/build-calibration.js` (E-032, 2026-09-17; E-052, 2026-10-10; scoring and headline change 2026-11-07). `projected` is the week's frozen pre-kickoff snapshot `weekly_value`, graded with the model named in that snapshot's header (weeks 1 to 7: E-004 v1 (pre-2026-10-10), the board generated 2026-09-18; week 8: E-034 v2 (2026-10-10), the board generated 2026-10-27; week 9: E-034 v2 (2026-10-10), the board generated 2026-11-03; week 10: E-034 v2 (2026-10-10), the board generated 2026-11-10; week 11: E-034 v2 (2026-10-10), the board generated 2026-11-17; week 12: E-034 v2 + availability (2026-11-22), the board generated 2026-11-24; week 13: E-034 v2 + availability (2026-11-22), the board generated 2026-12-01; week 14: E-034 v2 + availability (2026-11-22), the board generated 2026-12-08; week 15: E-034 v2 + availability (2026-11-22), the board generated 2026-12-15; week 16: E-034 v2 + availability (2026-11-22), the board generated 2026-12-22; week 17: E-034 v2 + availability (2026-11-22), the board generated 2026-12-29; the first pre-kickoff freeze from E-034 v2 (base + env, no matchup term, floored at 0) is week 8). `actual` is `fantasy_points_graded`: the nflverse box score scored under the rules the projection is built under, with no interception, fumble, two-point or return term. `error` is actual minus projected, so a positive error means the board under-projected. Only complete weeks are graded. The headline tables below use only weeks whose snapshot was written before kickoff.
 
 ## Snapshots graded
 
@@ -40,22 +40,23 @@ Emitted by `scripts/build-calibration.js` (E-032, 2026-09-17; E-052, 2026-10-10;
 | 13 | 2026-12-01T11:48:39.159Z | 2026-12-04T01:15:00.000Z | yes | yes | E-034 v2 + availability (2026-11-22) |
 | 14 | 2026-12-08T11:48:30.331Z | 2026-12-11T01:15:00.000Z | yes | yes | E-034 v2 + availability (2026-11-22) |
 | 15 | 2026-12-15T11:48:37.038Z | 2026-12-18T01:15:00.000Z | yes | yes | E-034 v2 + availability (2026-11-22) |
-| 16 | 2026-12-22T12:09:55.835Z | 2026-12-25T01:15:00.000Z | yes | not graded yet | E-034 v2 + availability (2026-11-22) |
+| 16 | 2026-12-22T12:09:55.835Z | 2026-12-25T01:15:00.000Z | yes | yes | E-034 v2 + availability (2026-11-22) |
+| 17 | 2026-12-29T13:09:01.536Z | 2027-01-01T01:15:00.000Z | yes | not graded yet | E-034 v2 + availability (2026-11-22) |
 
-## Headline: weeks 3 to 15
+## Headline: weeks 3 to 16
 
 | N | Mean error | Mean absolute error | Root mean square error |
 |---|---|---|---|
-| 3667 | 0.53 | 4.98 | 6.81 |
+| 3957 | 0.5 | 4.98 | 6.81 |
 
 ## By position (headline weeks)
 
 | Pos | N | Mean error | Mean absolute error | Root mean square error |
 |---|---|---|---|---|
-| QB | 416 | 0.6 | 6.91 | 8.72 |
-| RB | 943 | 0.64 | 5.02 | 7.01 |
-| WR | 1483 | 0.83 | 5.03 | 6.83 |
-| TE | 825 | -0.17 | 3.86 | 5.27 |
+| QB | 448 | 0.39 | 6.85 | 8.68 |
+| RB | 1026 | 0.66 | 5.05 | 7.04 |
+| WR | 1596 | 0.81 | 5.02 | 6.81 |
+| TE | 887 | -0.2 | 3.87 | 5.3 |
 
 ## Written after kickoff: weeks 1 and 2 (not in the headline)
 
@@ -75,11 +76,11 @@ If an adjustment adds signal, the fired mean error should sit closer to 0 than t
 
 | Adjustment | Fired N | Fired mean error | Fired mean absolute error | Not-fired N | Not-fired mean error | Not-fired mean absolute error |
 |---|---|---|---|---|---|---|
-| matchup | 1450 | 0.81 | 5.12 | 2217 | 0.35 | 4.89 |
-| dome_home | 356 | 0.31 | 5.01 | 3311 | 0.55 | 4.98 |
-| short_week | 280 | 1.43 | 5.19 | 3387 | 0.45 | 4.96 |
-| bye_return | 304 | -0.66 | 4.68 | 3363 | 0.64 | 5.01 |
-| tz_travel | 253 | 1.19 | 4.96 | 3414 | 0.48 | 4.98 |
+| matchup | 1450 | 0.81 | 5.12 | 2507 | 0.32 | 4.9 |
+| dome_home | 397 | 0.37 | 4.88 | 3560 | 0.51 | 4.99 |
+| short_week | 299 | 1.36 | 5.12 | 3658 | 0.43 | 4.97 |
+| bye_return | 304 | -0.66 | 4.68 | 3653 | 0.59 | 5 |
+| tz_travel | 264 | 1.12 | 4.84 | 3693 | 0.45 | 4.99 |
 
 **The ±4 matchup cap:** if the fired mean error and mean absolute error are close to the not-fired ones, the cap is not buying signal. If the fired mean absolute error is materially smaller (about 2 points), it is.
 
@@ -100,13 +101,13 @@ If an adjustment adds signal, the fired mean error should sit closer to 0 than t
 | Joe Burrow | QB | CIN | 8 | TEN | 18.06 | 45.48 | +27.42 | base pace, no context adjustments fired |
 | Jahmyr Gibbs | RB | DET | 12 | CHI | 21.2 | 48.2 | +27 | short week (Thu after Sun) -1.00 · dome home +0.50 |
 | George Pickens | WR | DAL | 10 | SF | 17.05 | 43.5 | +26.45 | base pace, no context adjustments fired |
+| Anthony Richardson | QB | IND | 16 | CIN | 0.13 | 26.42 | +26.29 | base pace, no context adjustments fired |
+| Samaje Perine | RB | CIN | 16 | IND | 5.46 | 31.6 | +26.14 | base pace, no context adjustments fired |
 | Pat Bryant | WR | DEN | 13 | MIA | 5.75 | 31.5 | +25.75 | base pace, no context adjustments fired |
 | Chuba Hubbard | RB | CAR | 10 | NO | 8.49 | 34.2 | +25.71 | base pace, no context adjustments fired |
 | Anthony Richardson | QB | IND | 14 | PHI | 0.93 | 26.5 | +25.57 | coming off bye +0.80 |
 | Kedon Slovis | QB | ARI | 13 | PHI | 0 | 25.36 | +25.36 | base pace, no context adjustments fired · floored at 0 (raw -0.04) |
 | Carnell Tate | WR | TEN | 13 | WAS | 5.34 | 30.7 | +25.36 | base pace, no context adjustments fired |
-| Tony Pollard | RB | TEN | 7 | CLE | 11.18 | 36.5 | +25.32 | CLE allows 22.1 RB fpts/g (median 22.2) -0.10 |
-| Emanuel Wilson | RB | SEA | 4 | LAC | 1.94 | 27 | +25.06 | LAC allows 18.7 RB fpts/g (median 22.2) -3.50 |
 
 ## Note, 2026-11-07: grading moved to the board's own scoring
 
