@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-28T14:25:44.996Z",
+  "generated_at": "2026-12-29T12:21:01.298Z",
   "generated_by": "scripts/build-team-changes.js",
   "week_now": 16,
   "note": "Starters the last build saw, per team. Read and rewritten by scripts/build-team-changes.js; never edited by hand.",
@@ -1525,11 +1525,11 @@
         "replaced": "Jamree Kromah",
         "left_week": null
       },
-      "00-0033131": {
+      "00-0040685": {
         "pos": "DT",
-        "name": "Maliek Collins",
-        "since_week": null,
-        "replaced": null,
+        "name": "Mason Graham",
+        "since_week": 16,
+        "replaced": "Maliek Collins",
         "left_week": null
       },
       "00-0040261": {
@@ -1566,6 +1566,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0033131": {
+        "pos": "DT",
+        "name": "Maliek Collins",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 16
       },
       "00-0036974": {
         "pos": "CB",
@@ -2063,11 +2070,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0040669": {
+      "00-0037524": {
         "pos": "WR",
-        "name": "Isaac TeSlaa",
-        "since_week": null,
-        "replaced": null,
+        "name": "Tay Martin",
+        "since_week": 15,
+        "replaced": "Amon-Ra St. Brown",
         "left_week": null
       },
       "00-0039065": {
@@ -2154,11 +2161,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0039141": {
+      "00-0038820": {
         "pos": "SCB",
-        "name": "Brian Branch",
-        "since_week": null,
-        "replaced": null,
+        "name": "Christian Izien",
+        "since_week": 16,
+        "replaced": "Brian Branch",
         "left_week": null
       },
       "00-0037667": {
@@ -2175,18 +2182,25 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0040669": {
+        "pos": "WR",
+        "name": "Isaac TeSlaa",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 16
+      },
+      "00-0039141": {
+        "pos": "SCB",
+        "name": "Brian Branch",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 16
+      },
       "00-0038896": {
         "pos": "RB",
         "name": "Jacob Saylors",
         "since_week": 14,
         "replaced": "Jahmyr Gibbs",
-        "left_week": 16
-      },
-      "00-0037524": {
-        "pos": "WR",
-        "name": "Tay Martin",
-        "since_week": 15,
-        "replaced": "Amon-Ra St. Brown",
         "left_week": 16
       },
       "00-0037197": {
@@ -3943,11 +3957,11 @@
       }
     },
     "MIA": {
-      "00-0038128": {
+      "00-0040014": {
         "pos": "QB",
-        "name": "Malik Willis",
-        "since_week": 16,
-        "replaced": "Kyle McCord",
+        "name": "Kyle McCord",
+        "since_week": null,
+        "replaced": null,
         "left_week": null
       },
       "00-0040198": {
@@ -4083,16 +4097,16 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0038128": {
+        "pos": "QB",
+        "name": "Malik Willis",
+        "since_week": 16,
+        "replaced": "Kyle McCord",
+        "left_week": 16
+      },
       "00-0039156": {
         "pos": "CB",
         "name": "JuJu Brents",
-        "since_week": null,
-        "replaced": null,
-        "left_week": 16
-      },
-      "00-0040014": {
-        "pos": "QB",
-        "name": "Kyle McCord",
         "since_week": null,
         "replaced": null,
         "left_week": 16

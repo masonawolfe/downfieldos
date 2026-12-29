@@ -4,8 +4,8 @@
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
 // Generated: 2026-12-26T11:50:22.874Z
-// Reconciled: 2026-12-28T14:25:39.377Z against availability_2026.json
-//             (generated 2026-12-28T12:57:26.042Z) — 0 swap(s),
+// Reconciled: 2026-12-29T12:20:57.342Z against availability_2026.json
+//             (generated 2026-12-29T12:19:14.061Z) — 4 swap(s),
 //             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
@@ -12384,8 +12384,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "DT",
-        "gsis_id": "00-0033131",
-        "name": "Maliek Collins",
+        "gsis_id": "00-0040685",
+        "name": "Mason Graham",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
@@ -12462,7 +12462,8 @@ export const ROSTERS_2026 = {
             "posAbb": "DT",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Maliek Collins (Out)"
       },
       {
         "pos": "LB1",
@@ -16348,8 +16349,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0040669",
-        "name": "Isaac TeSlaa",
+        "gsis_id": "00-0037524",
+        "name": "Tay Martin",
         "grade": "Average",
         "rating": 75,
         "rating_source": "snap_share_v1",
@@ -16432,7 +16433,8 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Isaac TeSlaa (Out)"
       },
       {
         "pos": "TE",
@@ -17553,8 +17555,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "SCB",
-        "gsis_id": "00-0039141",
-        "name": "Brian Branch",
+        "gsis_id": "00-0038820",
+        "name": "Christian Izien",
         "grade": "Above Avg",
         "rating": 86,
         "rating_source": "snap_share_v1",
@@ -17637,7 +17639,8 @@ export const ROSTERS_2026 = {
             "posAbb": "NB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Brian Branch (Out)"
       },
       {
         "pos": "FS",
@@ -30642,8 +30645,8 @@ export const ROSTERS_2026 = {
     "offense": [
       {
         "pos": "QB",
-        "gsis_id": "00-0038128",
-        "name": "Malik Willis",
+        "gsis_id": "00-0040014",
+        "name": "Kyle McCord",
         "grade": "Above Avg",
         "rating": 82,
         "rating_source": "snap_share_v1",
@@ -30666,7 +30669,8 @@ export const ROSTERS_2026 = {
             "posAbb": "QB",
             "posRank": 3
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Malik Willis (Out)"
       },
       {
         "pos": "RB1",
@@ -51723,10 +51727,10 @@ export const ROSTERS_2026 = {
 
 export const ROSTERS_META = {
   "generated": "2026-12-26T11:50:22.874Z",
-  "availability_stamp": "2026-12-28T12:57:26.042Z",
+  "availability_stamp": "2026-12-29T12:19:14.061Z",
   "reconciled_by": "reconcile-rosters-availability.mjs",
-  "reconciled_at": "2026-12-28T14:25:39.377Z",
-  "swaps_this_run": 0,
+  "reconciled_at": "2026-12-29T12:20:57.342Z",
+  "swaps_this_run": 4,
   "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",
