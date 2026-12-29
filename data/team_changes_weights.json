@@ -2,17 +2,17 @@
   "meta": {
     "season": 2026,
     "source_season": 2026,
-    "generated_at": "2026-12-16T00:12:16.105Z",
+    "generated_at": "2026-12-29T20:11:55.192Z",
     "generated_by": "scripts/count-team-change-kinds.js",
     "source": "https://thetendencyreport.substack.com/feed",
     "read": {
       "status": 200,
-      "items": 14,
-      "at": "2026-12-16T00:12:16.105Z"
+      "items": 16,
+      "at": "2026-12-29T20:11:55.192Z"
     },
-    "issues_counted": 14,
-    "sentences_kept": 1231,
-    "counted_through_week": 14,
+    "issues_counted": 16,
+    "sentences_kept": 1377,
+    "counted_through_week": 16,
     "counted_through_week_basis": "issues published in season 2026 only",
     "kept_counted_copy": [],
     "rules": {
@@ -36,16 +36,16 @@
   },
   "kinds": {
     "out_or_back": {
-      "sentences": 63,
-      "issues": 14
+      "sentences": 68,
+      "issues": 16
     },
     "role": {
-      "sentences": 44,
-      "issues": 12
+      "sentences": 49,
+      "issues": 14
     },
     "roster_move": {
-      "sentences": 25,
-      "issues": 12
+      "sentences": 26,
+      "issues": 13
     },
     "play_caller": {
       "sentences": 4,
@@ -285,6 +285,38 @@
         "out_or_back": 5,
         "role": 8,
         "roster_move": 1,
+        "play_caller": 0,
+        "betting": 0,
+        "next_draft": 0
+      }
+    },
+    {
+      "key": "https://thetendencyreport.substack.com/p/the-quarterback-you-have",
+      "title": "The Quarterback You Have",
+      "published": "2026-12-24T19:23:49.000Z",
+      "season": 2026,
+      "week": 15,
+      "sentences_kept": 67,
+      "counts": {
+        "out_or_back": 4,
+        "role": 2,
+        "roster_move": 1,
+        "play_caller": 0,
+        "betting": 0,
+        "next_draft": 0
+      }
+    },
+    {
+      "key": "https://thetendencyreport.substack.com/p/where-the-points-went",
+      "title": "Where the Points Went",
+      "published": "2026-12-29T20:09:34.000Z",
+      "season": 2026,
+      "week": 16,
+      "sentences_kept": 79,
+      "counts": {
+        "out_or_back": 1,
+        "role": 3,
+        "roster_move": 0,
         "play_caller": 0,
         "betting": 0,
         "next_draft": 0
