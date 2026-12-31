@@ -6,18 +6,18 @@ All times are Coordinated Universal Time (UTC). Positions: quarterback (QB), run
 
 | | |
 |---|---|
-| Generated | 2026-12-31T12:39:37.384Z |
+| Generated | 2026-12-31T14:49:22.296Z |
 | Weekly board generated | 2026-12-31T12:10:56.677Z |
 | Player board generated | 2026-12-31T12:39:36.426Z |
 | Actuals source | `https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz` |
-| Actuals generated | 2026-12-29T13:08:39.704Z |
+| Actuals generated | 2026-12-31T14:49:21.863Z |
 | Weeks covered | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 |
 | Headline weeks (snapshot written before kickoff) | 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 |
 | Weeks written after kickoff (shown apart) | 1, 2 |
 | Weeks partial (not graded) | none |
 | Projections graded | frozen pre-kickoff snapshots, `src/data/intelligence/weekly_projections/` (E-052) |
 | Actual points | `fantasy_points_graded`, scored under the board's own rules (`full_ppr`) |
-| Matched pairs | 4595 (headline 3957, written after kickoff 638) |
+| Matched pairs | 4596 (headline 3958, written after kickoff 638) |
 
 Emitted by `scripts/build-calibration.js` (E-032, 2026-09-17; E-052, 2026-10-10; scoring and headline change 2026-11-07). `projected` is the week's frozen pre-kickoff snapshot `weekly_value`, graded with the model named in that snapshot's header (weeks 1 to 7: E-004 v1 (pre-2026-10-10), the board generated 2026-09-18; week 8: E-034 v2 (2026-10-10), the board generated 2026-10-27; week 9: E-034 v2 (2026-10-10), the board generated 2026-11-03; week 10: E-034 v2 (2026-10-10), the board generated 2026-11-10; week 11: E-034 v2 (2026-10-10), the board generated 2026-11-17; week 12: E-034 v2 + availability (2026-11-22), the board generated 2026-11-24; week 13: E-034 v2 + availability (2026-11-22), the board generated 2026-12-01; week 14: E-034 v2 + availability (2026-11-22), the board generated 2026-12-08; week 15: E-034 v2 + availability (2026-11-22), the board generated 2026-12-15; week 16: E-034 v2 + availability (2026-11-22), the board generated 2026-12-22; week 17: E-034 v2 + availability (2026-11-22), the board generated 2026-12-29; the first pre-kickoff freeze from E-034 v2 (base + env, no matchup term, floored at 0) is week 8). `actual` is `fantasy_points_graded`: the nflverse box score scored under the rules the projection is built under, with no interception, fumble, two-point or return term. `error` is actual minus projected, so a positive error means the board under-projected. Only complete weeks are graded. The headline tables below use only weeks whose snapshot was written before kickoff.
 
@@ -47,7 +47,7 @@ Emitted by `scripts/build-calibration.js` (E-032, 2026-09-17; E-052, 2026-10-10;
 
 | N | Mean error | Mean absolute error | Root mean square error |
 |---|---|---|---|
-| 3957 | 0.5 | 4.98 | 6.81 |
+| 3958 | 0.5 | 4.98 | 6.81 |
 
 ## By position (headline weeks)
 
@@ -56,7 +56,7 @@ Emitted by `scripts/build-calibration.js` (E-032, 2026-09-17; E-052, 2026-10-10;
 | QB | 448 | 0.39 | 6.85 | 8.68 |
 | RB | 1026 | 0.66 | 5.05 | 7.04 |
 | WR | 1596 | 0.81 | 5.02 | 6.81 |
-| TE | 887 | -0.2 | 3.87 | 5.3 |
+| TE | 888 | -0.2 | 3.87 | 5.29 |
 
 ## Written after kickoff: weeks 1 and 2 (not in the headline)
 
@@ -76,11 +76,11 @@ If an adjustment adds signal, the fired mean error should sit closer to 0 than t
 
 | Adjustment | Fired N | Fired mean error | Fired mean absolute error | Not-fired N | Not-fired mean error | Not-fired mean absolute error |
 |---|---|---|---|---|---|---|
-| matchup | 1450 | 0.81 | 5.12 | 2507 | 0.32 | 4.9 |
-| dome_home | 397 | 0.37 | 4.88 | 3560 | 0.51 | 4.99 |
-| short_week | 299 | 1.36 | 5.12 | 3658 | 0.43 | 4.97 |
-| bye_return | 304 | -0.66 | 4.68 | 3653 | 0.59 | 5 |
-| tz_travel | 264 | 1.12 | 4.84 | 3693 | 0.45 | 4.99 |
+| matchup | 1450 | 0.81 | 5.12 | 2508 | 0.32 | 4.9 |
+| dome_home | 397 | 0.37 | 4.88 | 3561 | 0.51 | 4.99 |
+| short_week | 299 | 1.36 | 5.12 | 3659 | 0.43 | 4.97 |
+| bye_return | 305 | -0.66 | 4.67 | 3653 | 0.59 | 5 |
+| tz_travel | 264 | 1.12 | 4.84 | 3694 | 0.45 | 4.99 |
 
 **The ±4 matchup cap:** if the fired mean error and mean absolute error are close to the not-fired ones, the cap is not buying signal. If the fired mean absolute error is materially smaller (about 2 points), it is.
 

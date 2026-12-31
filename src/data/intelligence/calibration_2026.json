@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generated_at": "2026-12-31T12:39:37.384Z",
+    "generated_at": "2026-12-31T14:49:22.296Z",
     "source_season": 2026,
     "sources": [
       "src/data/intelligence/weekly_actuals_2026.json",
@@ -10,9 +10,9 @@
       "src/data/playerBoard2026.js",
       "src/data/schedule2026.js"
     ],
-    "generated_utc": "2026-12-31T12:39:37.384Z",
+    "generated_utc": "2026-12-31T14:49:22.296Z",
     "actuals_source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz",
-    "actuals_generated_utc": "2026-12-29T13:08:39.704Z",
+    "actuals_generated_utc": "2026-12-31T14:49:21.863Z",
     "weekly_board_generated_utc": "2026-12-31T12:10:56.677Z",
     "player_board_generated_utc": "2026-12-31T12:39:36.426Z",
     "projections_source": "src/data/intelligence/weekly_projections/2026-wNN.json — frozen pre-kickoff snapshots (E-052). Never the live weeklyBoard2026.js.",
@@ -234,7 +234,7 @@
     "scoring_note": "projected = the week's frozen pre-kickoff snapshot weekly_value, graded with the model named in each week's snapshot header (weeks 1 to 7: E-004 v1 (pre-2026-10-10), the board generated 2026-09-18; week 8: E-034 v2 (2026-10-10), the board generated 2026-10-27; week 9: E-034 v2 (2026-10-10), the board generated 2026-11-03; week 10: E-034 v2 (2026-10-10), the board generated 2026-11-10; week 11: E-034 v2 (2026-10-10), the board generated 2026-11-17; week 12: E-034 v2 + availability (2026-11-22), the board generated 2026-11-24; week 13: E-034 v2 + availability (2026-11-22), the board generated 2026-12-01; week 14: E-034 v2 + availability (2026-11-22), the board generated 2026-12-08; week 15: E-034 v2 + availability (2026-11-22), the board generated 2026-12-15; week 16: E-034 v2 + availability (2026-11-22), the board generated 2026-12-22; week 17: E-034 v2 + availability (2026-11-22), the board generated 2026-12-29; the first pre-kickoff freeze from E-034 v2 (base + env, no matchup term, floored at 0) is week 8). actual = fantasy_points_graded, the nflverse components scored under the board's own rules (full_ppr), the rules the projection is built under; nflverse's fantasy_points_ppr is kept on each row as actual_nflverse_ppr. The headline covers weeks 3 to 16, whose snapshots were written before kickoff; weeks 1 and 2 were written after kickoff and are reported apart under after_kickoff."
   },
   "overall": {
-    "n": 3957,
+    "n": 3958,
     "mean_error": 0.5,
     "mean_abs_error": 4.98,
     "rmse": 6.81
@@ -259,10 +259,10 @@
       "rmse": 6.81
     },
     "TE": {
-      "n": 887,
+      "n": 888,
       "mean_error": -0.2,
       "mean_abs_error": 3.87,
-      "rmse": 5.3
+      "rmse": 5.29
     }
   },
   "by_flag_fired_vs_not": {
@@ -274,10 +274,10 @@
         "rmse": 6.67
       },
       "not_fired": {
-        "n": 3560,
+        "n": 3561,
         "mean_error": 0.51,
         "mean_abs_error": 4.99,
-        "rmse": 6.83
+        "rmse": 6.82
       }
     },
     "short_week": {
@@ -288,7 +288,7 @@
         "rmse": 7.15
       },
       "not_fired": {
-        "n": 3658,
+        "n": 3659,
         "mean_error": 0.43,
         "mean_abs_error": 4.97,
         "rmse": 6.78
@@ -296,10 +296,10 @@
     },
     "bye_return": {
       "fired": {
-        "n": 304,
+        "n": 305,
         "mean_error": -0.66,
-        "mean_abs_error": 4.68,
-        "rmse": 6.43
+        "mean_abs_error": 4.67,
+        "rmse": 6.42
       },
       "not_fired": {
         "n": 3653,
@@ -316,7 +316,7 @@
         "rmse": 6.56
       },
       "not_fired": {
-        "n": 3693,
+        "n": 3694,
         "mean_error": 0.45,
         "mean_abs_error": 4.99,
         "rmse": 6.83
@@ -330,7 +330,7 @@
         "rmse": 6.74
       },
       "not_fired": {
-        "n": 2507,
+        "n": 2508,
         "mean_error": 0.32,
         "mean_abs_error": 4.9,
         "rmse": 6.85
@@ -1142,7 +1142,7 @@
     },
     "live_recompute": {
       "label": "NOT the record. The same figures recomputed from the rows in this file on this build; nflverse stat corrections move these, never the frozen note above.",
-      "generated_at": "2026-12-31T12:39:37.384Z",
+      "generated_at": "2026-12-31T14:49:22.296Z",
       "figures_differing_from_frozen": 0,
       "differing": [],
       "date": "2026-11-07",
@@ -55693,6 +55693,29 @@
       "actual_nflverse_ppr": 4.5,
       "error": -0.29,
       "abs_error": 0.29,
+      "flags": {
+        "dome_home": false,
+        "short_week": false,
+        "bye_return": true,
+        "tz_travel": false,
+        "matchup": false
+      },
+      "rationale": "coming off bye +0.80",
+      "model_version": "E-034 v2 (2026-10-10): base pace + env/rest adjustments, no matchup term, floored at 0",
+      "snapshot_written_utc": "2026-11-03T12:25:36.510Z"
+    },
+    {
+      "gsis_id": "00-0031484",
+      "name": "Chris Manhertz",
+      "pos": "TE",
+      "team": "NYG",
+      "opponent": "PHI",
+      "week": 9,
+      "projected": 1.23,
+      "actual": 0,
+      "actual_nflverse_ppr": 0,
+      "error": -1.23,
+      "abs_error": 1.23,
       "flags": {
         "dome_home": false,
         "short_week": false,
