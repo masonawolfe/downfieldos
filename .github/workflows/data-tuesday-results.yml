@@ -46,7 +46,7 @@ permissions:
   issues: write    # watch-dispatched-deploy composite opens/comments the outage issue
 
 concurrency:
-  group: data-board
+  group: racetest-control
   cancel-in-progress: false
 
 jobs:
