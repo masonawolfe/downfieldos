@@ -3,9 +3,13 @@
 // modifier), not a player evaluation. See rating_source on each row. UI
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
-// Generated: 2026-12-30T13:00:37.989Z
+// Generated: 2026-12-30T13:00:37.988Z
+// Reconciled: 2026-12-31T12:10:55.111Z against availability_2026.json
+//             (generated 2026-12-31T12:08:58.907Z) — 8 swap(s),
+//             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
+//                   or:            node scripts/reconcile-rosters-availability.mjs
 // E-044 (2026-09-20): each starter row carries a `candidates` array
 // (pos_rank 1-3 pool) so the board build can re-pick against today's
 // availability at ship time. ROSTERS_META.availability_stamp names the
@@ -3781,8 +3785,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "LT",
-        "gsis_id": "00-0032965",
-        "name": "Ronnie Stanley",
+        "gsis_id": "00-0040070",
+        "name": "Carson Vinson",
         "grade": "Above Avg",
         "rating": 84,
         "rating_source": "snap_share_v1",
@@ -3835,7 +3839,8 @@ export const ROSTERS_2026 = {
             "posAbb": "LT",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Ronnie Stanley (Out)"
       },
       {
         "pos": "LG",
@@ -4745,8 +4750,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0033281",
-        "name": "Marlon Humphrey",
+        "gsis_id": "00-0039234",
+        "name": "T.J. Tampa",
         "grade": "Above Avg",
         "rating": 79,
         "rating_source": "snap_share_v1",
@@ -4817,12 +4822,13 @@ export const ROSTERS_2026 = {
             "posAbb": "CB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Marlon Humphrey (Out)"
       },
       {
         "pos": "SCB",
-        "gsis_id": "00-0038038",
-        "name": "Kyle Hamilton",
+        "gsis_id": "00-0040636",
+        "name": "Keyon Martin",
         "grade": "Above Avg",
         "rating": 87,
         "rating_source": "snap_share_v1",
@@ -4899,7 +4905,8 @@ export const ROSTERS_2026 = {
             "posAbb": "NB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Kyle Hamilton (Out)"
       },
       {
         "pos": "FS",
@@ -10453,8 +10460,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "RG",
-        "gsis_id": "00-0035702",
-        "name": "Dalton Risner",
+        "gsis_id": "00-0040180",
+        "name": "Jalen Rivers",
         "grade": "Above Avg",
         "rating": 87,
         "rating_source": "snap_share_v1",
@@ -10537,7 +10544,8 @@ export const ROSTERS_2026 = {
             "posAbb": "RG",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Dalton Risner (Out)"
       },
       {
         "pos": "RT",
@@ -10839,8 +10847,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "LB2",
-        "gsis_id": "00-0039313",
-        "name": "Swayze Bozeman",
+        "gsis_id": "00-0034754",
+        "name": "Oren Burks",
         "grade": "Below Avg",
         "rating": 69,
         "rating_source": "snap_share_v1",
@@ -10893,12 +10901,13 @@ export const ROSTERS_2026 = {
             "posAbb": "ILB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Swayze Bozeman (Out)"
       },
       {
         "pos": "CB1",
-        "gsis_id": "00-0037743",
-        "name": "Dax Hill",
+        "gsis_id": "00-0038642",
+        "name": "DJ Ivey",
         "grade": "Average",
         "rating": 71,
         "rating_source": "snap_share_v1",
@@ -10987,12 +10996,13 @@ export const ROSTERS_2026 = {
             "posAbb": "CB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Dax Hill (Out)"
       },
       {
         "pos": "CB2",
-        "gsis_id": "00-0038642",
-        "name": "DJ Ivey",
+        "gsis_id": "00-0039375",
+        "name": "Josh Newton",
         "grade": "Below Avg",
         "rating": 67,
         "rating_source": "snap_share_v1",
@@ -11081,7 +11091,8 @@ export const ROSTERS_2026 = {
             "posAbb": "CB",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Daxton Hill (Out)"
       },
       {
         "pos": "SCB",
@@ -35670,7 +35681,7 @@ export const ROSTERS_2026 = {
         "grade": "Average",
         "rating": 77,
         "rating_source": "snap_share_v1",
-        "starter_reason": "promoted after: Tyler Shough (Out)",
+        "starter_reason": "promoted after: Tyler Shough (IR)",
         "candidates": [
           {
             "gsis_id": "00-0040743",
@@ -48392,8 +48403,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "FS",
-        "gsis_id": "00-0036411",
-        "name": "Antoine Winfield Jr.",
+        "gsis_id": "00-0036993",
+        "name": "Ifeatu Melifonwu",
         "grade": "Above Avg",
         "rating": 82,
         "rating_source": "snap_share_v1",
@@ -48446,7 +48457,8 @@ export const ROSTERS_2026 = {
             "posAbb": "FS",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Antoine Winfield Jr. (IR)"
       },
       {
         "pos": "SS",
@@ -51736,8 +51748,11 @@ export const ROSTERS_2026 = {
 
 export const ROSTERS_META = {
   "generated": "2026-12-30T13:00:37.988Z",
-  "availability_stamp": "2026-12-30T11:45:48.822Z",
-  "reconciled_by": "fetch-nflverse-roster-base.js",
+  "availability_stamp": "2026-12-31T12:08:58.907Z",
+  "reconciled_by": "reconcile-rosters-availability.mjs",
+  "reconciled_at": "2026-12-31T12:10:55.111Z",
+  "swaps_this_run": 8,
+  "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",
     "snap_counts_2026.csv",

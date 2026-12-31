@@ -4,10 +4,10 @@
 
 | | |
 |---|---|
-| This build | 2026-12-30T12:11:11.665Z |
+| This build | 2026-12-31T12:10:59.554Z |
 | Mode | AUTOMATIC (data-board.yml) |
-| Prior build | 2026-12-30T11:47:53.045Z |
-| Ranked rows this build | 489 |
+| Prior build | 2026-12-30T12:11:11.666Z |
+| Ranked rows this build | 488 |
 | Ranked rows prior build | 489 |
 
 ---
@@ -21,4 +21,6 @@ _None._
 _None._
 
 ## Dropped (in the prior build, not in this one; up to 20)
-_None._
+| Prior # | Player | Pos | Team | Prior VORP |
+|---:|---|:---:|:---:|---:|
+| 140 | Tyler Shough | QB | NO | -41 |
