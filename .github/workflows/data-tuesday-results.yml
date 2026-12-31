@@ -46,7 +46,7 @@ permissions:
   issues: write    # watch-dispatched-deploy composite opens/comments the outage issue
 
 concurrency:
-  group: data-board
+  group: racetest-fix
   cancel-in-progress: false
 
 jobs:
@@ -61,6 +61,12 @@ jobs:
       RESULTS_FORCE: ${{ github.event.inputs.force }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 2026-12-31: check out the branch head at job start, not the trigger
+          # SHA. A run queued behind another in this concurrency group otherwise
+          # rebuilds from the stale trigger commit (12-29: run 52527251937
+          # checked out 4dc3e37 after ac57675 had landed, and conflicted).
+          ref: ${{ github.ref }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
