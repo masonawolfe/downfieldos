@@ -1050,7 +1050,8 @@ check('Vacant starter slots stay under threshold', () => {
 //     from a week that was not complete when the board was built
 //     (META.learning.complete_weeks). Every game from a week that was
 //     complete then must be counted, and points_2026 must lie between the
-//     points of those games and that plus the points of the newer games.
+//     points of those games plus the newer games' negatives and the same
+//     plus their positives (L-2c: a game can score below zero).
 //     Before this, with a newer file, a board that dropped the latest game,
 //     learned nothing or carried impossible points passed.
 //   - a position the test does not clear never learns.
@@ -1103,10 +1104,15 @@ check('Weekly base learns from 2026 games, positions from the committed test', (
     } else if (g.length > n && newer) {
       if (!builtComplete) { note(bad.actuals, `${r.name} wk${r.week}: actuals newer than the board, and META.learning.complete_weeks is missing`); continue; }
       const gFixed = g.filter(x => builtComplete.has(x.week));
-      const ptsFixed = r2(gFixed.reduce((s2, x) => s2 + x.fantasy_points_graded, 0));
-      const ptsAll = pts;
+      const gNewer = g.filter(x => !builtComplete.has(x.week));
+      const ptsFixed = gFixed.reduce((s2, x) => s2 + x.fantasy_points_graded, 0);
+      // L-2c (QA, 2026-12-31): a newer game can score below zero, so the
+      // bounds are the fixed games plus the newer games' negatives (low) and
+      // positives (high), not "fixed" to "all".
+      const lo = r2(ptsFixed + gNewer.reduce((s2, x) => s2 + Math.min(0, x.fantasy_points_graded), 0));
+      const hi = r2(ptsFixed + gNewer.reduce((s2, x) => s2 + Math.max(0, x.fantasy_points_graded), 0));
       if (n < gFixed.length) note(bad.actuals, `${r.name} wk${r.week}: games_2026 ${n}, but ${gFixed.length} games before week ${r.week} are from weeks complete at the build`);
-      else if (c.points_2026 < ptsFixed - 0.011 || c.points_2026 > ptsAll + 0.011) note(bad.actuals, `${r.name} wk${r.week}: points_2026 ${c.points_2026}, outside ${ptsFixed} (games from weeks complete at the build) to ${ptsAll} (all games on disk)`);
+      else if (c.points_2026 < lo - 0.011 || c.points_2026 > hi + 0.011) note(bad.actuals, `${r.name} wk${r.week}: points_2026 ${c.points_2026}, outside ${lo} to ${hi} (games from weeks complete at the build, plus the newer games' negatives and positives)`);
       else drift++;
     } else {
       note(bad.actuals, `${r.name} wk${r.week}: games_2026 ${n}, actuals before week ${r.week}: ${g.length}`);
