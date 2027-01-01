@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-31T12:39:39.479Z",
+  "generated_at": "2027-01-01T12:40:51.444Z",
   "generated_by": "scripts/build-team-changes.js",
   "week_now": 17,
   "note": "Starters the last build saw, per team. Read and rewritten by scripts/build-team-changes.js; never edited by hand.",
@@ -557,7 +557,7 @@
         "left_week": null
       },
       "00-0039232": {
-        "pos": "CB",
+        "pos": "SCB",
         "name": "Nate Wiggins",
         "since_week": null,
         "replaced": null,
@@ -568,13 +568,6 @@
         "name": "T.J. Tampa",
         "since_week": 16,
         "replaced": "Nate Wiggins",
-        "left_week": null
-      },
-      "00-0040636": {
-        "pos": "SCB",
-        "name": "Keyon Martin",
-        "since_week": 17,
-        "replaced": "Kyle Hamilton",
         "left_week": null
       },
       "00-0040688": {
@@ -590,6 +583,13 @@
         "since_week": 13,
         "replaced": "Keondre Jackson",
         "left_week": null
+      },
+      "00-0040636": {
+        "pos": "SCB",
+        "name": "Keyon Martin",
+        "since_week": 17,
+        "replaced": "Kyle Hamilton",
+        "left_week": 17
       },
       "00-0032965": {
         "pos": "LT",
@@ -1404,11 +1404,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0037193": {
+      "00-0039632": {
         "pos": "FS",
-        "name": "Bryan Cook",
-        "since_week": null,
-        "replaced": null,
+        "name": "PJ Jules",
+        "since_week": 17,
+        "replaced": "Bryan Cook",
         "left_week": null
       },
       "00-0038560": {
@@ -1417,6 +1417,13 @@
         "since_week": null,
         "replaced": null,
         "left_week": null
+      },
+      "00-0037193": {
+        "pos": "FS",
+        "name": "Bryan Cook",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 17
       },
       "00-0035702": {
         "pos": "RG",
@@ -3221,13 +3228,6 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0039894": {
-        "pos": "WR",
-        "name": "Xavier Worthy",
-        "since_week": null,
-        "replaced": null,
-        "left_week": null
-      },
       "00-0039067": {
         "pos": "WR",
         "name": "Rashee Rice",
@@ -3240,6 +3240,13 @@
         "name": "Cyrus Allen",
         "since_week": 15,
         "replaced": "Andrew Armstrong",
+        "left_week": null
+      },
+      "00-0040298": {
+        "pos": "WR",
+        "name": "Andrew Armstrong",
+        "since_week": 13,
+        "replaced": "Jalen Royals",
         "left_week": null
       },
       "00-0030506": {
@@ -3347,6 +3354,13 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0039894": {
+        "pos": "WR",
+        "name": "Xavier Worthy",
+        "since_week": null,
+        "replaced": null,
+        "left_week": 17
+      },
       "00-0037807": {
         "pos": "RT",
         "name": "Joshua Ezeudu",
@@ -3367,13 +3381,6 @@
         "since_week": null,
         "replaced": null,
         "left_week": 16
-      },
-      "00-0040298": {
-        "pos": "WR",
-        "name": "Andrew Armstrong",
-        "since_week": 13,
-        "replaced": "Jalen Royals",
-        "left_week": 15
       },
       "00-0039827": {
         "pos": "RG",
@@ -5362,12 +5369,19 @@
         "replaced": null,
         "left_week": null
       },
+      "00-0040905": {
+        "pos": "SS",
+        "name": "Cole Wisniewski",
+        "since_week": 17,
+        "replaced": "Marcus Epps",
+        "left_week": null
+      },
       "00-0034993": {
         "pos": "SS",
         "name": "Marcus Epps",
         "since_week": null,
         "replaced": null,
-        "left_week": null
+        "left_week": 17
       },
       "00-0036265": {
         "pos": "RB",
@@ -6592,11 +6606,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0037742": {
+      "00-0036415": {
         "pos": "WR",
-        "name": "Treylon Burks",
-        "since_week": null,
-        "replaced": null,
+        "name": "Van Jefferson",
+        "since_week": 13,
+        "replaced": "Antonio Williams",
         "left_week": null
       },
       "00-0037809": {
@@ -6704,11 +6718,11 @@
         "replaced": null,
         "left_week": null
       },
-      "00-0036415": {
+      "00-0037742": {
         "pos": "WR",
-        "name": "Van Jefferson",
-        "since_week": 13,
-        "replaced": "Antonio Williams",
+        "name": "Treylon Burks",
+        "since_week": null,
+        "replaced": null,
         "left_week": 17
       },
       "00-0036626": {

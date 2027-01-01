@@ -4,8 +4,8 @@
 // should render this under an honest label — "Snap share tier" or similar.
 // CoS audit 2026-08-30 finding #4.
 // Generated: 2026-12-30T13:00:37.988Z
-// Reconciled: 2026-12-31T12:39:35.582Z against availability_2026.json
-//             (generated 2026-12-31T12:08:58.907Z) — 0 swap(s),
+// Reconciled: 2027-01-01T12:40:46.428Z against availability_2026.json
+//             (generated 2027-01-01T12:37:44.259Z) — 7 swap(s),
 //             0 no-backup slot(s).
 // Sources: depth_charts_2026.csv, snap_counts_2026.csv, roster_2026.csv, availability_2026.json
 // Do not edit manually — re-run: SEASON=2026 node scripts/fetch-nflverse-roster-base.js
@@ -4827,8 +4827,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "SCB",
-        "gsis_id": "00-0040636",
-        "name": "Keyon Martin",
+        "gsis_id": "00-0039232",
+        "name": "Nate Wiggins",
         "grade": "Above Avg",
         "rating": 87,
         "rating_source": "snap_share_v1",
@@ -4906,7 +4906,7 @@ export const ROSTERS_2026 = {
             "posRank": 99
           }
         ],
-        "starter_reason": "promoted after: Kyle Hamilton (Out)"
+        "starter_reason": "promoted after: Kyle Hamilton (Out), Keyon Martin (Out)"
       },
       {
         "pos": "FS",
@@ -11178,8 +11178,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "FS",
-        "gsis_id": "00-0037193",
-        "name": "Bryan Cook",
+        "gsis_id": "00-0039632",
+        "name": "PJ Jules",
         "grade": "Above Avg",
         "rating": 87,
         "rating_source": "snap_share_v1",
@@ -11226,7 +11226,8 @@ export const ROSTERS_2026 = {
             "posAbb": "FS",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Bryan Cook (Out)"
       },
       {
         "pos": "SS",
@@ -24375,8 +24376,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR1",
-        "gsis_id": "00-0039894",
-        "name": "Xavier Worthy",
+        "gsis_id": "00-0039067",
+        "name": "Rashee Rice",
         "grade": "Above Avg",
         "rating": 81,
         "rating_source": "snap_share_v1",
@@ -24465,12 +24466,13 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Xavier Worthy (Out)"
       },
       {
         "pos": "WR2",
-        "gsis_id": "00-0039067",
-        "name": "Rashee Rice",
+        "gsis_id": "00-0040890",
+        "name": "Cyrus Allen",
         "grade": "Average",
         "rating": 77,
         "rating_source": "snap_share_v1",
@@ -24563,8 +24565,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0040890",
-        "name": "Cyrus Allen",
+        "gsis_id": "00-0040298",
+        "name": "Andrew Armstrong",
         "grade": "Below Avg",
         "rating": 67,
         "rating_source": "snap_share_v1",
@@ -24653,7 +24655,8 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Jalen Royals (IR)"
       },
       {
         "pos": "TE",
@@ -41982,8 +41985,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "SS",
-        "gsis_id": "00-0034993",
-        "name": "Marcus Epps",
+        "gsis_id": "00-0040905",
+        "name": "Cole Wisniewski",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
@@ -42030,7 +42033,8 @@ export const ROSTERS_2026 = {
             "posAbb": "SS",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Marcus Epps (IR)"
       }
     ]
   },
@@ -50456,8 +50460,8 @@ export const ROSTERS_2026 = {
       },
       {
         "pos": "WR3",
-        "gsis_id": "00-0037742",
-        "name": "Treylon Burks",
+        "gsis_id": "00-0036415",
+        "name": "Van Jefferson",
         "grade": "Above Avg",
         "rating": 78,
         "rating_source": "snap_share_v1",
@@ -50552,7 +50556,8 @@ export const ROSTERS_2026 = {
             "posAbb": "SWR",
             "posRank": 99
           }
-        ]
+        ],
+        "starter_reason": "promoted after: Treylon Burks (Out), Dyami Brown (IR), Terry McLaurin (IR)"
       },
       {
         "pos": "TE",
@@ -51748,10 +51753,10 @@ export const ROSTERS_2026 = {
 
 export const ROSTERS_META = {
   "generated": "2026-12-30T13:00:37.988Z",
-  "availability_stamp": "2026-12-31T12:08:58.907Z",
+  "availability_stamp": "2027-01-01T12:37:44.259Z",
   "reconciled_by": "reconcile-rosters-availability.mjs",
-  "reconciled_at": "2026-12-31T12:39:35.582Z",
-  "swaps_this_run": 0,
+  "reconciled_at": "2027-01-01T12:40:46.428Z",
+  "swaps_this_run": 7,
   "no_backup_this_run": 0,
   "sources": [
     "depth_charts_2026.csv",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:39:39.368Z",
+  "generated_at": "2027-01-01T12:40:51.301Z",
   "source_season": 2026,
   "sources": [
     "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
@@ -4595,16 +4595,16 @@
       "gametime": "20:15",
       "home": "CIN",
       "away": "BAL",
-      "home_score": null,
-      "away_score": null,
-      "total": null,
-      "overtime": false,
-      "winner": null,
-      "margin": null,
-      "played": false,
+      "home_score": 37,
+      "away_score": 30,
+      "total": 67,
+      "overtime": true,
+      "winner": "CIN",
+      "margin": 7,
+      "played": true,
       "home_stats": null,
       "away_stats": null,
-      "narrative": "BAL at CIN. Kickoff Thursday 20:15 ET."
+      "narrative": "CIN 37, BAL 30. tight one-score win, OT."
     },
     {
       "gameId": "2026_17_WAS_JAX",
