@@ -52,13 +52,11 @@ export function scriptedPlaysPreview(tm, stats, roster) {
 
 // Build verdict text given offensive player, defender, scenario, and team codes.
 // Tighter thresholds: > 6 = clear advantage, 3-6 = edge, -3 to 3 = even.
-function verdictFor(off, def, scenario, offTm, defTm) {
-  const edge = off.rating - def.rating;
-  if (edge > 8) return `${scenario}: big advantage ${offTm}. ${off.name} should win this rep most of the time.`;
-  if (edge > 3) return `${scenario}: ${off.name} has the edge. Expect targets/touches when this matchup is on the field.`;
-  if (edge < -8) return `${scenario}: clear advantage ${defTm}. ${def.name} can erase ${off.name} on islands.`;
-  if (edge < -3) return `${scenario}: ${def.name} has the edge. Forces ${offTm} to scheme ${off.name} open.`;
-  return `${scenario}: even matchup. Comes down to leverage, technique, and play call.`;
+// Part 6 (2026-11-22, QA row 2): no winner is named. The ratings are
+// playing-time tiers, so the old "big advantage", "has the edge" and "should
+// win this rep" lines read playing time as skill. The scenario alone stays.
+function verdictFor(off, def, scenario) {
+  return `${scenario.replace(" — ", ", ")}.`;
 }
 
 export function playerMatchupSummary(offRoster, defRoster, offTm, defTm) {
@@ -76,7 +74,19 @@ export function playerMatchupSummary(offRoster, defRoster, offTm, defTm) {
   const dt1 = findDef("DT1"), dt2 = findDef("DT2");
 
   // Helper: build alternates list, filtering to real players
-  const alts = (arr) => arr.filter(a => isReal(a.def));
+  // Part 6 (2026-11-22): a defender is offered once per receiver, even if
+  // the depth chart lists him in two slots (rosters are now one man, one
+  // slot; this keeps an older roster from showing him twice).
+  const alts = (arr) => {
+    const seen = new Set();
+    return arr.filter(a => {
+      if (!isReal(a.def)) return false;
+      const id = a.def.gsis_id || a.def.name;
+      if (seen.has(id)) return false;
+      seen.add(id);
+      return true;
+    });
+  };
 
   const matchups = [];
 
