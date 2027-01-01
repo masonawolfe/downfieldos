@@ -1,0 +1,237 @@
+{
+  "generated_utc": "2027-01-01T04:03:07.302Z",
+  "k_design": 4,
+  "positions_that_clear": [
+    "QB",
+    "RB",
+    "WR"
+  ],
+  "positions_rule": "a position learns in the board when its design_minus_pace_by_pos ci95 lies wholly below zero (scripts/_lib/learning.js reads this file)",
+  "quote": "all positions at K 4: -0.18 [-0.25, -0.119], 14 of 15 weeks; with only the positions that clear (chosen after seeing this data): -0.159 [-0.225, -0.1], 15 of 15 weeks",
+  "git_ref": "HEAD",
+  "rule": "base = (K x 2025 pace + 2026 points) / (K + 2026 games), K = 4 fixed in advance",
+  "population": "every projected row of each frozen snapshot, weeks 2 to the last complete week, QB/RB/WR/TE with a 2025 pace; no stat line = 0; part 0 applied at the Tuesday freeze to every arm",
+  "weeks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "rows": 7955,
+  "players": 582,
+  "rows_without_stat_line": 3675,
+  "availability_as_of": {
+    "2": "2026-09-15T12:15:00.000Z",
+    "3": "2026-09-22T12:15:00.000Z",
+    "4": "2026-09-29T12:15:00.000Z",
+    "5": "2026-10-06T12:15:00.000Z",
+    "6": "2026-10-13T12:15:00.000Z",
+    "7": "2026-10-20T12:15:00.000Z",
+    "8": "2026-10-27T12:15:00.000Z",
+    "9": "2026-11-03T13:15:00.000Z",
+    "10": "2026-11-10T13:15:00.000Z",
+    "11": "2026-11-17T13:15:00.000Z",
+    "12": "2026-11-23T13:00:00.000Z",
+    "13": "2026-12-01T13:15:00.000Z",
+    "14": "2026-12-08T13:15:00.000Z",
+    "15": "2026-12-15T13:15:00.000Z",
+    "16": "2026-12-22T13:15:00.000Z"
+  },
+  "results": {
+    "pace_2025": {
+      "mae": 3.96,
+      "by_pos": {
+        "QB": 6.528,
+        "RB": 3.793,
+        "WR": 3.758,
+        "TE": 2.934
+      },
+      "weeks_better_than_pace": null
+    },
+    "learned_k2": {
+      "mae": 3.764,
+      "by_pos": {
+        "QB": 6.15,
+        "RB": 3.584,
+        "WR": 3.569,
+        "TE": 2.851
+      },
+      "weeks_better_than_pace": 14,
+      "minus_pace": {
+        "diff": -0.196,
+        "ci95": [
+          -0.279,
+          -0.116
+        ]
+      }
+    },
+    "learned_k3": {
+      "mae": 3.771,
+      "by_pos": {
+        "QB": 6.202,
+        "RB": 3.586,
+        "WR": 3.573,
+        "TE": 2.843
+      },
+      "weeks_better_than_pace": 14,
+      "minus_pace": {
+        "diff": -0.189,
+        "ci95": [
+          -0.259,
+          -0.118
+        ]
+      }
+    },
+    "learned_k4": {
+      "mae": 3.78,
+      "by_pos": {
+        "QB": 6.239,
+        "RB": 3.59,
+        "WR": 3.58,
+        "TE": 2.841
+      },
+      "weeks_better_than_pace": 14,
+      "minus_pace": {
+        "diff": -0.18,
+        "ci95": [
+          -0.25,
+          -0.119
+        ]
+      }
+    },
+    "learned_k5": {
+      "mae": 3.788,
+      "by_pos": {
+        "QB": 6.266,
+        "RB": 3.596,
+        "WR": 3.587,
+        "TE": 2.842
+      },
+      "weeks_better_than_pace": 14,
+      "minus_pace": {
+        "diff": -0.172,
+        "ci95": [
+          -0.233,
+          -0.117
+        ]
+      }
+    },
+    "learned_k6": {
+      "mae": 3.795,
+      "by_pos": {
+        "QB": 6.288,
+        "RB": 3.601,
+        "WR": 3.595,
+        "TE": 2.844
+      },
+      "weeks_better_than_pace": 15,
+      "minus_pace": {
+        "diff": -0.164,
+        "ci95": [
+          -0.221,
+          -0.111
+        ]
+      }
+    },
+    "learned_k8": {
+      "mae": 3.81,
+      "by_pos": {
+        "QB": 6.32,
+        "RB": 3.614,
+        "WR": 3.609,
+        "TE": 2.849
+      },
+      "weeks_better_than_pace": 15,
+      "minus_pace": {
+        "diff": -0.15,
+        "ci95": [
+          -0.198,
+          -0.103
+        ]
+      }
+    },
+    "learned_k12": {
+      "mae": 3.833,
+      "by_pos": {
+        "QB": 6.361,
+        "RB": 3.638,
+        "WR": 3.633,
+        "TE": 2.86
+      },
+      "weeks_better_than_pace": 15,
+      "minus_pace": {
+        "diff": -0.126,
+        "ci95": [
+          -0.166,
+          -0.088
+        ]
+      }
+    },
+    "learned_k4_not_te": {
+      "mae": 3.8,
+      "by_pos": {
+        "QB": 6.239,
+        "RB": 3.59,
+        "WR": 3.58,
+        "TE": 2.934
+      },
+      "weeks_better_than_pace": 15,
+      "minus_pace": {
+        "diff": -0.159,
+        "ci95": [
+          -0.225,
+          -0.1
+        ]
+      }
+    }
+  },
+  "design_minus_pace_by_pos": {
+    "QB": {
+      "diff": -0.289,
+      "ci95": [
+        -0.506,
+        -0.077
+      ]
+    },
+    "RB": {
+      "diff": -0.203,
+      "ci95": [
+        -0.34,
+        -0.08
+      ]
+    },
+    "WR": {
+      "diff": -0.178,
+      "ci95": [
+        -0.286,
+        -0.074
+      ]
+    },
+    "TE": {
+      "diff": -0.093,
+      "ci95": [
+        -0.192,
+        0.006
+      ]
+    }
+  },
+  "design_minus_pace_players_who_played": {
+    "diff": -0.278,
+    "ci95": [
+      -0.371,
+      -0.194
+    ]
+  },
+  "note": "minus_pace negative = a smaller average miss than the 2025 pace; ci95 from 2000 resamples of players (seed 20261122)"
+}

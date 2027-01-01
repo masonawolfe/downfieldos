@@ -59,6 +59,22 @@
  * weekly_value_components (availability_zeroed, availability_status,
  * availability_source) so the snapshot freezes why.
  *
+ * 2026 learning (2026-11-22, Mason: "I want the player's number to learn
+ * from the season"; _FROM_COS.md 2026-11-22 17:49). The base for week W is
+ *   (K x 2025 pace + his 2026 points) / (K + his 2026 games), K = 4,
+ * where his 2026 games are the weeks before W with a graded stat line in
+ * weekly_actuals_2026.json (complete or not, review 2026-11-22), so 2026 takes half the weight
+ * by his fourth game. Which positions learn is read from the committed test
+ * result (scripts/_lib/learning.js, data/backtests/player-learning.json): a
+ * position learns when its interval clears zero. Today that is quarterbacks,
+ * running backs and receivers; tight ends keep the 2025 pace (+0.005,
+ * interval -0.081 to +0.085) and switch on when a re-run clears them. Test,
+ * board's own snapshot population, weeks 2 to 10: average miss 3.993 to
+ * 3.873, better by 0.12 [0.06, 0.18], 9 of 9 weeks with tight ends left out
+ * (8 of 9 for all positions; the tight-end split was seen before it was
+ * chosen). The 2025 pace, games,
+ * points and weight are kept in weekly_value_components.
+ *
  * Past weeks are never graded from this file: the weekly projection of
  * record for week W is the frozen pre-kickoff snapshot written by
  * scripts/snapshot-weekly-projections.mjs to
@@ -73,7 +89,31 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { regWeeks as scheduleRegWeeks, lastKickoffUtcMs } from './_lib/kickoff.js';
+import { regWeeks as scheduleRegWeeks, lastKickoffUtcMs, actualsCompleteness } from './_lib/kickoff.js';
+
+// 2026 learning (2026-11-22). See the file header. K and the positions come
+// from scripts/_lib/learning.js; the positions are read from the committed
+// test result, never written by hand here (QA L-1, 2026-11-23).
+import { LEARNING_K, LEARNING_BACKTEST, learningPositions } from './_lib/learning.js';
+/** A player's 2026 games, by gsis_id: every week with a graded stat line.
+ * Review 2026-11-22: not only complete weeks. If a week's results are late,
+ * the frozen next week would otherwise drop every game of that week, even the
+ * ones already graded, which the back-test never measured. A player whose
+ * game is not in yet simply has one game fewer; nothing is filled as 0.
+ * computeWeeklyValue still takes only weeks before the row's week. */
+function loadSeasonGames(schedule) {
+  const doc = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'src', 'data', 'intelligence', 'weekly_actuals_2026.json'), 'utf8'));
+  const comp = actualsCompleteness(schedule, doc.rows);
+  const complete = new Set(Object.keys(comp).map(Number).filter(w => comp[w].complete));
+  const by = new Map();
+  for (const r of doc.rows) {
+    if (r.fantasy_points_graded == null) continue;
+    if (!by.has(r.gsis_id)) by.set(r.gsis_id, []);
+    by.get(r.gsis_id).push({ week: r.week, pts: r.fantasy_points_graded });
+  }
+  const weeksWithStats = [...new Set(doc.rows.map(r => r.week))].sort((a, b) => a - b);
+  return { by, completeWeeks: [...complete].sort((a, b) => a - b), weeksWithStats, generated: doc.meta?.generated_at || doc.meta?.generated_utc || null };
+}
 
 // Part 0: the week the availability rule applies to is the week still in
 // play: the smallest REG week whose LAST kickoff is still ahead. From the
@@ -91,6 +131,8 @@ function weekInPlay(schedule, nowMs) {
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.join(__dirname, '..');
+// QA L-1: read from the committed test result, after REPO_ROOT exists.
+const LEARNING_POS = learningPositions(REPO_ROOT);
 const OUT = path.join(REPO_ROOT, 'src', 'data', 'weeklyBoard2026.js');
 
 const NORM_TEAM = { LA: 'LAR', OAK: 'LV', STL: 'LAR', SD: 'LAC', WSH: 'WAS', AZ: 'ARI' };
@@ -217,15 +259,31 @@ function computeLeagueMedians(defense) {
   return medians;
 }
 
-const MODEL_VERSION = 'E-034 v2 + availability (2026-11-22): base pace + env/rest adjustments, no matchup term, floored at 0, upcoming week 0 when on a reserve list or ruled out';
+const MODEL_VERSION = 'E-034 v2 + availability + 2026 learning (2026-11-22): base learns from 2026 games (K 4; QB, RB, WR) + env/rest adjustments, no matchup term, floored at 0, week in play 0 when on a reserve list or ruled out';
 
-function computeWeeklyValue(row, weekMeta, unavailable = null) {
+function computeWeeklyValue(row, weekMeta, unavailable = null, seasonGames = null) {
   // Base = weekly pace of season projection
   const seasonProj = row.projection_pts;   // default shape (standard_12_1qb full-PPR)
   if (seasonProj == null) return { weekly_value: null, weekly_value_components: null, weekly_value_rationale: null };
-  const base = Math.round((seasonProj / 17) * 100) / 100;
+  const pace2025 = Math.round((seasonProj / 17) * 100) / 100;
+  // Review 2026-11-22: rookies' projection comes from the rookie model, not
+  // a 2025 season, so the prior is named by its source.
+  const priorLabel = row.projection_source === 'stats2025_17game_pace' ? '2025 pace' : 'preseason projection';
+  // 2026 learning: his games before this week (complete weeks, stat line).
+  const games = seasonGames && LEARNING_POS.has(row.pos) ? (seasonGames.by.get(row.gsis_id) || []).filter(g => g.week < weekMeta.week) : [];
+  const pts2026 = games.reduce((sum, g) => sum + g.pts, 0);
+  const base = games.length
+    ? Math.round(((LEARNING_K * (seasonProj / 17) + pts2026) / (LEARNING_K + games.length)) * 100) / 100
+    : pace2025;
 
   const comp = { base_weekly_pace: base };
+  if (games.length) {
+    comp.prior_pace = pace2025;
+    comp.prior_source = row.projection_source || null;
+    comp.games_2026 = games.length;
+    comp.points_2026 = Math.round(pts2026 * 100) / 100;
+    comp.season_weight = Math.round((games.length / (LEARNING_K + games.length)) * 100) / 100;
+  }
   const contribs = [];
   function record(key, val, label) {
     if (val == null || val === 0) return;
@@ -270,8 +328,9 @@ function computeWeeklyValue(row, weekMeta, unavailable = null) {
   // context signals fired."
   let rat = top3.length > 0
     ? top3.map(c => `${c.label} ${c.val >= 0 ? '+' : ''}${c.val.toFixed(2)}`).join(' · ')
-    : 'base pace, no context adjustments fired';
+    : (games.length ? 'no context adjustments fired' : 'base pace, no context adjustments fired');
   if (floored) rat += ` · floored at 0 (raw ${raw.toFixed(2)})`;
+  if (games.length) rat += ` · base ${base.toFixed(2)}: ${priorLabel} ${pace2025.toFixed(2)} and ${(pts2026 / games.length).toFixed(2)} a game in ${games.length} game${games.length === 1 ? '' : 's'} this season (this season's weight ${Math.round(comp.season_weight * 100)}%)`;
   return { weekly_value: value, weekly_value_components: comp, weekly_value_rationale: rat };
 }
 
@@ -290,6 +349,7 @@ async function main() {
   // a proof run), and who is unavailable for it.
   const nowMs = process.env.BOARD_NOW_UTC ? Date.parse(process.env.BOARD_NOW_UTC) : Date.now();
   if (Number.isNaN(nowMs)) throw new Error(`BOARD_NOW_UTC is not a date: ${process.env.BOARD_NOW_UTC}`);
+  const seasonGames = loadSeasonGames(schedule);
   const availCtx = { upcomingWeek: weekInPlay(schedule, nowMs), availability: loadAvailability(), reportOut: loadWeekReportOut() };
 
   console.log('  player rows loaded:', board.length);
@@ -411,7 +471,7 @@ async function main() {
       };
 
       const unavailable = availabilityFor(p.gsis_id, week, availCtx);
-      const v = computeWeeklyValue(p, weekMeta, unavailable);
+      const v = computeWeeklyValue(p, { ...weekMeta, week }, unavailable, seasonGames);
       if (g.game_id) roofByGame.set(g.game_id, g.roof);
 
       // Field-source labels are repetitive per row; hoisted to META instead.
@@ -494,6 +554,8 @@ async function main() {
   console.log('  rows:', totalRows, '| distinct players:', distinctPlayers, '| bye rows:', byeRows, '| rows with weekly_value:', scoredRows);
   console.log('  rows without weekly_value (rookies/no-proj + byes + K/DEF):', totalRows - scoredRows);
   const zeroedRows = rows.filter(r => r.weekly_value_components?.availability_zeroed);
+  const learnedRows = rows.filter(r => r.weekly_value_components?.games_2026 > 0).length;
+  console.log(`  2026 learning: ${learnedRows} scored rows learn from 2026 games (K ${LEARNING_K}; ${[...LEARNING_POS].join(', ')}), actuals generated ${seasonGames.generated}, complete weeks ${seasonGames.completeWeeks.join(',')}`);
   const zeroedBy = {};
   for (const r of zeroedRows) zeroedBy[r.weekly_value_components.availability_status] = (zeroedBy[r.weekly_value_components.availability_status] || 0) + 1;
   console.log(`  availability: ${zeroedRows.length} upcoming-week rows projected 0 (${Object.entries(zeroedBy).map(([k, n]) => `${k} ${n}`).join(', ') || 'none'})`);
@@ -537,7 +599,21 @@ async function main() {
     row_grain: 'one row per player × week (18 weeks × N players)',
     row_count: totalRows,
     model_version: MODEL_VERSION,
-    weekly_value_method: 'base = season projection / 17. Adjustments capped ±4 pts each: dome home +0.5, short week -1.0, bye return +0.8, tz travel per 3h -0.5. weekly_value = max(0, base + adjustments). No matchup-defense term (removed 2026-10-10, E-034 v2). Upcoming week only: 0 when the player is on a reserve list (Sleeper IR, PUP, SUSP, NFI) or that week\'s nflverse injury report lists him Out (2026-11-22, part 0). Rationale = top-3 signed contributors, or the availability reason.',
+    weekly_value_method: 'base = season projection / 17. Adjustments capped ±4 pts each: dome home +0.5, short week -1.0, bye return +0.8, tz travel per 3h -0.5. The base learns from 2026 (2026-11-22): (4 x 2025 pace + 2026 points) / (4 + 2026 games), quarterbacks, running backs and receivers; tight ends keep the 2025 pace. weekly_value = max(0, base + adjustments). No matchup-defense term (removed 2026-10-10, E-034 v2). Upcoming week only: 0 when the player is on a reserve list (Sleeper IR, PUP, SUSP, NFI) or that week\'s nflverse injury report lists him Out (2026-11-22, part 0). Rationale = top-3 signed contributors, or the availability reason.',
+    learning: {
+      rule: `base = (${LEARNING_K} x prior pace + 2026 points) / (${LEARNING_K} + 2026 games); prior pace = projection_pts / 17 (the 2025 pace, or the rookie model's preseason projection for rookies); games = weeks before the row's week with a graded stat line`,
+      k: LEARNING_K,
+      positions: [...LEARNING_POS],
+      tight_ends: LEARNING_POS.has('TE') ? 'learn: the committed test clears them' : 'keep the 2025 pace: the committed test does not clear them (+0.005, interval -0.081 to +0.085 on 2026-11-22); re-checked whenever the test is re-run',
+      actuals_generated: seasonGames.generated,
+      complete_weeks: seasonGames.completeWeeks,
+      weeks_with_stats: seasonGames.weeksWithStats,
+      games_counted: 'every week before the row\'s week with a graded stat line, complete or not (review 2026-11-22: a late week keeps the games already graded)',
+      rows_learned: learnedRows,
+      backtest: `scripts/backtest-player-learning.mjs, ${LEARNING_BACKTEST}: weeks 2 to 10 on the frozen snapshots, average miss 3.993 (2025 pace) to 3.873 (this rule), better by 0.12 [0.06, 0.18]; 9 of 9 weeks with tight ends left out, 8 of 9 for all positions`,
+      positions_from: `${LEARNING_BACKTEST}: a position learns when its interval clears zero (scripts/_lib/learning.js)`,
+      decision: "Mason, 2026-11-22: \"I want the player's number to learn from the season\" (_FROM_COS.md 2026-11-22 17:49)",
+    },
     availability: {
       applies_to_week: availCtx.upcomingWeek,
       reserve_statuses: [...RESERVE_STATUSES],
@@ -557,6 +633,12 @@ async function main() {
       defense_generated: defenseGenerated,
       defense_source_season: defenseSeason,
       defense_weeks_covered: Array.isArray(defMeta.weeks_covered) ? defMeta.weeks_covered : null,
+      // Review 2026-11-22: the snapshot copies inputs into its header, so a
+      // frozen week says which results its learned base used.
+      actuals_generated: seasonGames.generated,
+      actuals_weeks_with_stats: seasonGames.weeksWithStats,
+      actuals_complete_weeks: seasonGames.completeWeeks,
+      availability_generated: availCtx.availability.generated,
     },
     league_medians_used: leagueMedians,
     league_medians_note: 'Context only since E-034 v2 — no longer feeds weekly_value.',
@@ -575,13 +657,13 @@ async function main() {
       tz_delta: 'home game 0; away game = opponent home-stadium tz − player home tz (F-003); international venue = venue_tz − player home tz (E-036). Signed; never floored.',
       assigned_ref: 'schedule2026.js referee field (nflverse fills it after the game is played)',
       weekly_value: 'derived — see weekly_value_method',
-      weekly_value_components: 'base_weekly_pace + each fired adjustment (clipped ±4) + total_adjustment; floor_applied present when the raw value was negative; availability_zeroed / availability_status / availability_source present when the upcoming-week value was set to 0.',
+      weekly_value_components: 'base_weekly_pace (the 2025 pace, or the 2026-learned base with prior_pace, prior_source, games_2026, points_2026 and season_weight beside it) + each fired adjustment (clipped ±4) + total_adjustment; floor_applied present when the raw value was negative; availability_zeroed / availability_status / availability_source present when the upcoming-week value was set to 0.',
     },
     gap_notes: [
       'team_2026 is the player\'s CURRENT team applied to all 18 weeks, so past weeks here are not what was projected at the time. The record for a played week is its frozen snapshot in src/data/intelligence/weekly_projections/.',
       'former_teammates_this_matchup_count is a count of ties involving this gsis_id, not a rich breakdown. Full graph in intelligence/former_teammates_by_matchup.json.',
       'scheme-specific splits (outside-zone vs gap) — same gap flagged in defense2026.js. Not approximated.',
-      'No 2026 results feed weekly_value (base is 2025 pace). In-season player learning was backtested 2026-10-09 and held; the Week 8 re-test produced no output on file (absence of output, not proof of no run).',
+      'Since 2026-11-22 a player\'s own 2026 games feed the base (quarterbacks, running backs and receivers; META.learning). Defences learned from 2026 still feed nothing (part 2 test, 2026-11-22).',
       'Availability zeroes the upcoming week only. A player on a reserve list keeps his pace in later weeks until part 3 (recalculation) lands; his teammates are not yet moved up.',
     ],
   };
