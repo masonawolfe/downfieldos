@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| This build | 2027-01-01T12:40:50.947Z |
+| This build | 2027-01-01T13:06:43.665Z |
 | Mode | AUTOMATIC (data-board.yml) |
-| Prior build | 2026-12-31T12:39:39.056Z |
+| Prior build | 2027-01-01T12:40:50.948Z |
 | Ranked rows this build | 486 |
-| Ranked rows prior build | 488 |
+| Ranked rows prior build | 486 |
 
 ---
 ## Risers (moved up ≥3 ranks)
@@ -21,7 +21,4 @@ _None._
 _None._
 
 ## Dropped (in the prior build, not in this one; up to 20)
-| Prior # | Player | Pos | Team | Prior VORP |
-|---:|---|:---:|:---:|---:|
-| 319 | Luke Schoonmaker | TE | DAL | -134 |
-| 433 | Jonathan Mingo | WR | DAL | -172 |
+_None._
