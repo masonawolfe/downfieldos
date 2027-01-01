@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": 2026,
-    "generated_at": "2026-12-31T14:49:22.296Z",
+    "generated_at": "2027-01-01T07:45:53.898Z",
     "source_season": 2026,
     "sources": [
       "src/data/intelligence/weekly_actuals_2026.json",
@@ -10,7 +10,7 @@
       "src/data/playerBoard2026.js",
       "src/data/schedule2026.js"
     ],
-    "generated_utc": "2026-12-31T14:49:22.296Z",
+    "generated_utc": "2027-01-01T07:45:53.898Z",
     "actuals_source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz",
     "actuals_generated_utc": "2026-12-31T14:49:21.863Z",
     "weekly_board_generated_utc": "2026-12-31T12:10:56.677Z",
@@ -837,6 +837,58 @@
       }
     }
   },
+  "all_projected_did_not_play_as_zero": {
+    "label": "Every projected player, a player with no stat line counted as 0 (second line, added 2026-11-22; the headline is unchanged)",
+    "weeks": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "overall": {
+      "n": 7399,
+      "mean_error": -1.45,
+      "mean_abs_error": 4.52,
+      "rmse": 6.44
+    },
+    "by_pos": {
+      "QB": {
+        "n": 1006,
+        "mean_error": -3.54,
+        "mean_abs_error": 6.91,
+        "rmse": 9.07
+      },
+      "RB": {
+        "n": 1804,
+        "mean_error": -1.19,
+        "mean_abs_error": 4.56,
+        "rmse": 6.59
+      },
+      "WR": {
+        "n": 2941,
+        "mean_error": -1.06,
+        "mean_abs_error": 4.38,
+        "rmse": 6.11
+      },
+      "TE": {
+        "n": 1648,
+        "mean_error": -1.18,
+        "mean_abs_error": 3.27,
+        "rmse": 4.68
+      }
+    },
+    "rows_without_stat_line": 3441
+  },
   "scoring_change_2026_11_07": {
     "frozen_on": "2026-11-07",
     "frozen_from": "calibration_2026.json as built on branch freshness/r1-g2 at ea3e4d4 (actuals generated 2026-11-07T19:43:00.918Z)",
@@ -1142,7 +1194,7 @@
     },
     "live_recompute": {
       "label": "NOT the record. The same figures recomputed from the rows in this file on this build; nflverse stat corrections move these, never the frozen note above.",
-      "generated_at": "2026-12-31T14:49:22.296Z",
+      "generated_at": "2027-01-01T07:45:53.897Z",
       "figures_differing_from_frozen": 0,
       "differing": [],
       "date": "2026-11-07",

@@ -6,7 +6,7 @@ All times are Coordinated Universal Time (UTC). Positions: quarterback (QB), run
 
 | | |
 |---|---|
-| Generated | 2026-12-31T14:49:22.296Z |
+| Generated | 2027-01-01T07:45:53.898Z |
 | Weekly board generated | 2026-12-31T12:10:56.677Z |
 | Player board generated | 2026-12-31T12:39:36.426Z |
 | Actuals source | `https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz` |
@@ -48,6 +48,12 @@ Emitted by `scripts/build-calibration.js` (E-032, 2026-09-17; E-052, 2026-10-10;
 | N | Mean error | Mean absolute error | Root mean square error |
 |---|---|---|---|
 | 3958 | 0.5 | 4.98 | 6.81 |
+
+**Second line, beside the headline (added 2026-11-22):** every player the snapshot projected, with a player who had no stat line that week counted as 0 points: he did not play (injured, inactive or a healthy scratch) or played and recorded nothing. The headline above counts only player-weeks with a stat line, so it cannot see a projection given to a player who did not play. 3441 of 7399 projected player-weeks had no stat line; most are backups.
+
+| N | Mean error | Mean absolute error | Root mean square error |
+|---|---|---|---|
+| 7399 | -1.45 | 4.52 | 6.44 |
 
 ## By position (headline weeks)
 
